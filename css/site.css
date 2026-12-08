@@ -85,11 +85,11 @@ a:hover { text-decoration: underline; }
 .store img { display: block; height: 48px; width: auto; }
 
 /* App landing: laid out like an App Store listing, its head in the band. */
-.listing { display: flex; align-items: center; gap: 32px; padding-top: 24px; padding-bottom: 48px; }
-.listing-icon { flex: none; width: 148px; height: 148px; border-radius: 33px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 8px 24px rgba(0, 0, 0, .14); }
+.listing { display: flex; align-items: center; gap: 40px; padding-top: 56px; padding-bottom: 80px; }
+.listing-icon { flex: none; width: 168px; height: 168px; border-radius: 37px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 8px 24px rgba(0, 0, 0, .14); }
 .listing h1 { font-size: clamp(30px, 4vw, 40px); line-height: 1.1; letter-spacing: -.02em; margin: 0; }
-.tagline { font-size: 19px; color: var(--muted); margin: 4px 0 18px; }
-.listing h1 + .stores { margin-top: 18px; }
+.summary { font-size: 20px; line-height: 1.45; color: var(--muted); max-width: 32em; margin: 10px 0 24px; }
+.listing h1 + .stores { margin-top: 24px; }
 
 .listing-section { padding-top: 40px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
 .listing-section:last-child { border-bottom: 0; }
@@ -102,7 +102,6 @@ a:hover { text-decoration: underline; }
 .shots { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 32px; scrollbar-width: thin; }
 .shots a { flex: none; width: 230px; scroll-snap-align: start; }
 .shots img { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--line); }
-.description { margin: 0 0 32px; max-width: 46em; }
 .info-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 40px; margin: 0 0 32px; }
 .info-list div { padding: 12px 0; border-bottom: 1px solid var(--line); }
 .info-list dt { font-size: 14px; color: var(--muted); }

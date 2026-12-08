@@ -3,47 +3,38 @@
   "url": "https://apps.apple.com/gr/app/moodie-map/id6747637105",
   "icon": "images/store/icon.png",
   "accent": "#148ff6",
-  "about": "Moodie Map helps you explore how people feel around the world. Log your daily emotions, track your emotional history, and connect with others through a shared emotional landscape.",
+  "source": "c67fa7f8c8586192c349ace8c0f67d38acbf6ee5ccc12df49196e4968c0063f0",
+  "summary": "Moodie Map is a tool for users to log daily emotions and explore the emotional landscape of the world.",
   "features": [
     {
-      "title": "Interactive Emotional Map",
-      "text": "Explore the emotional state of different areas through a live map.",
+      "title": "Global Emotional Map",
+      "text": "Explore live mood entries across regions on an interactive map",
       "fa": "map"
     },
     {
-      "title": "Advanced Filters",
-      "text": "Refine what you see using filters like emotion, age group, gender, relationship status, and work status.",
+      "title": "Advanced Search Filters",
+      "text": "Refine map activity by location, demographics, and emotional state",
       "fa": "filter"
     },
     {
-      "title": "Search Functionality",
-      "text": "Search for cities and locations to view emotional activity in specific areas.",
-      "fa": "magnifying-glass"
+      "title": "Personal Mood Tracking",
+      "text": "Record feelings in a private calendar and personal location map",
+      "fa": "calendar-days"
     },
     {
-      "title": "Friends and Reactions",
-      "text": "Add friends to share your daily feelings.",
+      "title": "Social Connection",
+      "text": "Add friends to share daily feelings and react with emojis",
       "fa": "user-group"
     },
     {
-      "title": "Personal Mood Calendar",
-      "text": "Track how you feel over time with a detailed calendar view that reflects your day-by-day emotional journey.",
-      "fa": "calendar"
+      "title": "Data Insights",
+      "text": "Gain understanding of your emotional patterns with statistics",
+      "fa": "chart-line"
     },
     {
-      "title": "Private Personal Map",
-      "text": "View your own mood entries on a private map, showing where you were when you recorded each feeling.",
-      "fa": "map"
-    },
-    {
-      "title": "Statistics and Insights",
-      "text": "Gain insight into your emotional patterns, with monthly and overall statistics that highlight trends over time.",
-      "fa": "chart-pie"
-    },
-    {
-      "title": "Privacy First",
-      "text": "Moodie Map is designed with privacy at its core.",
-      "fa": "lock"
+      "title": "Privacy Guaranteed",
+      "text": "Secure storage with full control over shared and private data",
+      "fa": "shield-halved"
     }
   ],
   "category": "Social Networking",

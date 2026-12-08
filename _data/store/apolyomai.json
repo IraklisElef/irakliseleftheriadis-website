@@ -3,102 +3,38 @@
   "url": "https://apps.apple.com/gr/app/apolyomai/id6504982905",
   "icon": "images/store/icon.png",
   "accent": "#567937",
-  "about": "Track Your Path to Discharge with Apolyomai – The Modern Leledometro!\n\nApolyomai is the ultimate Leledometro designed to help you manage and track the days until your discharge from the army. Military service can be demanding, but with Apolyomai, you can stay organized and motivated as you count down the days to your freedom.",
+  "source": "a4dcfb2ae9c79bf4874416b79561f8da55b4c70c82fcf3ae276642a6dc022bc1",
+  "summary": "Apolyomai is a digital tool for Greek military conscripts to track their service days and manage daily obligations.",
   "features": [
     {
-      "title": "Army Countdown",
-      "text": "The core of every Leledometro - easily monitor the days remaining until your discharge.",
-      "fa": "clock"
+      "title": "Service Countdown",
+      "text": "Monitor your remaining days until discharge with ease",
+      "fa": "hourglass-half"
     },
     {
-      "title": "Information Management",
-      "text": "Record and track your services, days off, detentions, and prisons.",
-      "fa": "circle-check"
-    },
-    {
-      "title": "Personal Calendar",
-      "text": "Use the built-in calendar to log important events, plan your leaves, and track all your military activities.",
-      "fa": "calendar"
-    },
-    {
-      "title": "Detailed Statistics",
-      "text": "Gain insights into your service with detailed statistics, keeping you informed about your obligations.",
-      "fa": "chart-pie"
-    },
-    {
-      "title": "Community Posts",
-      "text": "Share a daily update with the community and like posts from others going through military service.",
-      "fa": "users"
-    },
-    {
-      "title": "Games",
-      "text": "Pass time and unwind with interactive mini-games designed for military users – challenge yourself, stay entertained, and make your service more enjoyable.",
-      "fa": "gamepad"
-    },
-    {
-      "title": "Financials",
-      "text": "Track your expenses and income during your service.",
-      "fa": "wallet"
-    },
-    {
-      "title": "Achievements",
-      "text": "Unlock milestones as you progress, including service goals, discipline, and daily usage streaks.",
-      "fa": "trophy"
-    },
-    {
-      "title": "Military Slang",
-      "text": "Explore and learn military slang terms to stay immersed in the unique language and culture of military life.",
-      "fa": "comment"
-    },
-    {
-      "title": "Military Vocabulary",
-      "text": "Expand your knowledge with key military terms, helping you better understand and navigate your service environment.",
-      "fa": "book"
-    },
-    {
-      "title": "Military Verses",
-      "text": "Discover verses and chants that reflect military life, keeping you inspired and connected to service traditions.",
-      "fa": "music"
-    },
-    {
-      "title": "Notes",
-      "text": "Create, organize, and store personal notes to record important information, ideas, or reminders during your service.",
-      "fa": "note-sticky"
-    },
-    {
-      "title": "Compass",
-      "text": "Navigate your surroundings effectively with a built-in compass, designed for reliability in military settings.",
-      "fa": "compass"
-    },
-    {
-      "title": "Services",
-      "text": "Add your own and edit existing ones.",
+      "title": "Military Records",
+      "text": "Log your services, leaves, detentions, and financial data",
       "fa": "list"
     },
     {
-      "title": "Military Equipment",
-      "text": "Store details of military equipment such as the weapon or bolt number.",
+      "title": "Community and Games",
+      "text": "Connect with peers and enjoy mini-games during downtime",
+      "fa": "users"
+    },
+    {
+      "title": "Knowledge Base",
+      "text": "Access manuals, slang, hierarchy details, and vocabulary",
+      "fa": "book"
+    },
+    {
+      "title": "Service Tools",
+      "text": "Utilize a compass, notes, and contact lists for daily tasks",
       "fa": "toolbox"
     },
     {
-      "title": "Hierarchy",
-      "text": "Stay updated on the hierarchy of the army, navy, and air force.",
-      "fa": "sitemap"
-    },
-    {
-      "title": "Military Manuals",
-      "text": "Study army regulations and practices.",
-      "fa": "book-open"
-    },
-    {
-      "title": "Military Phone Numbers",
-      "text": "Keep essential military contacts organized and easily accessible for quick communication during your service.",
-      "fa": "phone"
-    },
-    {
-      "title": "Sharing",
-      "text": "Show your friends your progress by sharing your updates.",
-      "fa": "share-nodes"
+      "title": "Personal Achievements",
+      "text": "Track milestones and earn badges throughout your journey",
+      "fa": "trophy"
     }
   ],
   "category": "Utilities",

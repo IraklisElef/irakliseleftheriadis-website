@@ -1,8 +1,10 @@
 # Copies every app on the developer's App Store account into the site: python3 _tools/app_store.py
 # Writes _data/store/<id>.json, plus the icon and iPhone screenshots to <id>/images/store/.
 # An app new to the store also gets _data/apps/<id>.yml, for anything set by hand, and <id>/index.md.
+# Gemini writes each app's summary and features from its description, only when the description changes,
+# with the free Gemini API key in GEMINI_API_KEY.
 # Run daily by .github/workflows/app-store.yml; Pillow picks each icon's accent colour.
-import io, json, os, re, urllib.request
+import hashlib, io, json, os, re, urllib.request
 from collections import Counter
 from PIL import Image
 
@@ -10,14 +12,36 @@ DEVELOPER = "1686719703"
 COUNTRY = "gr"
 LANGUAGES = {"EN": "English", "EL": "Greek", "FI": "Finnish", "TR": "Turkish", "DE": "German", "FR": "French",
              "ES": "Spanish", "IT": "Italian", "NL": "Dutch", "PT": "Portuguese", "RU": "Russian", "SV": "Swedish"}
-# A feature's icon comes from the first of these words in its title; any other feature gets a tick.
-ICONS = {"map": "map", "filter": "filter", "search": "magnifying-glass", "friend": "user-group", "community": "users",
-         "calendar": "calendar", "statistic": "chart-pie", "insight": "chart-line", "privacy": "lock", "private": "lock",
-         "game": "gamepad", "achievement": "trophy", "leaderboard": "trophy", "note": "note-sticky", "compass": "compass",
-         "phone": "phone", "shar": "share-nodes", "financ": "wallet", "slang": "comment", "vocabulary": "book",
-         "manual": "book-open", "verse": "music", "countdown": "clock", "counter": "clock", "favourite": "star",
-         "dark": "moon", "light": "sun", "location": "location-dot", "direction": "route", "global": "globe",
-         "point": "star", "post": "pen", "hierarch": "sitemap", "equipment": "toolbox", "service": "list"}
+MODEL = "gemini-3.1-flash-lite"
+# Font Awesome icons a feature may take.
+ICONS = ["map", "map-location-dot", "location-dot", "route", "compass", "globe", "earth-europe", "filter", "magnifying-glass",
+         "user-group", "users", "comments", "calendar-days", "clock", "hourglass-half", "chart-pie", "chart-line", "lock",
+         "shield-halved", "gamepad", "trophy", "medal", "note-sticky", "phone", "share-nodes", "wallet", "book", "book-open",
+         "music", "star", "heart", "face-smile", "moon", "bolt", "plug", "charging-station", "car", "camera", "pen", "list",
+         "sitemap", "toolbox", "bell", "flag", "circle-check"]
+PROMPT = """This is the App Store description of an iPhone app. Write the copy for the app's page on its developer's website.
+
+summary: one or two plain sentences, under 160 characters, saying what the app is and who it is for. No hype, no exclamation marks.
+features: the four to six things that matter most, as cards. Each title is two to four words; each text is one short line, under 70 characters, with no full stop at the end. Group related small features into one card rather than listing them all. Pick the icon that fits best.
+Write in the description's language, keep its spelling, and say nothing the description doesn't.
+
+<description>
+{}
+</description>"""
+SCHEMA = {
+    "type": "object",
+    "properties": {
+        "summary": {"type": "string"},
+        "features": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"title": {"type": "string"}, "text": {"type": "string"}, "fa": {"type": "string", "enum": ICONS}},
+            "required": ["title", "text", "fa"],
+            "additionalProperties": False,
+        }},
+    },
+    "required": ["summary", "features"],
+    "additionalProperties": False,
+}
 root = os.path.join(os.path.dirname(__file__), "..")
 
 def fetch(url, tries=3):
@@ -29,20 +53,27 @@ def fetch(url, tries=3):
             if attempt == tries - 1:
                 raise
 
-def split(description):
-    """The description's opening, and its feature list, written either as "- Title: text" lines or as a short title line over its text.
-    The page shows the opening as About and the list as Features, so nothing on it is said twice."""
-    found = [(match.start(), *match.groups()) for match in re.finditer(r"(?m)^[ \t]*[-•*–][ \t]*([^:\n]{2,40}):[ \t]*(.+)", description)]
-    if not found:
-        found = [(match.start(), match.group(1).strip(), match.group(2).strip())
-                 for match in re.finditer(r"(?m)(?:^|\n\n)([^\n]+)\n([^\n]+)", description)
-                 if len(match.group(1).split()) <= 6 and not match.group(1).rstrip().endswith((".", ":", "!"))]
-    # The opening stops at the first feature, without a "Key Features:" heading over the list.
-    opening = description[:found[0][0]] if found else description
-    opening = re.sub(r"\n[^\n]*features?:?\s*$", "", opening.strip(), flags=re.I).strip()
-    return opening, [{"title": title, "text": re.split(r"(?<=[.!?])\s", text, maxsplit=1)[0],
-                      "fa": next((icon for word, icon in ICONS.items() if word in title.lower()), "circle-check")}
-                     for _, title, text in found]
+def write(description, before):
+    """The summary and features for a description, from Gemini; the last ones written while the description is the same.
+    Should Gemini be out of reach (no key, or the free quota used up), the last ones stay, and the next run tries again."""
+    source = hashlib.sha256(description.encode()).hexdigest()
+    kept = {key: before[key] for key in ("source", "summary", "features") if key in before}
+    if before.get("source") == source:
+        return kept
+    request = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
+        data=json.dumps({
+            "contents": [{"parts": [{"text": PROMPT.format(description)}]}],
+            "generationConfig": {"responseMimeType": "application/json", "responseJsonSchema": SCHEMA},
+        }).encode(),
+        headers={"Content-Type": "application/json", "x-goog-api-key": os.environ.get("GEMINI_API_KEY", "")},
+    )
+    try:
+        response = json.loads(fetch(request))
+        return {"source": source, **json.loads(response["candidates"][0]["content"]["parts"][0]["text"])}
+    except (OSError, KeyError, IndexError, ValueError) as error:
+        print(f"  Gemini is out of reach, so the summary stays as it was: {error}")
+        return kept
 
 def accent(icon):
     """The icon's most common vivid colour, or a neutral blue for an icon without one."""
@@ -80,14 +111,14 @@ for listing in (result for result in lookup["results"] if result["wrapperType"] 
         open(f"{images}/{number}.jpg", "wb").write(fetch(url.rsplit("/", 1)[0] + "/600x0w.jpg"))
         screenshots.append(f"images/store/{number}.jpg")
 
-    opening, feature_list = split(listing["description"].strip())
+    path = f"{root}/_data/store/{app}.json"
+    before = json.load(open(path)) if os.path.exists(path) else {}
     store = {
         "name": listing["trackName"],
         "url": listing["trackViewUrl"].split("?")[0],
         "icon": "images/store/icon.png",
         "accent": accent(icon),
-        "about": opening,
-        "features": feature_list,
+        **write(listing["description"].strip(), before),
         "category": listing["primaryGenreName"],
         "age": listing["contentAdvisoryRating"],
         "size": f'{int(listing["fileSizeBytes"]) / 1e6:.1f} MB',
@@ -97,7 +128,7 @@ for listing in (result for result in lookup["results"] if result["wrapperType"] 
         "screenshots": screenshots,
     }
     os.makedirs(f"{root}/_data/store", exist_ok=True)
-    with open(f"{root}/_data/store/{app}.json", "w") as out:
+    with open(path, "w") as out:
         json.dump(store, out, indent=2, ensure_ascii=False)
         out.write("\n")
     print(f"{app}: {store['name']}, {len(store['features'])} features, {len(screenshots)} screenshots")

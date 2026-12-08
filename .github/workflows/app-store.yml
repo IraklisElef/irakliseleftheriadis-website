@@ -21,6 +21,8 @@ jobs:
           python-version: "3.12"
       - run: pip install pillow==12.3.0
       - run: python3 _tools/app_store.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Commit and rebuild
         env:
           GH_TOKEN: ${{ github.token }}

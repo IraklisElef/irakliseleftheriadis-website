@@ -3,36 +3,32 @@
   "url": "https://apps.apple.com/gr/app/one-plug/id6448866508",
   "icon": "images/store/icon.png",
   "accent": "#009ae2",
-  "about": "Introducing One Plug - the ultimate app for electric vehicle (EV) owners. With One Plug, you can effortlessly find EV chargers wherever you go, ensuring a seamless charging experience.",
+  "source": "e223e6c1a8660adcfed43252f70c5a80cc4c534fd3c3e71e6face0aa112586df",
+  "summary": "One Plug is a comprehensive charging station locator designed to help electric vehicle owners plan journeys and manage their charging needs.",
   "features": [
     {
       "title": "Global Charger Locator",
-      "text": "Discover charging stations worldwide, empowering you to plan your journeys with confidence.",
+      "text": "Discover and navigate to charging stations worldwide",
       "fa": "globe"
     },
     {
-      "title": "Add Locations",
-      "text": "Now you have the power to add any EV charging station to our comprehensive map.",
-      "fa": "location-dot"
+      "title": "Community Charging Map",
+      "text": "Add new locations and share photos or comments with others",
+      "fa": "map-location-dot"
     },
     {
-      "title": "Earn Points and Compete",
-      "text": "Take your charging game to the next level!",
-      "fa": "star"
-    },
-    {
-      "title": "Advanced Search and Filters",
-      "text": "Tailor your charging experience to your preferences.",
+      "title": "Advanced Search Filters",
+      "text": "Find chargers by connector type or speed with custom preferences",
       "fa": "filter"
     },
     {
-      "title": "Get Directions and Favourites",
-      "text": "Seamlessly navigate to the nearest charging station with map directions.",
-      "fa": "star"
+      "title": "Rewards and Leaderboard",
+      "text": "Earn points for contributions and compete with other EV users",
+      "fa": "trophy"
     },
     {
-      "title": "Dark and Light Modes",
-      "text": "Customise your app experience with the option to switch between dark and light modes.",
+      "title": "Personalised User Settings",
+      "text": "Save favourite locations and toggle between dark and light modes",
       "fa": "moon"
     }
   ],

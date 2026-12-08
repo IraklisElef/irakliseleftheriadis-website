@@ -16,8 +16,9 @@
       <img class="listing-icon" src="{{ base }}{{ app_icon }}" alt="">
       <div>
         <h1>{{ app_name }}</h1>
-        {%- if app.tagline %}
-        <p class="tagline">{{ app.tagline }}</p>
+        {%- assign summary = app.summary | default: store.summary | default: app.lede %}
+        {%- if summary %}
+        <p class="summary">{{ summary }}</p>
         {%- endif %}
         {% include stores.html app=app %}
       </div>
@@ -41,15 +42,6 @@
       </div>
     </section>
     {%- endif %}
-
-    <section class="listing-section">
-      {%- if store %}
-      <h2>About</h2>
-      <p class="description">{{ store.about | escape | newline_to_br }}</p>
-      {%- elsif app.lede %}
-      <p class="description">{{ app.lede }}</p>
-      {%- endif %}
-    </section>
 
     {%- assign features = app.features | default: store.features %}
     {%- if features.size > 0 %}
