@@ -18,7 +18,6 @@ ICONS = {"map": "map", "filter": "filter", "search": "magnifying-glass", "friend
          "manual": "book-open", "verse": "music", "countdown": "clock", "counter": "clock", "favourite": "star",
          "dark": "moon", "light": "sun", "location": "location-dot", "direction": "route", "global": "globe",
          "point": "star", "post": "pen", "hierarch": "sitemap", "equipment": "toolbox", "service": "list"}
-MAX_FEATURES = 9
 root = os.path.join(os.path.dirname(__file__), "..")
 
 def fetch(url, tries=3):
@@ -30,20 +29,20 @@ def fetch(url, tries=3):
             if attempt == tries - 1:
                 raise
 
-def features(description):
-    """The description's feature list, written either as "- Title: text" lines or as a short title line over its text."""
-    found = []
-    for line in description.splitlines():
-        match = re.match(r"\s*[-•*–]\s*([^:]{2,40}):\s*(.+)", line)
-        if match:
-            found.append(match.groups())
+def split(description):
+    """The description's opening, and its feature list, written either as "- Title: text" lines or as a short title line over its text.
+    The page shows the opening as About and the list as Features, so nothing on it is said twice."""
+    found = [(match.start(), *match.groups()) for match in re.finditer(r"(?m)^[ \t]*[-•*–][ \t]*([^:\n]{2,40}):[ \t]*(.+)", description)]
     if not found:
-        blocks = [block.strip().split("\n", 1) for block in re.split(r"\n\s*\n", description)]
-        found = [(title.strip(), text.strip()) for title, *rest in blocks for text in rest[:1]
-                 if len(title.split()) <= 6 and not title.rstrip().endswith((".", ":", "!"))]
-    return [{"title": title, "text": re.split(r"(?<=[.!?])\s", text, maxsplit=1)[0],
-             "fa": next((icon for word, icon in ICONS.items() if word in title.lower()), "circle-check")}
-            for title, text in found[:MAX_FEATURES]]
+        found = [(match.start(), match.group(1).strip(), match.group(2).strip())
+                 for match in re.finditer(r"(?m)(?:^|\n\n)([^\n]+)\n([^\n]+)", description)
+                 if len(match.group(1).split()) <= 6 and not match.group(1).rstrip().endswith((".", ":", "!"))]
+    # The opening stops at the first feature, without a "Key Features:" heading over the list.
+    opening = description[:found[0][0]] if found else description
+    opening = re.sub(r"\n[^\n]*features?:?\s*$", "", opening.strip(), flags=re.I).strip()
+    return opening, [{"title": title, "text": re.split(r"(?<=[.!?])\s", text, maxsplit=1)[0],
+                      "fa": next((icon for word, icon in ICONS.items() if word in title.lower()), "circle-check")}
+                     for _, title, text in found]
 
 def accent(icon):
     """The icon's most common vivid colour, or a neutral blue for an icon without one."""
@@ -81,13 +80,14 @@ for listing in (result for result in lookup["results"] if result["wrapperType"] 
         open(f"{images}/{number}.jpg", "wb").write(fetch(url.rsplit("/", 1)[0] + "/600x0w.jpg"))
         screenshots.append(f"images/store/{number}.jpg")
 
+    opening, feature_list = split(listing["description"].strip())
     store = {
         "name": listing["trackName"],
         "url": listing["trackViewUrl"].split("?")[0],
         "icon": "images/store/icon.png",
         "accent": accent(icon),
-        "description": listing["description"].strip(),
-        "features": features(listing["description"]),
+        "about": opening,
+        "features": feature_list,
         "category": listing["primaryGenreName"],
         "age": listing["contentAdvisoryRating"],
         "size": f'{int(listing["fileSizeBytes"]) / 1e6:.1f} MB',

@@ -45,8 +45,7 @@
     <section class="listing-section">
       {%- if store %}
       <h2>About</h2>
-      <p class="description clamped">{{ store.description | escape | newline_to_br }}</p>
-      <button class="more">more</button>
+      <p class="description">{{ store.about | escape | newline_to_br }}</p>
       {%- elsif app.lede %}
       <p class="description">{{ app.lede }}</p>
       {%- endif %}
@@ -118,16 +117,6 @@
     // The buttons beside the heading scroll the strip by what fits on screen.
     document.querySelector(".scroll-prev").addEventListener("click", () => strip.scrollBy({ left: -strip.clientWidth, behavior: "smooth" }));
     document.querySelector(".scroll-next").addEventListener("click", () => strip.scrollBy({ left: strip.clientWidth, behavior: "smooth" }));
-  </script>
-  {%- endif %}
-
-  {%- if store %}
-  <script>
-    // "more" opens the description in full and "less" folds it back; the button only shows when there is more to read.
-    const description = document.querySelector(".description.clamped");
-    const more = document.querySelector(".more");
-    if (description.scrollHeight <= description.clientHeight) more.remove();
-    more.addEventListener("click", () => more.textContent = description.classList.toggle("clamped") ? "more" : "less");
   </script>
   {%- endif %}
 
