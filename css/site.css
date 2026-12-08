@@ -160,10 +160,10 @@ a:hover { text-decoration: underline; }
 .intro { display: grid; grid-template-columns: 1fr 400px; gap: 56px; align-items: end; }
 .skills { padding: 24px; background: var(--card); border: 1px solid var(--line); border-radius: 22px; }
 .skills h2 { font-size: 17px; font-weight: 600; margin: 0 0 18px; }
-.skill { display: flex; align-items: center; gap: 14px; }
+.skill { display: flex; align-items: flex-start; gap: 14px; }
 .skill + .skill { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
 .skill i { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; font-size: 18px; color: var(--tint); background: color-mix(in srgb, var(--tint) 14%, transparent); }
-.skill b { display: block; font-size: 16px; color: var(--ink); }
+.skill b { display: block; font-size: 16px; line-height: 20px; margin: -4px 0 2px; color: var(--ink); }
 .skill span { color: var(--muted); font-size: 15px; line-height: 1.4; }
 
 /* Home: a card per app, on its cover, its screenshot rising from the bottom edge. */
