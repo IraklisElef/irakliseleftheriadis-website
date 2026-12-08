@@ -47,7 +47,6 @@ for app in apps:
         "requires": f'iOS {listing["minimumOsVersion"]} or later',
         "languages": [LANGUAGES.get(code, code) for code in listing.get("languageCodesISO2A", [])],
         "price": listing["formattedPrice"],
-        "seller": listing["sellerName"],
         "screenshots": screenshots,
     }
     os.makedirs(f"{root}/_data/store", exist_ok=True)
