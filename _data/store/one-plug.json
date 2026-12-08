@@ -3,32 +3,37 @@
   "url": "https://apps.apple.com/gr/app/one-plug/id6448866508",
   "icon": "images/store/icon.png",
   "accent": "#009ae2",
-  "source": "e223e6c1a8660adcfed43252f70c5a80cc4c534fd3c3e71e6face0aa112586df",
-  "summary": "One Plug is a comprehensive charging station locator designed to help electric vehicle owners plan journeys and manage their charging needs.",
+  "source": "2bfb9aaf8e32271b9dbab63a04dc65835f62d95448ed3cad6149e518fb023792",
+  "summary": "One Plug is a navigation and community platform for electric vehicle owners to locate charging stations globally.",
   "features": [
     {
       "title": "Global Charger Locator",
-      "text": "Discover and navigate to charging stations worldwide",
+      "text": "Access a worldwide database of EV charging stations",
       "fa": "globe"
     },
     {
-      "title": "Community Charging Map",
-      "text": "Add new locations and share photos or comments with others",
+      "title": "Add New Locations",
+      "text": "Contribute charging stations to the map for other users",
       "fa": "map-location-dot"
     },
     {
-      "title": "Advanced Search Filters",
-      "text": "Find chargers by connector type or speed with custom preferences",
-      "fa": "filter"
-    },
-    {
-      "title": "Rewards and Leaderboard",
-      "text": "Earn points for contributions and compete with other EV users",
+      "title": "Gamified Community Features",
+      "text": "Earn points and compete on the leaderboard for your contributions",
       "fa": "trophy"
     },
     {
-      "title": "Personalised User Settings",
-      "text": "Save favourite locations and toggle between dark and light modes",
+      "title": "Advanced Search Filters",
+      "text": "Refine results by connector type and charging speed",
+      "fa": "filter"
+    },
+    {
+      "title": "Directions and Favourites",
+      "text": "Navigate to stations and save your preferred spots",
+      "fa": "route"
+    },
+    {
+      "title": "Custom Interface Themes",
+      "text": "Switch between dark and light modes for optimal visibility",
       "fa": "moon"
     }
   ],

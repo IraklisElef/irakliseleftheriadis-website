@@ -22,7 +22,7 @@ ICONS = ["map", "map-location-dot", "location-dot", "route", "compass", "globe",
 PROMPT = """This is the App Store description of an iPhone app. Write the copy for the app's page on its developer's website.
 
 summary: one or two plain sentences, under 160 characters, saying what the app is and who it is for. No hype, no exclamation marks.
-features: the four to six things that matter most, as cards. Each title is two to four words; each text is one short line, under 70 characters, with no full stop at the end. Group related small features into one card rather than listing them all. Pick the icon that fits best.
+features: exactly six cards, or exactly nine when the app has that many clearly distinct things, so they fill rows of three. Each title is two to four words; each text is one short line, under 70 characters, with no full stop at the end. Group related small features into one card rather than listing them all. Pick the icon that fits best.
 Write in the description's language, keep its spelling, and say nothing the description doesn't.
 
 <description>
@@ -56,7 +56,8 @@ def fetch(url, tries=3):
 def write(description, before):
     """The summary and features for a description, from Gemini; the last ones written while the description is the same.
     Should Gemini be out of reach (no key, or the free quota used up), the last ones stay, and the next run tries again."""
-    source = hashlib.sha256(description.encode()).hexdigest()
+    # A new prompt counts as a change too, so the copy follows it.
+    source = hashlib.sha256((PROMPT + description).encode()).hexdigest()
     kept = {key: before[key] for key in ("source", "summary", "features") if key in before}
     if before.get("source") == source:
         return kept
@@ -70,10 +71,16 @@ def write(description, before):
     )
     try:
         response = json.loads(fetch(request))
-        return {"source": source, **json.loads(response["candidates"][0]["content"]["parts"][0]["text"])}
+        written = json.loads(response["candidates"][0]["content"]["parts"][0]["text"])
     except (OSError, KeyError, IndexError, ValueError) as error:
         print(f"  Gemini is out of reach, so the summary stays as it was: {error}")
         return kept
+    # The cards fill rows of three: six, or nine.
+    if len(written["features"]) < 6:
+        print(f"  Gemini wrote {len(written['features'])} features, too few for two rows, so the summary stays as it was")
+        return kept
+    written["features"] = written["features"][:9 if len(written["features"]) >= 9 else 6]
+    return {"source": source, **written}
 
 def accent(icon):
     """The icon's most common vivid colour, or a neutral blue for an icon without one."""

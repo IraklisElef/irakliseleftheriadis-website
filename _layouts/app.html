@@ -64,14 +64,26 @@
     {%- if store %}
     <section class="listing-section">
       <h2>Information</h2>
-      <dl class="info-list">
-        <div><dt>Size</dt><dd>{{ store.size }}</dd></div>
-        <div><dt>Category</dt><dd>{{ store.category }}</dd></div>
-        <div><dt>Compatibility</dt><dd>{{ store.requires }}</dd></div>
-        <div><dt>Languages</dt><dd>{{ store.languages | join: ", " }}</dd></div>
-        <div><dt>Age rating</dt><dd>{{ store.age }}</dd></div>
-        <div><dt>Price</dt><dd>{{ store.price }}</dd></div>
-      </dl>
+      <div class="features">
+        {%- assign languages = store.languages | join: ", " %}
+        {%- assign info = "hard-drive|Size|" | append: store.size
+          | append: "~layer-group|Category|" | append: store.category
+          | append: "~mobile-screen|Compatibility|" | append: store.requires
+          | append: "~language|Languages|" | append: languages
+          | append: "~user-shield|Age rating|" | append: store.age
+          | append: "~tag|Price|" | append: store.price
+          | split: "~" %}
+        {%- for row in info %}
+        {%- assign cell = row | split: "|" %}
+        <div class="feature">
+          <i class="fa-solid fa-{{ cell[0] }}" aria-hidden="true"></i>
+          <div>
+            <h3>{{ cell[1] }}</h3>
+            <p>{{ cell[2] }}</p>
+          </div>
+        </div>
+        {%- endfor %}
+      </div>
     </section>
     {%- endif %}
   </main>
