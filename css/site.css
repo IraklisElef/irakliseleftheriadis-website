@@ -34,6 +34,8 @@
 @media (prefers-color-scheme: dark) {
   :root.site { --paper: #0a0c0f; }
 }
+/* The home band glows faintly behind the photo and name. */
+.site body > .band { background: radial-gradient(700px 420px at 18% 35%, color-mix(in srgb, var(--tint) 30%, transparent), transparent 70%), radial-gradient(600px 400px at 85% 20%, color-mix(in srgb, var(--tint) 16%, transparent), transparent 70%), var(--band); }
 /* Their headings are set in Poppins, as on the old site; the app pages keep the system font. */
 .site h1, .site h2, .site h3 { font-family: Poppins, -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: -.01em; }
 
@@ -171,6 +173,10 @@ a:hover { text-decoration: underline; }
 .app-band .app img { width: 64px; height: 64px; border-radius: 15px; }
 .app-band .app h3 { font-size: 22px; color: var(--ink); }
 .app-band .app span span { display: block; }
+/* The first store screenshots rise from the bottom edge, cut off by it. */
+.app-band .peek { display: flex; justify-content: center; gap: 12px; height: clamp(150px, 36vw, 230px); margin: 24px 0 -28px; overflow: hidden; }
+.app-band .peek img { width: calc((100% - 24px) / 3); height: auto; align-self: flex-start; border-radius: 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, .28); transition: transform .3s; }
+.app-band:hover .peek img { transform: translateY(-8px); }
 /* Where each app runs, at the far end of its card. */
 .app-band .platforms { margin-left: auto; display: flex; gap: 12px; font-size: 20px; color: var(--ink); opacity: .7; }
 /* The cover darkens behind the name and tagline, fading out across the card. */
