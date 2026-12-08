@@ -83,6 +83,10 @@ a:hover { text-decoration: underline; }
 .stores { display: flex; flex-wrap: wrap; gap: 10px; }
 .store:hover { opacity: .85; }
 .store img { display: block; height: 48px; width: auto; }
+/* The grey edge from the official black badges, which keeps them apart from a dark page. */
+.store img { box-shadow: 0 0 0 1px #a6a6a6; }
+.store .apple { border-radius: 8px; }
+.store .google { border-radius: 6px; }
 
 /* App landing: laid out like an App Store listing, its head in the band. */
 /* The icon is as tall as the text beside it: the name, two lines of summary and the badges. */
@@ -119,9 +123,9 @@ a:hover { text-decoration: underline; }
 .info .feature p { color: var(--ink); }
 
 /* The closing block: icon, then name and badges beside it, as in the hero. */
-.closing { display: flex; align-items: center; gap: 24px; padding-top: 48px; padding-bottom: 24px; }
+.closing { display: flex; align-items: center; gap: 24px; padding-bottom: 40px; }
 .closing > img { flex: none; width: 112px; height: 112px; border-radius: 22%; box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 8px 24px rgba(0, 0, 0, .14); }
-.closing h2 { margin: 0 0 14px; }
+.closing h3 { font-size: 20px; margin: 0 0 14px; }
 
 /* The screenshot viewer, open over the page. */
 .viewer { padding: 0; border: 0; background: none; max-width: none; max-height: none; overflow: visible; }

@@ -88,11 +88,14 @@
     {%- endif %}
 
     {%- comment %} The page ends where it began, so the download is at hand after reading. {% endcomment %}
-    <section class="listing-section closing">
-      <img src="{{ base }}{{ app_icon }}" alt="">
-      <div>
-        <h2>{{ app_name }}</h2>
-        {% include stores.html app=app %}
+    <section class="listing-section">
+      <h2>Download</h2>
+      <div class="closing">
+        <img src="{{ base }}{{ app_icon }}" alt="">
+        <div>
+          <h3>{{ app_name }}</h3>
+          {% include stores.html app=app %}
+        </div>
       </div>
     </section>
   </main>
