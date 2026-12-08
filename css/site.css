@@ -47,6 +47,7 @@ a:hover { text-decoration: underline; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 600; font-size: 17px; }
 .brand:hover { text-decoration: none; }
 .brand img { width: 30px; height: 30px; border-radius: 7px; }
+.back i { font-size: 14px; color: var(--muted); }
 .bar nav { display: flex; gap: 22px; font-size: 15px; white-space: nowrap; }
 .bar nav a { color: var(--muted); }
 .bar nav a:hover, .bar nav a[aria-current] { color: var(--ink); text-decoration: none; }

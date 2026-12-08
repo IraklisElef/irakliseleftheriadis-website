@@ -1,8 +1,8 @@
 <header class="wrap bar">
   {%- if app and page.layout == "app" %}
-  <span></span>
+  <a class="brand back" href="/#apps"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i>All apps</a>
   {%- elsif app %}
-  <a class="brand" href="/{{ page.app }}/"><img src="/{{ page.app }}/{{ app.icon }}" alt="">{{ app.name }}</a>
+  <a class="brand back" href="/{{ page.app }}/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i><img src="/{{ page.app }}/{{ app.icon }}" alt="">{{ app.name }}</a>
   {%- else %}
   <a class="brand" href="/">Iraklis Eleftheriadis</a>
   {%- endif %}
