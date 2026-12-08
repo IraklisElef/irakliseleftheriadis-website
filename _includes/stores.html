@@ -1,0 +1,6 @@
+<div class="stores">
+  <a class="store" href="https://apps.apple.com/app/id{{ include.app.app_store_id }}"><img src="/images/badges/app-store.png" alt="Download on the App Store"></a>
+  {%- if include.app.play_store %}
+  <a class="store" href="https://play.google.com/store/apps/details?id={{ include.app.play_store }}"><img src="/images/badges/google-play.png" alt="Get it on Google Play"></a>
+  {%- endif %}
+</div>

@@ -2,12 +2,29 @@
   {%- for entry in site.data.apps %}
   {%- assign id = entry[0] %}
   {%- assign item = entry[1] %}
-  <a class="app-card" href="/{{ id }}/" style="--app: {{ item.accent }}; --app-dark: {{ item.accent_dark | default: item.accent }};">
-    <span class="app-card-head">
-      <img src="/{{ id }}/{{ item.icon }}" alt="">
-      <span><b>{{ item.name }}</b>{{ item.tagline }}</span>
-    </span>
-    <img class="app-card-shot" src="/{{ id }}/{{ item.screenshot }}" alt="" loading="lazy">
-  </a>
+  {%- assign base = "/" | append: id | append: "/" %}
+  <section class="band app-band" style="--band: color-mix(in srgb, {{ item.accent }} 16%, var(--paper));">
+    <picture class="cover{% if item.cover_scrim %} scrim{% endif %}" aria-hidden="true">
+      {%- if item.cover_dark %}
+      <source srcset="{{ base }}{{ item.cover_dark }}" media="(prefers-color-scheme: dark)">
+      {%- endif %}
+      <img src="{{ base }}{{ item.cover }}" alt="" loading="lazy">
+    </picture>
+    <div class="app-band-inner">
+      <a class="app-band-shot" href="{{ base }}"><img src="{{ base }}{{ item.screenshot }}" alt="{{ item.name }} on iPhone" loading="lazy"></a>
+      <div class="app-band-info">
+        <a class="app" href="{{ base }}">
+          <img src="{{ base }}{{ item.icon }}" alt="">
+          <div>
+            <h3>{{ item.name }}</h3>
+            <span>{{ item.price }}</span>
+          </div>
+        </a>
+        <p class="tagline">{{ item.tagline }}</p>
+        {% include stores.html app=item %}
+        <a class="more" href="{{ base }}">More about {{ item.name }} <i class="fa-solid fa-chevron-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
   {%- endfor %}
 </div>
