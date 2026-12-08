@@ -64,7 +64,7 @@
     {%- if store %}
     <section class="listing-section">
       <h2>Information</h2>
-      <div class="features">
+      <div class="features info">
         {%- assign languages = store.languages | join: ", " %}
         {%- assign info = "hard-drive|Size|" | append: store.size
           | append: "~layer-group|Category|" | append: store.category
@@ -86,6 +86,13 @@
       </div>
     </section>
     {%- endif %}
+
+    {%- comment %} The page ends where it began, so the download is at hand after reading. {% endcomment %}
+    <section class="listing-section closing">
+      <img src="{{ base }}{{ app_icon }}" alt="">
+      <h2>{{ app_name }}</h2>
+      {% include stores.html app=app %}
+    </section>
   </main>
 
   {%- if store.screenshots %}
