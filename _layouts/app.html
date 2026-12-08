@@ -50,19 +50,33 @@
     </figure>
     {%- endfor %}
   </section>
-  {%- comment %} A screenshot opens full size over the page; a click anywhere or Esc closes it. {% endcomment %}
+  {%- comment %} A screenshot opens full size over the page. The arrows, or the arrow keys, step through the others; a click anywhere else or Esc closes it. {% endcomment %}
   <dialog class="viewer" aria-label="Screenshot">
     <button class="close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <button class="prev" aria-label="Previous"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+    <button class="next" aria-label="Next"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
     <img alt="">
   </dialog>
   <script>
     const viewer = document.querySelector(".viewer");
-    document.querySelectorAll(".gallery a").forEach(link => link.addEventListener("click", event => {
+    const shots = [...document.querySelectorAll(".gallery a")];
+    let current = 0;
+    const show = index => {
+      current = (index + shots.length) % shots.length;
+      viewer.querySelector("img").src = shots[current].href;
+      viewer.querySelector("img").alt = shots[current].querySelector("img").alt;
+    };
+    shots.forEach((link, index) => link.addEventListener("click", event => {
       event.preventDefault();
-      viewer.querySelector("img").src = link.href;
-      viewer.querySelector("img").alt = link.querySelector("img").alt;
+      show(index);
       viewer.showModal();
     }));
+    viewer.querySelector(".prev").addEventListener("click", event => { event.stopPropagation(); show(current - 1); });
+    viewer.querySelector(".next").addEventListener("click", event => { event.stopPropagation(); show(current + 1); });
+    viewer.addEventListener("keydown", event => {
+      if (event.key === "ArrowLeft") show(current - 1);
+      if (event.key === "ArrowRight") show(current + 1);
+    });
     viewer.addEventListener("click", () => viewer.close());
   </script>
   {%- endif %}

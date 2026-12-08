@@ -55,7 +55,10 @@ a:hover { text-decoration: underline; }
 
 .wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding-left: 16px; padding-right: 16px; }
 
-/* Bar */
+/* Bar: fixed at the top, so the band leaves room for it; it gains a backdrop once the page scrolls under it. */
+.band { padding-top: 76px; }
+.band > .top { position: fixed; top: 0; left: 0; right: 0; z-index: 10; transition: background-color .2s ease, box-shadow .2s ease; }
+.scrolled .top { background: color-mix(in srgb, var(--paper) 82%, transparent); -webkit-backdrop-filter: saturate(180%) blur(16px); backdrop-filter: saturate(180%) blur(16px); box-shadow: 0 1px 0 var(--line); }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 22px; padding-bottom: 22px; }
 .brand { display: flex; align-items: center; min-height: 32px; gap: 10px; color: var(--ink); font-weight: 600; font-size: 17px; }
 .brand:hover { text-decoration: none; }
@@ -102,7 +105,12 @@ a:hover { text-decoration: underline; }
 .viewer { padding: 0; border: 0; background: none; max-width: none; max-height: none; overflow: visible; cursor: zoom-out; }
 .viewer::backdrop { background: rgba(0, 0, 0, .82); }
 .viewer img { display: block; width: auto; height: auto; max-width: calc(100vw - 32px); max-height: 90vh; }
-.viewer .close { position: fixed; top: 16px; right: 16px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .16); color: #fff; font-size: 20px; cursor: pointer; }
+.viewer button { position: fixed; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .16); color: #fff; font-size: 20px; cursor: pointer; }
+.viewer button:hover { background: rgba(255, 255, 255, .28); }
+.viewer .close { top: 16px; right: 16px; }
+.viewer .prev, .viewer .next { top: 50%; transform: translateY(-50%); }
+.viewer .prev { left: 16px; }
+.viewer .next { right: 16px; }
 
 /* Page head: the heading every non-landing page opens with, inside the band. */
 .page-head { padding-top: 24px; padding-bottom: 56px; }
