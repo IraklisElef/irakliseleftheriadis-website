@@ -6,8 +6,7 @@
   {%- for extra in app.extra_pages %}
   <a href="/{{ page.app }}/{{ extra.path }}/">{{ extra.title }}</a>
   {%- endfor %}
-  {%- else %}
-  <a href="/#apps">Apps</a>
+  {%- elsif page.url == "/" %}
   <a href="/contact/">Contact</a>
   {%- endif %}
 </nav>

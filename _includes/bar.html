@@ -1,10 +1,13 @@
 <header class="wrap bar">
   {%- if app and page.layout == "app" %}
-  <a class="brand back" href="/#apps"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i>All apps</a>
+  <a class="brand back" href="/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i>All apps</a>
   {%- elsif app %}
   <a class="brand back" href="/{{ page.app }}/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i><img src="/{{ page.app }}/{{ app.icon }}" alt="">{{ app.name }}</a>
-  {%- else %}
+  {%- elsif page.url == "/" %}
   <a class="brand" href="/">Iraklis Eleftheriadis</a>
+  {%- else %}
+  {%- comment %} Shared pages (contact) go back to wherever on the site you came from. {% endcomment %}
+  <a class="brand back" href="/" onclick="if (document.referrer.startsWith(location.origin)) { history.back(); return false; }"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i>Back</a>
   {%- endif %}
   {% include nav.html %}
 </header>

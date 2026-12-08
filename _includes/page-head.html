@@ -1,4 +1,5 @@
-<div class="wrap page-head">
+<div class="wrap page-head{% if page.showcase %} showcase{% endif %}">
+  <div>
   {%- if page.avatar %}
   <img class="avatar" src="{{ page.avatar }}" alt="">
   {%- endif %}
@@ -11,5 +12,13 @@
   {%- endif %}
   {%- if page.action %}
   <a class="button" href="{{ page.action.href }}">{{ page.action.label }}</a>
+  {%- endif %}
+  </div>
+  {%- if page.showcase %}
+  <div class="showcase-icons" aria-hidden="true">
+    {%- for entry in site.data.apps %}
+    <img src="/{{ entry[0] }}/{{ entry[1].icon }}" alt="">
+    {%- endfor %}
+  </div>
   {%- endif %}
 </div>
