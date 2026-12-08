@@ -1,6 +1,6 @@
 {%- assign app = site.data.apps[page.app] -%}
 <!doctype html>
-<html lang="en">
+<html lang="en"{% unless app %} class="site"{% endunless %}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,5 +18,5 @@
   {%- endif %}
   <link rel="stylesheet" href="/css/site.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <style>:root { --accent: {{ app.accent | default: "#1f9e4a" }}; --accent-dark: {{ app.accent_dark | default: app.accent | default: "#34c759" }}; }</style>
+  <style>:root { --accent: {{ app.accent | default: "#1a8fe3" }}; --accent-dark: {{ app.accent_dark | default: app.accent | default: "#5ab4ff" }}; }</style>
 </head>

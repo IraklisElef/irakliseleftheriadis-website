@@ -24,6 +24,18 @@
   }
 }
 
+/* Home and contact (no app): light blue, with the band and cards tinted by it. */
+:root.site {
+  --paper: #f6f8fb;
+  --band: color-mix(in srgb, var(--tint) 14%, var(--paper));
+  --card: color-mix(in srgb, var(--tint) 6%, var(--paper));
+  --line: color-mix(in srgb, var(--tint) 18%, var(--paper));
+}
+@media (prefers-color-scheme: dark) {
+  :root.site { --paper: #0a0c0f; }
+}
+.site .section h2 { color: var(--tint); }
+
 * { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; }
