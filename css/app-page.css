@@ -84,7 +84,24 @@ a:hover { text-decoration: underline; }
 .feature h3 { font-size: 17px; margin: 2px 0 2px; }
 .feature p { font-size: 15px; color: var(--muted); margin: 0; }
 
-/* Legal and contact */
+/* Contact */
+.contact { text-align: center; padding-top: 48px; padding-bottom: 72px; max-width: 560px; }
+.contact .mail { width: 56px; height: 56px; }
+.contact h1 { font-size: clamp(30px, 5vw, 40px); letter-spacing: -.02em; line-height: 1.15; margin: 18px 0 10px; }
+.contact p { color: var(--muted); margin: 0 0 28px; }
+.button { display: inline-block; background: var(--tint); color: #fff; font-weight: 600; padding: 13px 24px; border-radius: 999px; overflow-wrap: anywhere; }
+.button:hover { text-decoration: none; opacity: .88; }
+.contact .note { display: block; margin-top: 14px; font-size: 14px; color: var(--muted); }
+.apps { max-width: 560px; padding-top: 48px; }
+.apps h2 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 12px; }
+.app-link { display: flex; align-items: center; gap: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px; color: var(--ink); }
+.app-link:hover { text-decoration: none; border-color: var(--muted); }
+.app-link img { width: 48px; height: 48px; border-radius: 11px; }
+.app-link b { display: block; }
+.app-link span { color: var(--muted); font-size: 15px; line-height: 1.35; }
+.app-link b { color: var(--ink); font-size: 17px; }
+
+/* Legal */
 .legal { padding-top: 32px; padding-bottom: 24px; }
 .legal h1 { font-size: clamp(30px, 5vw, 40px); letter-spacing: -.02em; line-height: 1.15; margin: 0 0 6px; }
 .legal .updated { color: var(--muted); margin: 0 0 28px; }
