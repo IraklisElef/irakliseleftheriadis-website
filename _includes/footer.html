@@ -1,8 +1,6 @@
 <footer>
-  <div class="wrap{% if include.narrow %} narrow{% endif %}">
+  <div class="wrap">
     <span>© {{ site.time | date: "%Y" }} <a href="/">Iraklis Eleftheriadis</a></span>
-    {%- if app %}
     {% include nav.html %}
-    {%- endif %}
   </div>
 </footer>

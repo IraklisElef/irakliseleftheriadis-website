@@ -3,10 +3,8 @@ layout: legal
 app: apolyomai
 title: Terms of Use
 permalink: /apolyomai/terms/
+updated: May 15, 2026
 ---
-**Last updated**
-May 15, 2026
-
 # AGREEMENT TO OUR LEGAL TERMS
 <br>
 We are Iraklis Eleftheriadis ('Company', 'we', 'us', or 'our'), a company registered in Greece at Solonos 14, Alexandroupoli, Evros 68100. Our VAT number is 168204784.

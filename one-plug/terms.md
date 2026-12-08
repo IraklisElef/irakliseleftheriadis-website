@@ -3,10 +3,8 @@ layout: legal
 app: one-plug
 title: Terms of Use
 permalink: /one-plug/terms/
+updated: January 23, 2024
 ---
-**Last updated**
-January 23, 2024
-
 # AGREEMENT TO OUR LEGAL TERMS
 <br>
 We are Iraklis Eleftheriadis (One Plug) ('Company', 'we', 'us', or 'our'), a company registered in Greece, Alexandroupoli. Our VAT number is EL168204784.

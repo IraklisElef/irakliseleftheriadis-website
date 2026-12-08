@@ -5,4 +5,4 @@ url: https://www.irakliseleftheriadis.com
 markdown: kramdown
 kramdown:
   input: GFM
-exclude: [_tools, scss, prepros-6.config, README.md]
+exclude: [_tools, README.md]

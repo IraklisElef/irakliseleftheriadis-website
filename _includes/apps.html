@@ -1,0 +1,10 @@
+<div class="apps">
+  {%- for entry in site.data.apps %}
+  {%- assign id = entry[0] %}
+  {%- assign item = entry[1] %}
+  <a class="app-link" href="/{{ id }}/">
+    <img src="/{{ id }}/{{ item.icon }}" alt="">
+    <span><b>{{ item.name }}</b>{{ item.tagline }}</span>
+  </a>
+  {%- endfor %}
+</div>

@@ -1,0 +1,10 @@
+<header class="wrap bar">
+  {%- if app and page.layout == "app" %}
+  <span></span>
+  {%- elsif app %}
+  <a class="brand" href="/{{ page.app }}/"><img src="/{{ page.app }}/{{ app.icon }}" alt="">{{ app.name }}</a>
+  {%- else %}
+  <a class="brand" href="/">Iraklis Eleftheriadis</a>
+  {%- endif %}
+  {% include nav.html %}
+</header>

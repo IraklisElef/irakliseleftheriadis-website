@@ -1,0 +1,14 @@
+{%- include head.html -%}
+<body>
+  <div class="band">
+    {% include bar.html %}
+    {% include page-head.html %}
+  </div>
+
+  <main class="wrap">
+{{ content }}
+  </main>
+
+  {% include footer.html %}
+</body>
+</html>

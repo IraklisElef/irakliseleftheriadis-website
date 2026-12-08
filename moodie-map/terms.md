@@ -3,10 +3,8 @@ layout: legal
 app: moodie-map
 title: Terms of Use
 permalink: /moodie-map/terms/
+updated: July 24, 2025
 ---
-**Last updated**
-Last updated July 24, 2025
-
 # AGREEMENT TO OUR LEGAL TERMS
 <br>
 We are Iraklis Eleftheriadis ('Company', 'we', 'us', or 'our'), a company registered in Greece at Solonos 14, Alexandroupoli 681 00, Greece, Alexandroupoli, Evros 681 00. Our VAT number is EL168204784.

@@ -5,15 +5,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} – {% endif %}{% if app %}{{ app.name }}{% else %}{{ site.title }}{% endif %}</title>
-  <meta name="description" content="{{ page.description | default: app.lede | default: app.tagline }}">
+  <meta name="description" content="{{ page.description | default: page.lede | default: app.lede | default: app.tagline }}">
   {%- if app %}
   <meta name="apple-itunes-app" content="app-id={{ app.app_store_id }}">
   <meta property="og:title" content="{{ app.name }} – {{ app.tagline }}">
   <meta property="og:image" content="{{ site.url }}/{{ page.app }}/{{ app.icon }}">
   <link rel="icon" href="/{{ page.app }}/{{ app.icon }}">
   <link rel="apple-touch-icon" href="/{{ page.app }}/{{ app.icon }}">
+  {%- else %}
+  <link rel="icon" href="/images/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png">
   {%- endif %}
-  <link rel="stylesheet" href="/css/app-page.css">
+  <link rel="stylesheet" href="/css/site.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <style>:root { --accent: {{ app.accent | default: "#1f9e4a" }}; --accent-dark: {{ app.accent_dark | default: app.accent | default: "#34c759" }}; }</style>
 </head>

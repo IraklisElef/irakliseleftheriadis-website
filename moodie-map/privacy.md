@@ -3,10 +3,8 @@ layout: legal
 app: moodie-map
 title: Privacy Policy
 permalink: /moodie-map/privacy/
+updated: July 24, 2025
 ---
-
-**Last updated** 
-Last updated July 24, 2025
 
 This Privacy Notice for Iraklis Eleftheriadis ('we', 'us', or 'our'), describes how and why we might access, collect, store, use, and/or share ('process') your personal information when you use our services ('Services'), including when you:
 

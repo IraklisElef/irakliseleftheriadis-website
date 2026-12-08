@@ -3,10 +3,8 @@ layout: legal
 app: apolyomai
 title: Privacy Policy
 permalink: /apolyomai/privacy/
+updated: May 15, 2026
 ---
-
-**Last updated** 
-May 15, 2026
 
 This privacy notice for Iraklis Eleftheriadis ('we', 'us', or 'our'), describes how and why we might collect, store, use, and/or share ('process') your information when you use our services ('Services'), such as when you:
 

@@ -1,0 +1,15 @@
+<div class="wrap page-head">
+  {%- if page.avatar %}
+  <img class="avatar" src="{{ page.avatar }}" alt="">
+  {%- endif %}
+  <h1>{{ page.heading | default: page.title }}</h1>
+  {%- if page.lede %}
+  <p class="lede">{{ page.lede }}</p>
+  {%- endif %}
+  {%- if page.updated %}
+  <p class="lede">Last updated {{ page.updated }}</p>
+  {%- endif %}
+  {%- if page.action %}
+  <a class="button" href="{{ page.action.href }}">{{ page.action.label }}</a>
+  {%- endif %}
+</div>

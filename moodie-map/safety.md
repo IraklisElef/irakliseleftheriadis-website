@@ -3,10 +3,8 @@ layout: legal
 app: moodie-map
 title: Safety
 permalink: /moodie-map/safety/
+updated: Aug 15, 2025
 ---
-**Last updated**
-Last updated Aug 15, 2025
-
 # CHILD SAFETY STANDARDS
 <br>
 At Moodie Map, the safety and protection of children and minors is a top priority. Our app is committed to preventing child sexual abuse and exploitation (CSAE) and providing a safe environment for all users.

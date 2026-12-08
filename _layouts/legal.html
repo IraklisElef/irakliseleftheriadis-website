@@ -1,20 +1,16 @@
 {%- include head.html -%}
 <body>
-  <header class="wrap narrow bar">
-    <a class="brand" href="/{{ page.app }}/"><img src="/{{ page.app }}/{{ app.icon }}" alt="">{{ app.name }}</a>
-    {% include nav.html %}
-  </header>
+  <div class="band">
+    {% include bar.html %}
+    {% include page-head.html %}
+  </div>
 
-  <main class="wrap narrow legal">
-    <h1>{{ page.title }}</h1>
-    {%- if page.updated %}
-    <p class="updated">Last updated {{ page.updated }}</p>
-    {%- endif %}
+  <main class="wrap legal">
     <article class="card">
 {{ content }}
     </article>
   </main>
 
-  {% include footer.html narrow=true %}
+  {% include footer.html %}
 </body>
 </html>

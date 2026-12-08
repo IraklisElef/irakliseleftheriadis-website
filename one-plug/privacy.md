@@ -3,10 +3,8 @@ layout: legal
 app: one-plug
 title: Privacy Policy
 permalink: /one-plug/privacy/
+updated: January 23, 2024
 ---
-**Last updated** 
-January 23, 2024
-
 This privacy notice for Iraklis Eleftheriadis (One Plug) ('we', 'us', or 'our'), describes how and why we might collect, store, use, and/or share ('process') your information when you use our services ('Services'), such as when you:
 
 - Download and use our mobile application (One Plug), or any other application of ours that links to this privacy notice
