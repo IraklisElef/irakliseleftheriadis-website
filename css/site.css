@@ -24,16 +24,15 @@
   }
 }
 
-/* Home (no app): light blue all the way down, the page the same tint as the band. */
+/* Home and contact (no app): light blue, with the band and cards tinted by it. */
 :root.site {
-  --base: #f6f8fb;
-  --band: color-mix(in srgb, var(--tint) 14%, var(--base));
-  --paper: var(--band);
-  --card: color-mix(in srgb, var(--tint) 6%, var(--base));
-  --line: color-mix(in srgb, var(--tint) 26%, var(--base));
+  --paper: #f6f8fb;
+  --band: color-mix(in srgb, var(--tint) 14%, var(--paper));
+  --card: color-mix(in srgb, var(--tint) 6%, var(--paper));
+  --line: color-mix(in srgb, var(--tint) 18%, var(--paper));
 }
 @media (prefers-color-scheme: dark) {
-  :root.site { --base: #0a0c0f; }
+  :root.site { --paper: #0a0c0f; }
 }
 /* Their headings are set in Poppins, as on the old site; the app pages keep the system font. */
 .site h1, .site h2, .site h3 { font-family: Poppins, -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: -.01em; }
