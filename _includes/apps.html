@@ -5,7 +5,6 @@
   {%- assign store = site.data.store[id] %}
   {%- assign base = "/" | append: id | append: "/" %}
   {%- assign name = item.name | default: store.name %}
-  {%- assign shot = item.screenshot | default: store.screenshots.first %}
   <a class="band app-band" href="{{ base }}" style="--band: color-mix(in srgb, {{ item.accent | default: store.accent }} 16%, var(--paper));">
     {%- if item.cover %}
     <picture class="cover{% if item.cover_scrim %} scrim{% endif %}" aria-hidden="true">
@@ -22,9 +21,6 @@
         <span>{{ item.tagline }}</span>
       </span>
     </span>
-    {%- if shot %}
-    <img class="app-band-shot" src="{{ base }}{{ shot }}" alt="{{ name }} on iPhone" loading="lazy">
-    {%- endif %}
   </a>
   {%- endfor %}
 </div>

@@ -5,7 +5,6 @@ app_store_id: "6843924387"
 accent: "#1f9e4a"
 accent_dark: "#34c759"
 icon: images/icon.png
-screenshot: images/placeholder.svg
 cover: images/cover-light.svg
 cover_dark: images/cover-dark.svg
 features:

@@ -4,6 +4,5 @@ app_store_id: "6504982905"
 play_store: com.iraklis.Apolyomai
 accent: "#4D702F"
 accent_dark: "#7FA65A"
-screenshot: images/screenshot.png
 cover: images/cover.jpg
 cover_scrim: true

@@ -4,6 +4,5 @@ app_store_id: "6448866508"
 play_store: com.iraklis.Chargit
 accent: "#00A0EA"
 accent_dark: "#33B6F0"
-screenshot: images/screenshot.png
 cover: images/cover.jpg
 cover_scrim: true
