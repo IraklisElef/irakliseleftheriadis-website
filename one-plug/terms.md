@@ -13,7 +13,7 @@ We operate the mobile application One Plug (the 'App'), as well as any other rel
 
 Find EV Chargers effortlessly with One Plug. Simplify your charging experience using our sleek and user-friendly app.
 
-You can contact us by phone at +30 6971926556, email at info@oneplug.org.
+You can contact us by phone at +30 6971926556, email at contact@irakliseleftheriadis.com.
 
 These Legal Terms constitute a legally binding agreement made between you, whether personally or on behalf of an entity ('you'), and Iraklis Eleftheriadis (One Plug), concerning your access to and use of the Services. You agree that by accessing the Services, you have read, understood, and agreed to be bound by all of these Legal Terms. IF YOU DO NOT AGREE WITH ALL OF THESE LEGAL TERMS, THEN YOU ARE EXPRESSLY PROHIBITED FROM USING THE SERVICES AND YOU MUST DISCONTINUE USE IMMEDIATELY.
 
@@ -81,7 +81,7 @@ solely for your personal, non-commercial use.
 
 Except as set out in this section or elsewhere in our Legal Terms, no part of the Services and no Content or Marks may be copied, reproduced, aggregated, republished, uploaded, posted, publicly displayed, encoded, translated, transmitted, distributed, sold, licensed, or otherwise exploited for any commercial purpose whatsoever, without our express prior written permission.
 
-If you wish to make any use of the Services, Content, or Marks other than as set out in this section or elsewhere in our Legal Terms, please address your request to: info@oneplug.org. If we ever grant you the permission to post, reproduce, or publicly display any part of our Services or Content, you must identify us as the owners or licensors of the Services, Content, or Marks and ensure that any copyright or proprietary notice appears or is visible on posting, reproducing, or displaying our Content.
+If you wish to make any use of the Services, Content, or Marks other than as set out in this section or elsewhere in our Legal Terms, please address your request to: contact@irakliseleftheriadis.com. If we ever grant you the permission to post, reproduce, or publicly display any part of our Services or Content, you must identify us as the owners or licensors of the Services, Content, or Marks and ensure that any copyright or proprietary notice appears or is visible on posting, reproducing, or displaying our Content.
 
 We reserve all rights not expressly granted to you in and to the Services, Content, and Marks.
 
@@ -270,7 +270,7 @@ We reserve the right, but not the obligation, to: (1) monitor the Services for v
 
 ## 16. PRIVACY POLICY
 <br>
-We care about data privacy and security. Please review our Privacy Policy: https://www.oneplug.org/privacypolicy/. By using the Services, you agree to be bound by our Privacy Policy, which is incorporated into these Legal Terms. Please be advised the Services are hosted in Greece. If you access the Services from any other region of the world with laws or other requirements governing personal data collection, use, or disclosure that differ from applicable laws in Greece, then through your continued use of the Services, you are transferring your data to Greece, and you expressly consent to have your data transferred to and processed in Greece.
+We care about data privacy and security. Please review our Privacy Policy: https://www.irakliseleftheriadis.com/one-plug/privacy/. By using the Services, you agree to be bound by our Privacy Policy, which is incorporated into these Legal Terms. Please be advised the Services are hosted in Greece. If you access the Services from any other region of the world with laws or other requirements governing personal data collection, use, or disclosure that differ from applicable laws in Greece, then through your continued use of the Services, you are transferring your data to Greece, and you expressly consent to have your data transferred to and processed in Greece.
 
 ## 17. COPYRIGHT INFRINGEMENTS
 <br>
@@ -350,6 +350,6 @@ Iraklis Eleftheriadis (One Plug)
 Alexandroupoli
 Greece
 Phone: +30 6971926556
-info@oneplug.org
+contact@irakliseleftheriadis.com
 <br>
 <br>

@@ -10,7 +10,7 @@ This privacy notice for Iraklis Eleftheriadis (One Plug) ('we', 'us', or 'our'),
 - Download and use our mobile application (One Plug), or any other application of ours that links to this privacy notice
 
 - Engage with us in other related ways, including any sales, marketing, or events
-Questions or concerns? Reading this privacy notice will help you understand your privacy rights and choices. If you do not agree with our policies and practices, please do not use our Services. If you still have any questions or concerns, please contact us at info@oneplug.org.
+Questions or concerns? Reading this privacy notice will help you understand your privacy rights and choices. If you do not agree with our policies and practices, please do not use our Services. If you still have any questions or concerns, please contact us at contact@irakliseleftheriadis.com.
 
 # SUMMARY OF KEY POINTS
 <br>
@@ -30,7 +30,7 @@ How do we keep your information safe? We have organisational and technical proce
 
 What are your rights? Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Learn more about your privacy rights.
 
-How do you exercise your rights? The easiest way to exercise your rights is by visiting https://www.oneplug.org/contact/, or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.
+How do you exercise your rights? The easiest way to exercise your rights is by emailing contact@irakliseleftheriadis.com, or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.
 
 Want to learn more about what we do with any information we collect? Review the privacy notice in full.
 
@@ -309,7 +309,7 @@ If you would at any time like to review or change the information in your accoun
 
 Upon your request to terminate your account, we will deactivate or delete your account and information from our active databases. However, we may retain some information in our files to prevent fraud, troubleshoot problems, assist with any investigations, enforce our legal terms and/or comply with applicable legal requirements.
 
-If you have questions or comments about your privacy rights, you may email us at info@oneplug.org.
+If you have questions or comments about your privacy rights, you may email us at contact@irakliseleftheriadis.com.
 
 ## 13. CONTROLS FOR DO-NOT-TRACK FEATURES
 <br>
@@ -458,7 +458,7 @@ Other privacy rights
 - You may request correction of your personal data if it is incorrect or no longer relevant, or ask to restrict the processing of the information.
 - You can designate an authorised agent to make a request under the CCPA on your behalf. We may deny a request from an authorised agent that does not submit proof that they have been validly authorised to act on your behalf in accordance with the CCPA.
 - You may request to opt out from future selling or sharing of your personal information to third parties. Upon receiving an opt-out request, we will act upon the request as soon as feasibly possible, but no later than fifteen (15) days from the date of the request submission.
-To exercise these rights, you can contact us by visiting https://www.oneplug.org/contact/, by email at info@oneplug.org, or by referring to the contact details at the bottom of this document. If you have a complaint about how we handle your data, we would like to hear from you.
+To exercise these rights, you can contact us by email at contact@irakliseleftheriadis.com, or by referring to the contact details at the bottom of this document. If you have a complaint about how we handle your data, we would like to hear from you.
 
 Colorado Residents
 
@@ -469,9 +469,9 @@ This section applies only to Colorado residents. Under the Colorado Privacy Act 
 - Right to request deletion of your personal data
 - Right to obtain a copy of the personal data you previously shared with us
 - Right to opt out of the processing of your personal data if it is used for targeted advertising, the sale of personal data, or profiling in furtherance of decisions that produce legal or similarly significant effects ('profiling')
-To submit a request to exercise these rights described above, please email info@oneplug.org or visit https://www.oneplug.org/contact/.
+To submit a request to exercise these rights described above, please email contact@irakliseleftheriadis.com.
 
-If we decline to take action regarding your request and you wish to appeal our decision, please email us at info@oneplug.org. Within forty-five (45) days of receipt of an appeal, we will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions.
+If we decline to take action regarding your request and you wish to appeal our decision, please email us at contact@irakliseleftheriadis.com. Within forty-five (45) days of receipt of an appeal, we will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions.
 
 Connecticut Residents
 
@@ -482,9 +482,9 @@ This section applies only to Connecticut residents. Under the Connecticut Data P
 - Right to request deletion of your personal data
 - Right to obtain a copy of the personal data you previously shared with us
 - Right to opt out of the processing of your personal data if it is used for targeted advertising, the sale of personal data, or profiling in furtherance of decisions that produce legal or similarly significant effects ('profiling')
-To submit a request to exercise these rights described above, please email info@oneplug.org or visit https://www.oneplug.org/contact/.
+To submit a request to exercise these rights described above, please email contact@irakliseleftheriadis.com.
 
-If we decline to take action regarding your request and you wish to appeal our decision, please email us at info@oneplug.org. Within sixty (60) days of receipt of an appeal, we will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions.
+If we decline to take action regarding your request and you wish to appeal our decision, please email us at contact@irakliseleftheriadis.com. Within sixty (60) days of receipt of an appeal, we will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions.
 
 Utah Residents
 
@@ -494,7 +494,7 @@ This section applies only to Utah residents. Under the Utah Consumer Privacy Act
 - Right to request deletion of your personal data
 - Right to obtain a copy of the personal data you previously shared with us
 - Right to opt out of the processing of your personal data if it is used for targeted advertising or the sale of personal data
-To submit a request to exercise these rights described above, please email info@oneplug.org or visit https://www.oneplug.org/contact/.
+To submit a request to exercise these rights described above, please email contact@irakliseleftheriadis.com.
 
 Virginia Residents
 
@@ -517,7 +517,7 @@ Your rights with respect to your personal data
 - Right to opt out of the processing of your personal data if it is used for targeted advertising, the sale of personal data, or profiling in furtherance of decisions that produce legal or similarly significant effects ('profiling')
 Exercise your rights provided under the Virginia VCDPA
 
-You may contact us by email at info@oneplug.org or visit https://www.oneplug.org/contact/.
+You may contact us by email at contact@irakliseleftheriadis.com.
 
 If you are using an authorised agent to exercise your rights, we may deny a request if the authorised agent does not submit proof that they have been validly authorised to act on your behalf.
 
@@ -529,7 +529,7 @@ Upon receiving your request, we will respond without undue delay, but in all cas
 
 Right to appeal
 
-If we decline to take action regarding your request, we will inform you of our decision and reasoning behind it. If you wish to appeal our decision, please email us at info@oneplug.org. Within sixty (60) days of receipt of an appeal, we will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions. If your appeal is denied, you may contact the Attorney General to submit a complaint.
+If we decline to take action regarding your request, we will inform you of our decision and reasoning behind it. If you wish to appeal our decision, please email us at contact@irakliseleftheriadis.com. Within sixty (60) days of receipt of an appeal, we will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions. If your appeal is denied, you may contact the Attorney General to submit a complaint.
 
 ## 14. DO WE MAKE UPDATES TO THIS NOTICE?
 <br>
@@ -578,6 +578,6 @@ If you have questions or comments about this notice, you may email us at contact
 
 ## 18. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?
 <br>
-Based on the applicable laws of your country, you may have the right to request access to the personal information we collect from you, change that information, or delete it. To request to review, update, or delete your personal information, please visit: https://www.oneplug.org/contact/.
+Based on the applicable laws of your country, you may have the right to request access to the personal information we collect from you, change that information, or delete it. To request to review, update, or delete your personal information, please email contact@irakliseleftheriadis.com.
 <br>
 <br>

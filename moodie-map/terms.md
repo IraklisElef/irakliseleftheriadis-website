@@ -209,7 +209,7 @@ We reserve the right, but not the obligation, to: (1) monitor the Services for v
 
 ## 18. PRIVACY POLICY
 <br>
-We care about data privacy and security. Please review our Privacy Policy: https://www.moodiemap.com/privacypolicy/. By using the Services, you agree to be bound by our Privacy Policy, which is incorporated into these Legal Terms. Please be advised the Services are hosted in Belgium and United States. If you access the Services from any other region of the world with laws or other requirements governing personal data collection, use, or disclosure that differ from applicable laws in Belgium and United States, then through your continued use of the Services, you are transferring your data to Belgium and United States, and you expressly consent to have your data transferred to and processed in Belgium and United States.
+We care about data privacy and security. Please review our Privacy Policy: https://www.irakliseleftheriadis.com/moodie-map/privacy/. By using the Services, you agree to be bound by our Privacy Policy, which is incorporated into these Legal Terms. Please be advised the Services are hosted in Belgium and United States. If you access the Services from any other region of the world with laws or other requirements governing personal data collection, use, or disclosure that differ from applicable laws in Belgium and United States, then through your continued use of the Services, you are transferring your data to Belgium and United States, and you expressly consent to have your data transferred to and processed in Belgium and United States.
 
 ## 19. COPYRIGHT INFRINGEMENTS
 <br>

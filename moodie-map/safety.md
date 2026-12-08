@@ -28,7 +28,7 @@ Any violation may result in immediate suspension or permanent ban.
 ## 2. REPORTING ABUSE
 <br>
 If you encounter content or behavior that violates our child safety standards:
-- Email Reports: Contact us directly at info@moodiemap.com
+- Email Reports: Contact us directly at contact@irakliseleftheriadis.com
 
 Reports are reviewed promptly by our moderation team.
 
@@ -50,7 +50,7 @@ For additional support and guidance, we refer users to:
 <br>
 For any concerns regarding child safety on Moodie Map:
 
-Email: info@moodiemap.com
-Website: www.moodiemap.com
+Email: contact@irakliseleftheriadis.com
+Website: www.irakliseleftheriadis.com/moodie-map/
 <br>
 <br>

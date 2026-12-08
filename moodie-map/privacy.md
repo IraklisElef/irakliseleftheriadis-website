@@ -33,7 +33,7 @@ However, no electronic transmission over the internet or information storage tec
 
 What are your rights? Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Learn more about your privacy rights.
 
-How do you exercise your rights? The easiest way to exercise your rights is by visiting https://www.moodiemap.com/contact/, or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.
+How do you exercise your rights? The easiest way to exercise your rights is by emailing contact@irakliseleftheriadis.com, or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.
 
 Want to learn more about what we do with any information we collect? Review the Privacy Notice in full.
 
@@ -439,7 +439,7 @@ Right to obtain a list of specific third parties to which we have disclosed pers
 Right to review, understand, question, and correct how personal data has been profiled (as permitted by applicable law, including the privacy law in Minnesota)
 Right to limit use and disclosure of sensitive personal data (as permitted by applicable law, including the privacy law in California)
 Right to opt out of the collection of sensitive data and personal data collected through the operation of a voice or facial recognition feature (as permitted by applicable law, including the privacy law in Florida)How to Exercise Your Rights
-To exercise these rights, you can contact us by visiting https://www.moodiemap.com/contact/, by emailing us at contact@irakliseleftheriadis.com, or by referring to the contact details at the bottom of this document.
+To exercise these rights, you can contact us by emailing us at contact@irakliseleftheriadis.com, or by referring to the contact details at the bottom of this document.
 Under certain US state data protection laws, you can designate an authorised agent to make a request on your behalf. We may deny a request from an authorised agent that does not submit proof that they have been validly authorised to act on your behalf in accordance with applicable laws.
 
 Request Verification
@@ -496,6 +496,6 @@ Greece
 
 ## 18. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?
 <br>
-Based on the applicable laws of your country or state of residence in the US, you may have the right to request access to the personal information we collect from you, details about how we have processed it, correct inaccuracies, or delete your personal information. You may also have the right to withdraw your consent to our processing of your personal information. These rights may be limited in some circumstances by applicable law. To request to review, update, or delete your personal information, please visit: https://www.moodiemap.com/contact/.
+Based on the applicable laws of your country or state of residence in the US, you may have the right to request access to the personal information we collect from you, details about how we have processed it, correct inaccuracies, or delete your personal information. You may also have the right to withdraw your consent to our processing of your personal information. These rights may be limited in some circumstances by applicable law. To request to review, update, or delete your personal information, please email contact@irakliseleftheriadis.com.
 <br>
 <br>
