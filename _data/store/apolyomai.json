@@ -3,53 +3,53 @@
   "url": "https://apps.apple.com/gr/app/apolyomai/id6504982905",
   "icon": "images/store/icon.png",
   "accent": "#567937",
-  "source": "d12e35c37b860e806eba0f6cf39959321c1c0bc430c9cdc1fa8901dd50400db2",
-  "summary": "Apolyomai is a comprehensive management and countdown tool for military conscripts to track their service progress.",
+  "source": "3a12a04884a5a81f4dd802b11b86519e2f7223030c7ce1a8c4f29937b5d8319f",
+  "summary": "Apolyomai is a digital tool for Greek military conscripts to track their service days and manage daily life efficiently.",
   "features": [
     {
-      "title": "Service Countdown Management",
-      "text": "Track days until discharge and manage your service records",
+      "title": "Army Service Countdown",
+      "text": "Monitor your remaining days until your discharge with ease",
       "fa": "hourglass-half"
     },
     {
-      "title": "Integrated Military Calendar",
-      "text": "Plan leaves and log events within your personal schedule",
+      "title": "Military Life Tracker",
+      "text": "Manage your services, leave days, and detention logs",
       "fa": "calendar-days"
     },
     {
-      "title": "Service Insight Statistics",
-      "text": "Monitor your obligations through detailed analytical data",
-      "fa": "chart-pie"
-    },
-    {
-      "title": "Community and Social",
-      "text": "Share updates and interact with fellow service members",
-      "fa": "user-group"
-    },
-    {
-      "title": "Military Knowledge Base",
-      "text": "Access slang terms, vocabulary, manuals, and hierarchy",
-      "fa": "book"
-    },
-    {
-      "title": "Personal Budget Tracking",
-      "text": "Manage your income and expenses during your military term",
+      "title": "Financial Expense Management",
+      "text": "Track your personal income and spending habits during service",
       "fa": "wallet"
     },
     {
-      "title": "Entertainment and Games",
-      "text": "Unwind with interactive mini-games and earned achievements",
+      "title": "Community and Social",
+      "text": "Share updates and interact with others in the military",
+      "fa": "users"
+    },
+    {
+      "title": "Military Knowledge Base",
+      "text": "Access manuals, hierarchy charts, and essential vocabulary",
+      "fa": "book"
+    },
+    {
+      "title": "Interactive Military Games",
+      "text": "Pass time and unwind with specialized mini-games",
       "fa": "gamepad"
     },
     {
-      "title": "Essential Utility Tools",
-      "text": "Use the compass, note system, and military contact lists",
+      "title": "Detailed Service Statistics",
+      "text": "Gain insights into your obligations and progress",
+      "fa": "chart-line"
+    },
+    {
+      "title": "Equipment and Contacts",
+      "text": "Store gear details and access important phone numbers",
       "fa": "toolbox"
     },
     {
-      "title": "Equipment and Records",
-      "text": "Store weapon details and edit your service entries easily",
-      "fa": "list"
+      "title": "Achievements and Notes",
+      "text": "Unlock milestones and organize personal military records",
+      "fa": "star"
     }
   ],
   "category": "Utilities",

@@ -85,10 +85,12 @@ a:hover { text-decoration: underline; }
 .store img { display: block; height: 48px; width: auto; }
 
 /* App landing: laid out like an App Store listing, its head in the band. */
-.listing { display: flex; align-items: center; gap: 40px; padding-top: 56px; padding-bottom: 80px; }
-.listing-icon { flex: none; width: 168px; height: 168px; border-radius: 37px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 8px 24px rgba(0, 0, 0, .14); }
-.listing h1 { font-size: clamp(30px, 4vw, 40px); line-height: 1.1; letter-spacing: -.02em; margin: 0; }
-.summary { font-size: 20px; line-height: 1.45; color: var(--muted); max-width: 32em; margin: 10px 0 24px; }
+/* The icon is as tall as the text beside it: the name, two lines of summary and the badges. */
+.listing { --title: clamp(30px, 4vw, 40px); display: flex; align-items: center; gap: 40px; padding-top: 56px; padding-bottom: 80px; }
+.listing-icon { --size: calc(var(--title) * 1.1 + 10px + 2 * 29px + 24px + 48px); flex: none; width: var(--size); height: var(--size); border-radius: 22%; box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 8px 24px rgba(0, 0, 0, .14); }
+.listing h1 { font-size: var(--title); line-height: 1.1; letter-spacing: -.02em; margin: 0; }
+/* Always two lines on a wide screen: a shorter summary keeps the space, a longer one is cut short. */
+.summary { font-size: 20px; line-height: 29px; color: var(--muted); max-width: 32em; margin: 10px 0 24px; height: 58px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .listing h1 + .stores { margin-top: 24px; }
 
 .listing-section { padding-top: 40px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
@@ -184,6 +186,7 @@ footer a:hover { color: var(--ink); text-decoration: none; }
   .features { grid-template-columns: 1fr; gap: 28px; }
   .apps { grid-template-columns: 1fr; }
   .listing { flex-direction: column; align-items: flex-start; gap: 20px; }
-  .listing-icon { width: 112px; height: 112px; border-radius: 25px; }
+  .listing-icon { --size: 112px; }
+  .summary { height: auto; display: block; }
   .shots a { width: 200px; }
 }

@@ -21,7 +21,7 @@ ICONS = ["map", "map-location-dot", "location-dot", "route", "compass", "globe",
          "sitemap", "toolbox", "bell", "flag", "circle-check"]
 PROMPT = """This is the App Store description of an iPhone app. Write the copy for the app's page on its developer's website.
 
-summary: one or two plain sentences, under 160 characters, saying what the app is and who it is for. No hype, no exclamation marks.
+summary: one plain sentence, between 95 and 125 characters, saying what the app is and who it is for; the page shows it on exactly two lines. No hype, no exclamation marks.
 features: exactly six cards, or exactly nine when the app has that many clearly distinct things, so they fill rows of three. Each title is two to four words; each text is one short line, under 70 characters, with no full stop at the end. Group related small features into one card rather than listing them all. Pick the icon that fits best.
 Write in the description's language, keep its spelling, and say nothing the description doesn't.
 

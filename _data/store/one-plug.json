@@ -3,37 +3,37 @@
   "url": "https://apps.apple.com/gr/app/one-plug/id6448866508",
   "icon": "images/store/icon.png",
   "accent": "#009ae2",
-  "source": "2bfb9aaf8e32271b9dbab63a04dc65835f62d95448ed3cad6149e518fb023792",
-  "summary": "One Plug is a navigation and community platform for electric vehicle owners to locate charging stations globally.",
+  "source": "2d9029654f55ce366eb1b2c5f44cd26294652f8d111a9ea33ce3ef9bbdb03c84",
+  "summary": "One Plug is a navigation and community platform for electric vehicle owners to find chargers and manage their charging stops.",
   "features": [
     {
-      "title": "Global Charger Locator",
-      "text": "Access a worldwide database of EV charging stations",
+      "title": "Global Charger Database",
+      "text": "Locate charging stations worldwide for confident road trip planning",
       "fa": "globe"
     },
     {
-      "title": "Add New Locations",
-      "text": "Contribute charging stations to the map for other users",
-      "fa": "map-location-dot"
+      "title": "Add Charging Stations",
+      "text": "Contribute new locations to help the community find hidden chargers",
+      "fa": "location-dot"
     },
     {
-      "title": "Gamified Community Features",
-      "text": "Earn points and compete on the leaderboard for your contributions",
+      "title": "Gamified User Experience",
+      "text": "Earn points and climb the leaderboard by sharing photos and reviews",
       "fa": "trophy"
     },
     {
       "title": "Advanced Search Filters",
-      "text": "Refine results by connector type and charging speed",
+      "text": "Find stations by specific connector types or charging speed options",
       "fa": "filter"
     },
     {
       "title": "Directions and Favourites",
-      "text": "Navigate to stations and save your preferred spots",
+      "text": "Navigate to stations and save your preferred spots for quick access",
       "fa": "route"
     },
     {
-      "title": "Custom Interface Themes",
-      "text": "Switch between dark and light modes for optimal visibility",
+      "title": "Custom Interface Modes",
+      "text": "Switch between dark and light themes for optimal screen visibility",
       "fa": "moon"
     }
   ],
