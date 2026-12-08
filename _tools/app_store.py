@@ -1,11 +1,24 @@
-# Copies each app's App Store listing into the site: python3 _tools/app_store.py [app id ...]
-# Writes _data/store/<id>.json and the listing's iPhone screenshots to <id>/images/store/.
-# Rerun it whenever a listing changes; apps not on the store yet are skipped.
-import json, os, re, sys, urllib.request
+# Copies every app on the developer's App Store account into the site: python3 _tools/app_store.py
+# Writes _data/store/<id>.json, plus the icon and iPhone screenshots to <id>/images/store/.
+# An app new to the store also gets _data/apps/<id>.yml, for anything set by hand, and <id>/index.md.
+# Run daily by .github/workflows/app-store.yml; Pillow picks each icon's accent colour.
+import io, json, os, re, urllib.request
+from collections import Counter
+from PIL import Image
 
+DEVELOPER = "1686719703"
 COUNTRY = "gr"
 LANGUAGES = {"EN": "English", "EL": "Greek", "FI": "Finnish", "TR": "Turkish", "DE": "German", "FR": "French",
              "ES": "Spanish", "IT": "Italian", "NL": "Dutch", "PT": "Portuguese", "RU": "Russian", "SV": "Swedish"}
+# A feature's icon comes from the first of these words in its title; any other feature gets a tick.
+ICONS = {"map": "map", "filter": "filter", "search": "magnifying-glass", "friend": "user-group", "community": "users",
+         "calendar": "calendar", "statistic": "chart-pie", "insight": "chart-line", "privacy": "lock", "private": "lock",
+         "game": "gamepad", "achievement": "trophy", "leaderboard": "trophy", "note": "note-sticky", "compass": "compass",
+         "phone": "phone", "shar": "share-nodes", "financ": "wallet", "slang": "comment", "vocabulary": "book",
+         "manual": "book-open", "verse": "music", "countdown": "clock", "counter": "clock", "favourite": "star",
+         "dark": "moon", "light": "sun", "location": "location-dot", "direction": "route", "global": "globe",
+         "point": "star", "post": "pen", "hierarch": "sitemap", "equipment": "toolbox", "service": "list"}
+MAX_FEATURES = 9
 root = os.path.join(os.path.dirname(__file__), "..")
 
 def fetch(url, tries=3):
@@ -17,30 +30,64 @@ def fetch(url, tries=3):
             if attempt == tries - 1:
                 raise
 
-apps = sys.argv[1:] or sorted(f[:-4] for f in os.listdir(f"{root}/_data/apps") if f.endswith(".yml"))
-for app in apps:
-    data = open(f"{root}/_data/apps/{app}.yml").read()
-    store_id = re.search(r'^app_store_id:\s*"?(\d+)', data, re.M).group(1)
-    results = json.loads(fetch(f"https://itunes.apple.com/lookup?id={store_id}&country={COUNTRY}"))["results"]
-    if not results:
-        print(f"{app}: not on the {COUNTRY.upper()} App Store, skipped")
-        continue
-    listing = results[0]
+def features(description):
+    """The description's feature list, written either as "- Title: text" lines or as a short title line over its text."""
+    found = []
+    for line in description.splitlines():
+        match = re.match(r"\s*[-•*–]\s*([^:]{2,40}):\s*(.+)", line)
+        if match:
+            found.append(match.groups())
+    if not found:
+        blocks = [block.strip().split("\n", 1) for block in re.split(r"\n\s*\n", description)]
+        found = [(title.strip(), text.strip()) for title, *rest in blocks for text in rest[:1]
+                 if len(title.split()) <= 6 and not title.rstrip().endswith((".", ":", "!"))]
+    return [{"title": title, "text": re.split(r"(?<=[.!?])\s", text, maxsplit=1)[0],
+             "fa": next((icon for word, icon in ICONS.items() if word in title.lower()), "circle-check")}
+            for title, text in found[:MAX_FEATURES]]
 
-    shots_dir = f"{root}/{app}/images/store"
-    os.makedirs(shots_dir, exist_ok=True)
-    for old in os.listdir(shots_dir):
-        os.remove(f"{shots_dir}/{old}")
+def accent(icon):
+    """The icon's most common vivid colour, or a neutral blue for an icon without one."""
+    pixels = Image.open(io.BytesIO(icon)).convert("RGB").resize((64, 64)).quantize(16).convert("RGB").get_flattened_data()
+    vivid = Counter(p for p in pixels if max(p) - min(p) > 60 and 50 < max(p))
+    r, g, b = vivid.most_common(1)[0][0] if vivid else (26, 143, 227)
+    return f"#{r:02x}{g:02x}{b:02x}"
+
+# Apps already on the site keep their folder; a new one takes its folder from its name.
+known = {}
+for file in os.listdir(f"{root}/_data/apps"):
+    match = re.search(r'^app_store_id:\s*"?(\d+)', open(f"{root}/_data/apps/{file}").read(), re.M)
+    if match:
+        known[match.group(1)] = file.rsplit(".", 1)[0]
+
+lookup = json.loads(fetch(f"https://itunes.apple.com/lookup?id={DEVELOPER}&entity=software&country={COUNTRY}"))
+for listing in (result for result in lookup["results"] if result["wrapperType"] == "software"):
+    store_id = str(listing["trackId"])
+    app = known.get(store_id) or re.sub(r"[^a-z0-9]+", "-", listing["trackName"].lower()).strip("-")
+    if store_id not in known:
+        open(f"{root}/_data/apps/{app}.yml", "w").write(f'# Anything set here wins over the App Store listing.\napp_store_id: "{store_id}"\n')
+        os.makedirs(f"{root}/{app}", exist_ok=True)
+        open(f"{root}/{app}/index.md", "w").write(f"---\nlayout: app\napp: {app}\n---\n")
+        print(f"{app}: new on the site")
+
+    images = f"{root}/{app}/images/store"
+    os.makedirs(images, exist_ok=True)
+    for old in os.listdir(images):
+        os.remove(f"{images}/{old}")
+    icon = fetch(listing["artworkUrl512"])
+    open(f"{images}/icon.png", "wb").write(icon)
     screenshots = []
     for number, url in enumerate(listing["screenshotUrls"], 1):
         # Screenshot URLs end in their size, e.g. /392x696bb.png; ask for 600px wide instead.
-        name = f"{number}.jpg"
-        open(f"{shots_dir}/{name}", "wb").write(fetch(url.rsplit("/", 1)[0] + "/600x0w.jpg"))
-        screenshots.append(f"images/store/{name}")
+        open(f"{images}/{number}.jpg", "wb").write(fetch(url.rsplit("/", 1)[0] + "/600x0w.jpg"))
+        screenshots.append(f"images/store/{number}.jpg")
 
     store = {
+        "name": listing["trackName"],
         "url": listing["trackViewUrl"].split("?")[0],
+        "icon": "images/store/icon.png",
+        "accent": accent(icon),
         "description": listing["description"].strip(),
+        "features": features(listing["description"]),
         "category": listing["primaryGenreName"],
         "age": listing["contentAdvisoryRating"],
         "size": f'{int(listing["fileSizeBytes"]) / 1e6:.1f} MB',
@@ -53,4 +100,4 @@ for app in apps:
     with open(f"{root}/_data/store/{app}.json", "w") as out:
         json.dump(store, out, indent=2, ensure_ascii=False)
         out.write("\n")
-    print(f"{app}: {listing['trackName']} {len(screenshots)} screenshots")
+    print(f"{app}: {store['name']}, {len(store['features'])} features, {len(screenshots)} screenshots")

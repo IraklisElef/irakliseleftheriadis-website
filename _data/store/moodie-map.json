@@ -1,6 +1,51 @@
 {
+  "name": "Moodie Map",
   "url": "https://apps.apple.com/gr/app/moodie-map/id6747637105",
+  "icon": "images/store/icon.png",
+  "accent": "#148ff6",
   "description": "Moodie Map helps you explore how people feel around the world. Log your daily emotions, track your emotional history, and connect with others through a shared emotional landscape.\n\nKey Features:\n\nInteractive Emotional Map\nExplore the emotional state of different areas through a live map. Each mood entry appears at its location, offering insight into how people feel across regions.\n\nAdvanced Filters\nRefine what you see using filters like emotion, age group, gender, relationship status, and work status.\n\nSearch Functionality\nSearch for cities and locations to view emotional activity in specific areas.\n\nFriends and Reactions\nAdd friends to share your daily feelings. See their posts and react with emojis.\n\nPersonal Mood Calendar\nTrack how you feel over time with a detailed calendar view that reflects your day-by-day emotional journey.\n\nPrivate Personal Map\nView your own mood entries on a private map, showing where you were when you recorded each feeling.\n\nStatistics and Insights\nGain insight into your emotional patterns, with monthly and overall statistics that highlight trends over time.\n\nPrivacy First\nMoodie Map is designed with privacy at its core. Your data is securely stored, and your location or mood entries are never shared without your consent. You remain in control:\n\n • All data on the global map is anonymous.\n • Your personal map, calendar, and statistics are fully private.\n • You choose who to add as friends and who can see your shared moods.\n\nMoodie Map is your safe space to reflect, connect, and understand how emotions move through the world.",
+  "features": [
+    {
+      "title": "Interactive Emotional Map",
+      "text": "Explore the emotional state of different areas through a live map.",
+      "fa": "map"
+    },
+    {
+      "title": "Advanced Filters",
+      "text": "Refine what you see using filters like emotion, age group, gender, relationship status, and work status.",
+      "fa": "filter"
+    },
+    {
+      "title": "Search Functionality",
+      "text": "Search for cities and locations to view emotional activity in specific areas.",
+      "fa": "magnifying-glass"
+    },
+    {
+      "title": "Friends and Reactions",
+      "text": "Add friends to share your daily feelings.",
+      "fa": "user-group"
+    },
+    {
+      "title": "Personal Mood Calendar",
+      "text": "Track how you feel over time with a detailed calendar view that reflects your day-by-day emotional journey.",
+      "fa": "calendar"
+    },
+    {
+      "title": "Private Personal Map",
+      "text": "View your own mood entries on a private map, showing where you were when you recorded each feeling.",
+      "fa": "map"
+    },
+    {
+      "title": "Statistics and Insights",
+      "text": "Gain insight into your emotional patterns, with monthly and overall statistics that highlight trends over time.",
+      "fa": "chart-pie"
+    },
+    {
+      "title": "Privacy First",
+      "text": "Moodie Map is designed with privacy at its core.",
+      "fa": "lock"
+    }
+  ],
   "category": "Social Networking",
   "age": "4+",
   "size": "98.6 MB",

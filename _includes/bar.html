@@ -6,7 +6,7 @@
   {%- if app and page.layout == "app" %}
   <a class="brand back" onclick="return goBack(this)" href="/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i>All apps</a>
   {%- elsif app %}
-  <a class="brand back" onclick="return goBack(this)" href="/{{ page.app }}/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i><img src="/{{ page.app }}/{{ app.icon }}" alt="">{{ app.name }}</a>
+  <a class="brand back" onclick="return goBack(this)" href="/{{ page.app }}/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i><img src="/{{ page.app }}/{{ app_icon }}" alt="">{{ app_name }}</a>
   {%- elsif page.url == "/" %}
   <a class="brand" href="/">Iraklis Eleftheriadis</a>
   {%- else %}

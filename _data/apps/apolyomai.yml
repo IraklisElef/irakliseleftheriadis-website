@@ -1,38 +1,9 @@
-name: Apolyomai
+# Anything set here wins over the App Store listing.
 tagline: "Your dismissal counter!"
 app_store_id: "6504982905"
 play_store: com.iraklis.Apolyomai
 accent: "#4D702F"
 accent_dark: "#7FA65A"
-icon: images/icon.png
 screenshot: images/screenshot.png
 cover: images/cover.jpg
 cover_scrim: true
-features:
-  - title: "Army Counter"
-    text: "Track your remaining service days."
-    fa: clock
-  - title: "Add Information"
-    text: "Add all your services, leaves, detentions, and prisons."
-    fa: plus
-  - title: "Calendar"
-    text: "Keep track of all your service information."
-    fa: calendar
-  - title: "Statistics"
-    text: "Analyze all your service data."
-    fa: chart-pie
-  - title: "Services"
-    text: "Add your own and edit existing ones."
-    fa: list
-  - title: "Military Equipment"
-    text: "Store details of military equipment such as weapon or bolt numbers."
-    fa: toolbox
-  - title: "Hierarchies"
-    text: "Stay updated on the hierarchy of the army, navy, and air force."
-    fa: sitemap
-  - title: "Achievements"
-    text: "Unlock various achievements during your service."
-    fa: trophy
-  - title: "Military Slang"
-    text: "Explore and learn military slang to stay connected with the unique culture of military life."
-    fa: font

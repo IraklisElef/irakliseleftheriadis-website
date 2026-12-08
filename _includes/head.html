@@ -1,17 +1,22 @@
 {%- assign app = site.data.apps[page.app] -%}
+{%- comment %} The App Store listing, copied in by _tools/app_store.py, fills in whatever the app's own data leaves out. {% endcomment %}
+{%- assign store = site.data.store[page.app] -%}
+{%- assign app_name = app.name | default: store.name -%}
+{%- assign app_icon = app.icon | default: store.icon -%}
+{%- assign app_accent = app.accent | default: store.accent -%}
 <!doctype html>
 <html lang="en"{% unless app %} class="site"{% endunless %}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} – {% endif %}{% if app %}{{ app.name }}{% else %}{{ site.title }}{% endif %}</title>
-  <meta name="description" content="{{ page.description | default: page.lede | default: app.lede | default: app.tagline }}">
+  <title>{% if page.title %}{{ page.title }} – {% endif %}{% if app %}{{ app_name }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: page.lede | default: app.lede | default: app.tagline | default: store.description | truncate: 160 }}">
   {%- if app %}
   <meta name="apple-itunes-app" content="app-id={{ app.app_store_id }}">
-  <meta property="og:title" content="{{ app.name }} – {{ app.tagline }}">
-  <meta property="og:image" content="{{ site.url }}/{{ page.app }}/{{ app.icon }}">
-  <link rel="icon" href="/{{ page.app }}/{{ app.icon }}">
-  <link rel="apple-touch-icon" href="/{{ page.app }}/{{ app.icon }}">
+  <meta property="og:title" content="{{ app_name }}{% if app.tagline %} – {{ app.tagline }}{% endif %}">
+  <meta property="og:image" content="{{ site.url }}/{{ page.app }}/{{ app_icon }}">
+  <link rel="icon" href="/{{ page.app }}/{{ app_icon }}">
+  <link rel="apple-touch-icon" href="/{{ page.app }}/{{ app_icon }}">
   {%- else %}
   <link rel="icon" href="/images/favicon/favicon-32x32.png">
   <link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png">
@@ -23,5 +28,5 @@
   {%- endunless %}
   <link rel="stylesheet" href="/css/site.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <style>:root { --accent: {{ app.accent | default: "#1a8fe3" }}; --accent-dark: {{ app.accent_dark | default: app.accent | default: "#5ab4ff" }}; }</style>
+  <style>:root { --accent: {{ app_accent | default: "#1a8fe3" }}; --accent-dark: {{ app.accent_dark | default: app_accent | default: "#5ab4ff" }}; }</style>
 </head>

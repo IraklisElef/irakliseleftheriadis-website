@@ -1,22 +1,24 @@
 {%- include head.html -%}
 {%- assign base = "/" | append: page.app | append: "/" -%}
-{%- comment %} The App Store listing, copied in by _tools/app_store.py; apps not on the store yet have none. {% endcomment %}
-{%- assign store = site.data.store[page.app] -%}
 <body>
   <div class="band">
+    {%- if app.cover %}
     <picture class="cover{% if app.cover_scrim %} scrim{% endif %}" aria-hidden="true">
       {%- if app.cover_dark %}
       <source srcset="{{ base }}{{ app.cover_dark }}" media="(prefers-color-scheme: dark)">
       {%- endif %}
       <img src="{{ base }}{{ app.cover }}" alt="">
     </picture>
+    {%- endif %}
     {% include bar.html %}
 
     <div class="wrap listing">
-      <img class="listing-icon" src="{{ base }}{{ app.icon }}" alt="">
+      <img class="listing-icon" src="{{ base }}{{ app_icon }}" alt="">
       <div>
-        <h1>{{ app.name }}</h1>
+        <h1>{{ app_name }}</h1>
+        {%- if app.tagline %}
         <p class="tagline">{{ app.tagline }}</p>
+        {%- endif %}
         {% include stores.html app=app %}
       </div>
     </div>
@@ -34,7 +36,7 @@
       </div>
       <div class="shots">
         {%- for shot in store.screenshots %}
-        <a href="{{ base }}{{ shot }}"><img src="{{ base }}{{ shot }}" alt="{{ app.name }} screenshot {{ forloop.index }}" loading="lazy"></a>
+        <a href="{{ base }}{{ shot }}"><img src="{{ base }}{{ shot }}" alt="{{ app_name }} screenshot {{ forloop.index }}" loading="lazy"></a>
         {%- endfor %}
       </div>
     </section>
@@ -50,10 +52,12 @@
       {%- endif %}
     </section>
 
+    {%- assign features = app.features | default: store.features %}
+    {%- if features.size > 0 %}
     <section class="listing-section">
       <h2>Features</h2>
       <div class="features">
-        {%- for feature in app.features %}
+        {%- for feature in features %}
         <div class="feature">
           <i class="fa-solid fa-{{ feature.fa }}" aria-hidden="true"></i>
           <div>
@@ -64,6 +68,7 @@
         {%- endfor %}
       </div>
     </section>
+    {%- endif %}
 
     {%- if store %}
     <section class="listing-section">
