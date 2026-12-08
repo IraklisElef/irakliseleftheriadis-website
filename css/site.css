@@ -33,6 +33,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :root.site { --paper: #0a0c0f; }
+  .app-card { --c: var(--app-dark); }
 }
 .site .section h2 { color: var(--tint); }
 
@@ -112,11 +113,15 @@ a:hover { text-decoration: underline; }
 .section { padding-top: 48px; }
 .section h2 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 12px; }
 .apps { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.app-link { display: flex; align-items: center; gap: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px; color: var(--ink); }
-.app-link:hover { text-decoration: none; border-color: var(--muted); }
-.app-link img { width: 48px; height: 48px; border-radius: 11px; }
-.app-link span { color: var(--muted); font-size: 15px; line-height: 1.35; }
-.app-link b { display: block; color: var(--ink); font-size: 17px; }
+/* Home: one card per app, tinted in its colour, its screenshot rising from the bottom edge. */
+.app-card { --c: var(--app); display: flex; flex-direction: column; overflow: hidden; border-radius: 26px; padding: 26px 26px 0; color: var(--ink); background: color-mix(in srgb, var(--c) 13%, var(--paper)); border: 1px solid color-mix(in srgb, var(--c) 22%, var(--paper)); }
+.app-card:hover { text-decoration: none; border-color: color-mix(in srgb, var(--c) 55%, var(--paper)); }
+.app-card-head { display: flex; align-items: center; gap: 14px; }
+.app-card-head img { width: 56px; height: 56px; border-radius: 13px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 4px 12px rgba(0, 0, 0, .12); }
+.app-card-head span { color: var(--muted); font-size: 15px; line-height: 1.35; }
+.app-card-head b { display: block; color: var(--ink); font-size: 19px; }
+.app-card-shot { display: block; width: 220px; margin: 28px auto -190px; transition: transform .25s ease; }
+.app-card:hover .app-card-shot { transform: translateY(-8px); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
 .chips li { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 15px; }
 
