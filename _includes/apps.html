@@ -25,9 +25,10 @@
         {%- if item.play_store %}<i class="fa-brands fa-android" title="Android"></i>{% endif %}
       </span>
     </span>
-    {%- if store.screenshots %}
-    <span class="peek" aria-hidden="true">
-      {%- for shot in store.screenshots limit: 3 %}
+    {%- assign shots = store.phones | default: store.screenshots %}
+    {%- if shots %}
+    <span class="peek{% if store.phones %} phones{% endif %}" aria-hidden="true">
+      {%- for shot in shots limit: 3 %}
       <img src="{{ base }}{{ shot }}" alt="" loading="lazy">
       {%- endfor %}
     </span>

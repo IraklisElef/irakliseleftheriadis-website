@@ -56,5 +56,10 @@
     "images/store/7.jpg",
     "images/store/8.jpg",
     "images/store/9.jpg"
+  ],
+  "phones": [
+    "images/store/phone-1.webp",
+    "images/store/phone-2.webp",
+    "images/store/phone-3.webp"
   ]
 }

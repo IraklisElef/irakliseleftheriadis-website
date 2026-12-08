@@ -1,12 +1,13 @@
 # Copies every app on the developer's App Store account into the site: python3 _tools/app_store.py
-# Writes _data/store/<id>.json, plus the icon and iPhone screenshots to <id>/images/store/.
+# Writes _data/store/<id>.json, plus the icon and iPhone screenshots to <id>/images/store/,
+# and the first three phones cut out of their screenshots for the home cards.
 # An app new to the store also gets _data/apps/<id>.yml, for anything set by hand, and <id>/index.md.
 # Gemini writes each app's summary and features from its description, only when the description changes,
 # with the free Gemini API key in GEMINI_API_KEY.
 # Run daily by .github/workflows/app-store.yml; Pillow picks each icon's accent colour.
 import hashlib, io, json, os, re, urllib.request
 from collections import Counter
-from PIL import Image
+from PIL import Image, ImageFilter
 
 DEVELOPER = "1686719703"
 COUNTRY = "gr"
@@ -89,6 +90,55 @@ def accent(icon):
     r, g, b = vivid.most_common(1)[0][0] if vivid else (26, 143, 227)
     return f"#{r:02x}{g:02x}{b:02x}"
 
+def phone(shot):
+    """The phone alone, cut out of a store screenshot, or None when it can't be told from the background.
+    The background is whatever joins the edges in small steps, so a gradient or a soft shadow goes too;
+    the phone is then the largest piece left, which leaves out the caption."""
+    image = Image.open(io.BytesIO(shot)).convert("RGB")
+    w, h = image.size
+    px = image.load()
+    near = lambda a, b: max(abs(a[0] - b[0]), abs(a[1] - b[1]), abs(a[2] - b[2])) <= 6
+    # The bottom edge isn't a seed: a phone may run off it.
+    stack = [(x, 0) for x in range(w)] + [(0, y) for y in range(h)] + [(w - 1, y) for y in range(h)]
+    seen = bytearray(w * h)
+    for x, y in stack:
+        seen[y * w + x] = 1
+    while stack:
+        x, y = stack.pop()
+        for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+            if 0 <= nx < w and 0 <= ny < h and not seen[ny * w + nx] and near(px[x, y], px[nx, ny]):
+                seen[ny * w + nx] = 1
+                stack.append((nx, ny))
+    largest = []
+    for start in range(w * h):
+        if seen[start]:
+            continue
+        seen[start] = 1
+        piece, stack = [start], [start]
+        while stack:
+            i = stack.pop()
+            x, y = i % w, i // w
+            for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+                if 0 <= nx < w and 0 <= ny < h and not seen[ny * w + nx]:
+                    seen[ny * w + nx] = 1
+                    piece.append(ny * w + nx)
+                    stack.append(ny * w + nx)
+        if len(piece) > len(largest):
+            largest = piece
+    alpha = Image.new("L", (w, h))
+    a = alpha.load()
+    for i in largest:
+        a[i % w, i // w] = 255
+    # One pixel in from the edge, so no light fringe is left around the phone.
+    alpha = alpha.filter(ImageFilter.MinFilter(3))
+    left, top, right, bottom = alpha.getbbox() or (0, 0, w, h)
+    if right - left > w * .95 or bottom - top < h * .5:
+        return None
+    image.putalpha(alpha)
+    out = io.BytesIO()
+    image.crop((left, top, right, bottom)).save(out, "WEBP", quality=85)
+    return out.getvalue()
+
 # Apps already on the site keep their folder; a new one takes its folder from its name.
 known = {}
 for file in os.listdir(f"{root}/_data/apps"):
@@ -118,11 +168,17 @@ for listing in (result for result in lookup["results"] if result["wrapperType"] 
         os.remove(f"{images}/{old}")
     icon = fetch(listing["artworkUrl512"])
     open(f"{images}/icon.png", "wb").write(icon)
-    screenshots = []
+    screenshots, phones = [], []
     for number, url in enumerate(listing["screenshotUrls"], 1):
         # Screenshot URLs end in their size, e.g. /392x696bb.png; ask for 600px wide instead.
-        open(f"{images}/{number}.jpg", "wb").write(fetch(url.rsplit("/", 1)[0] + "/600x0w.jpg"))
+        shot = fetch(url.rsplit("/", 1)[0] + "/600x0w.jpg")
+        open(f"{images}/{number}.jpg", "wb").write(shot)
         screenshots.append(f"images/store/{number}.jpg")
+        # The home card shows the first three phones without their backgrounds.
+        cut = phone(shot) if number <= 3 else None
+        if cut:
+            open(f"{images}/phone-{number}.webp", "wb").write(cut)
+            phones.append(f"images/store/phone-{number}.webp")
 
     path = f"{root}/_data/store/{app}.json"
     before = json.load(open(path)) if os.path.exists(path) else {}
@@ -140,6 +196,9 @@ for listing in (result for result in lookup["results"] if result["wrapperType"] 
         "price": listing["formattedPrice"],
         "screenshots": screenshots,
     }
+    # Only all three, or the card would mix phones with whole screenshots.
+    if len(phones) == 3:
+        store["phones"] = phones
     os.makedirs(f"{root}/_data/store", exist_ok=True)
     with open(path, "w") as out:
         json.dump(store, out, indent=2, ensure_ascii=False)
