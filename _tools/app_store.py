@@ -40,9 +40,6 @@ for app in apps:
 
     store = {
         "url": listing["trackViewUrl"].split("?")[0],
-        "version": listing["version"],
-        "updated": listing["currentVersionReleaseDate"],
-        "release_notes": listing.get("releaseNotes", "").strip(),
         "description": listing["description"].strip(),
         "category": listing["primaryGenreName"],
         "age": listing["contentAdvisoryRating"],
@@ -57,4 +54,4 @@ for app in apps:
     with open(f"{root}/_data/store/{app}.json", "w") as out:
         json.dump(store, out, indent=2, ensure_ascii=False)
         out.write("\n")
-    print(f"{app}: {listing['trackName']} {store['version']}, {len(screenshots)} screenshots")
+    print(f"{app}: {listing['trackName']} {len(screenshots)} screenshots")

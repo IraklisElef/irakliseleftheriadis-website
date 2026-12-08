@@ -67,11 +67,6 @@
 
     {%- if store %}
     <section class="listing-section">
-      <h2>What's New</h2>
-      <p class="listing-meta">Version {{ store.version }} · {{ store.updated | date: "%-d %b %Y" }}</p>
-      <p class="description">{{ store.release_notes | escape | newline_to_br }}</p>
-    </section>
-    <section class="listing-section">
       <h2>Information</h2>
       <dl class="info-list">
         <div><dt>Developer</dt><dd>{{ store.seller }}</dd></div>
