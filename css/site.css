@@ -169,6 +169,10 @@ a:hover { text-decoration: underline; }
 .app-band .app img { width: 64px; height: 64px; border-radius: 15px; }
 .app-band .app h3 { font-size: 22px; color: var(--ink); }
 .app-band .app span span { display: block; }
+/* Where each app runs, at the far end of its card. */
+.app-band .platforms { margin-left: auto; display: flex; gap: 12px; font-size: 20px; color: var(--ink); opacity: .7; }
+/* The cover darkens behind the name and tagline, fading out across the card. */
+.app-band > .cover::after { content: ""; position: absolute; inset: 0; opacity: 1; background: linear-gradient(90deg, color-mix(in srgb, var(--band) 88%, transparent) 20%, color-mix(in srgb, var(--band) 30%, transparent)); }
 
 /* Legal */
 .legal { padding-top: 48px; }

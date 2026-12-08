@@ -20,6 +20,10 @@
         <h3>{{ name }}</h3>
         <span>{{ item.tagline }}</span>
       </span>
+      <span class="platforms">
+        {%- if item.app_store_id %}<i class="fa-brands fa-apple" title="iPhone"></i>{% endif %}
+        {%- if item.play_store %}<i class="fa-brands fa-android" title="Android"></i>{% endif %}
+      </span>
     </span>
   </a>
   {%- endfor %}
