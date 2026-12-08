@@ -40,3 +40,12 @@ features:
   - title: "Dark and Light Mode"
     text: "Enjoy our app in both dark and light mode."
     fa: pen
+gallery:
+  - image: images/gallery/friends.png
+    caption: "How your friends feel"
+  - image: images/gallery/calendar.png
+    caption: "Your feelings, day by day"
+  - image: images/gallery/statistics.png
+    caption: "Your feelings in total"
+  - image: images/gallery/filters.png
+    caption: "Filter the map"
