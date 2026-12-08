@@ -45,11 +45,26 @@
   <section class="wrap gallery" aria-label="Screenshots">
     {%- for shot in app.gallery %}
     <figure>
-      <img src="{{ base }}{{ shot.image }}" alt="{{ shot.caption }}" loading="lazy">
+      <a href="{{ base }}{{ shot.image }}"><img src="{{ base }}{{ shot.image }}" alt="{{ shot.caption }}" loading="lazy"></a>
       <figcaption>{{ shot.caption }}</figcaption>
     </figure>
     {%- endfor %}
   </section>
+  {%- comment %} A screenshot opens full size over the page; a click anywhere or Esc closes it. {% endcomment %}
+  <dialog class="viewer" aria-label="Screenshot">
+    <button class="close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <img alt="">
+  </dialog>
+  <script>
+    const viewer = document.querySelector(".viewer");
+    document.querySelectorAll(".gallery a").forEach(link => link.addEventListener("click", event => {
+      event.preventDefault();
+      viewer.querySelector("img").src = link.href;
+      viewer.querySelector("img").alt = link.querySelector("img").alt;
+      viewer.showModal();
+    }));
+    viewer.addEventListener("click", () => viewer.close());
+  </script>
   {%- endif %}
 
   {% include footer.html %}

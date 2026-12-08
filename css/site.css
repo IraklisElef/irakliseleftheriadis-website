@@ -95,8 +95,14 @@ a:hover { text-decoration: underline; }
 /* Gallery: a row of screenshots that scrolls sideways when it outgrows the page. */
 .gallery { display: flex; gap: 28px; overflow-x: auto; scroll-snap-type: x mandatory; padding-top: 40px; padding-bottom: 24px; }
 .gallery figure { flex: none; width: 220px; margin: 0; scroll-snap-align: start; text-align: center; }
+.gallery a { display: block; cursor: zoom-in; transition: transform .25s ease; }
+.gallery a:hover { transform: translateY(-8px); }
 .gallery img { display: block; width: 100%; height: auto; }
 .gallery figcaption { margin-top: 12px; font-size: 15px; color: var(--muted); }
+.viewer { padding: 0; border: 0; background: none; max-width: none; max-height: none; overflow: visible; cursor: zoom-out; }
+.viewer::backdrop { background: rgba(0, 0, 0, .82); }
+.viewer img { display: block; width: auto; height: auto; max-width: calc(100vw - 32px); max-height: 90vh; }
+.viewer .close { position: fixed; top: 16px; right: 16px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .16); color: #fff; font-size: 20px; cursor: pointer; }
 
 /* Page head: the heading every non-landing page opens with, inside the band. */
 .page-head { padding-top: 24px; padding-bottom: 56px; }
