@@ -122,10 +122,12 @@ a:hover { text-decoration: underline; }
 .info .feature h3 { font-weight: 500; color: var(--muted); }
 .info .feature p { color: var(--ink); }
 
-/* The closing block: icon, then name and badges beside it, as in the hero. */
+/* The closing block: icon, then name, tagline and badges beside it, as in the hero.
+   The icon is as tall as those three: 24 + 4 + 22 + 14 + 48. */
 .closing { display: flex; align-items: center; gap: 24px; padding-bottom: 40px; }
 .closing > img { flex: none; width: 112px; height: 112px; border-radius: 22%; box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 8px 24px rgba(0, 0, 0, .14); }
-.closing h3 { font-size: 20px; margin: 0 0 14px; }
+.closing h3 { font-size: 20px; line-height: 24px; margin: 0; }
+.closing p { font-size: 16px; line-height: 22px; color: var(--muted); margin: 4px 0 14px; }
 
 /* The screenshot viewer, open over the page. */
 .viewer { padding: 0; border: 0; background: none; max-width: none; max-height: none; overflow: visible; }
