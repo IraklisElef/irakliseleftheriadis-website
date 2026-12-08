@@ -11,6 +11,9 @@
   <meta property="og:image" content="https://www.irakliseleftheriadis.com/atlas/images/icon.png">
   <link rel="icon" href="images/icon.png">
   <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&display=swap">
   <link rel="stylesheet" href="/css/app-page.css">
   <style>:root { --accent: #1f9e4a; --accent-dark: #34c759; }</style>
 </head>
@@ -24,86 +27,100 @@
     </nav>
   </header>
 
-  <main>
-    <div class="wrap hero">
-      <img class="icon" src="images/icon.png" alt="Atlas app icon">
-      <h1>Map every street<br>you walk.</h1>
-      <p>Every street you walk clears from the fog, on its own. Bring in your past photos and workouts too, and see how much of your city you know.</p>
-      <a class="store" href="https://apps.apple.com/app/id6843924387">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.78c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.77-2.23.87-1.28 1.23-2.51 1.25-2.58-.03-.01-2.39-.92-2.41-3.68ZM14.1 6.03c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.05-.51 2.68-1.28Z"/></svg>
-        Download on the App Store
-      </a>
-      <span class="note">Free for iPhone · iOS 26 or later</span>
-    </div>
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <p class="by">An iPhone app by Iraklis Eleftheriadis</p>
+        <h1 class="display">Every street you walk, <em>uncovered</em>.</h1>
+        <p class="lede">Your city starts under fog. Go about your day and the streets you pass clear for good, with nothing to start or stop. Your old photos and workouts fill in the years before.</p>
+        <div class="get">
+          <a class="store" href="https://apps.apple.com/app/id6843924387">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.78c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.77-2.23.87-1.28 1.23-2.51 1.25-2.58-.03-.01-2.39-.92-2.41-3.68ZM14.1 6.03c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.05-.51 2.68-1.28Z"/></svg>
+            <span><small>Download on the</small><b>App Store</b></span>
+          </a>
+          <span>Free · iPhone · iOS 26</span>
+        </div>
+      </div>
 
-    <div class="wrap">
-      <div class="screens">
-        <figure><img src="images/placeholder.svg" alt="The map under fog, with walked streets cleared"><figcaption>Streets clear as you walk</figcaption></figure>
-        <figure><img src="images/placeholder.svg" alt="Streets uncovered from past photos and workouts"><figcaption>Your past, included</figcaption></figure>
-        <figure><img src="images/placeholder.svg" alt="The share of a city explored"><figcaption>How much of your city</figcaption></figure>
-        <figure><img src="images/placeholder.svg" alt="A day played back as a story"><figcaption>Look back at any day</figcaption></figure>
+      <div class="map" role="img" aria-label="A street map under fog, clearing along a walk">
+        <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <mask id="cleared">
+              <rect width="400" height="500" fill="#fff"/>
+              <path class="walk clear" pathLength="1" d="M-20 300L217 273L206 89L420 60"/>
+              <path class="walk clear" pathLength="1" style="--at: 2.6s; --d: 2.4s" d="M217 273L320 262L310 520"/>
+              <path class="walk clear" pathLength="1" style="--at: 4.6s; --d: 1.4s" d="M240 120L330 200"/>
+            </mask>
+          </defs>
+          <path class="river" d="M-20 400C80 350 150 430 250 470S380 520 420 505"/>
+          <g class="streets" stroke-width="9">
+            <path d="M-20 120L420 60M-20 300L420 250M-20 460L420 430M60 -20L110 520M200 -20L230 520M330 -20L310 520"/>
+          </g>
+          <g class="streets" stroke-width="5">
+            <path d="M85 190L210 175M226 360L316 348M20 220L80 380M240 120L330 200M150 300C170 350 190 380 220 410M0 30L140 0M260 320L410 360M110 420L215 400M330 130L400 150"/>
+          </g>
+          <rect class="fog" width="400" height="500" mask="url(#cleared)" opacity=".82"/>
+          <path class="walk line" pathLength="1" d="M-20 300L217 273L206 89L420 60"/>
+          <path class="walk line" pathLength="1" style="--at: 2.6s; --d: 2.4s" d="M217 273L320 262L310 520"/>
+          <path class="walk line" pathLength="1" style="--at: 4.6s; --d: 1.4s" d="M240 120L330 200"/>
+        </svg>
+        <div class="chip"><b>12%</b>of Rome explored</div>
       </div>
     </div>
 
-    <section class="wrap">
-      <h2>Your map fills in by itself.</h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Nothing to start or stop</h3>
-          <p>The map starts under fog. As you move, the streets you pass clear, for good. Atlas keeps track on its own, in the background.</p>
+    <div class="rows">
+      <div class="row">
+        <div class="text">
+          <h2 class="display">It keeps the map for you.</h2>
+          <p>Atlas notices when you're out and clears the streets you pass, on foot, on a bike or from a bus window. Open it whenever you're curious; there's nothing to remember to press.</p>
         </div>
-        <div class="card">
-          <h3>Your past, included</h3>
-          <p>Atlas reads where your past photos were taken and your workout routes from Health, and uncovers the streets you explored years ago.</p>
-        </div>
-        <div class="card">
-          <h3>How much of your city</h3>
-          <p>See the share of each city, country and continent you've explored, and the kilometres of streets you've uncovered.</p>
-        </div>
-        <div class="card">
-          <h3>Your days</h3>
-          <p>Look back at any day: where you went, which streets were new and how far you walked. Play a day back as a story.</p>
-        </div>
-        <div class="card">
-          <h3>Places</h3>
-          <p>A world map of every city and country you've set foot in, with the streets you've walked in each.</p>
-        </div>
-        <div class="card">
-          <h3>Your map, your way</h3>
-          <p>Choose the map style and the colour of the fog. Search for places and get walking directions.</p>
-        </div>
+        <img src="images/placeholder.svg" alt="The map under fog, with walked streets cleared">
       </div>
-    </section>
+      <div class="row">
+        <div class="text">
+          <h2 class="display">Your map isn't empty on day one.</h2>
+          <p>Atlas reads where your photos were taken and the routes of your workouts in Health, and redraws the walks behind them. Years of travel show up in a few minutes.</p>
+        </div>
+        <img src="images/placeholder.svg" alt="Streets uncovered from past photos and workouts">
+      </div>
+      <div class="row">
+        <div class="text">
+          <h2 class="display">How much of Rome do you really know?</h2>
+          <p>Every city and country gets a share of streets explored and a list of days you spent there. Open any day to see where you went and which streets were new, or play it back as a story.</p>
+        </div>
+        <img src="images/placeholder.svg" alt="The share of a city explored, and a day played back">
+      </div>
+    </div>
 
-    <section class="wrap">
-      <h2>Private by design.</h2>
-      <div class="cards">
-        <div class="card wide">
-          <p>No account. Your locations, photo data and workouts stay on your iPhone, with an optional backup to your own iCloud. We never see where you go.</p>
-          <a class="more" href="privacy/">Read the Privacy Policy</a>
-        </div>
+    <div class="also">
+      <div>
+        <h3>Stays on your iPhone</h3>
+        <p>No account. Your locations, photo data and workouts never leave your phone, except to your own iCloud backup.</p>
       </div>
-    </section>
+      <div>
+        <h3>Your map, your colours</h3>
+        <p>Pick the map style, the fog colour and how dark it is.</p>
+      </div>
+      <div>
+        <h3>Search and directions</h3>
+        <p>Find a place and get walking directions there, through streets you haven't seen yet.</p>
+      </div>
+      <div>
+        <h3>Take it with you</h3>
+        <p>Export your streets as GeoJSON, any day as GPX, or everything as one file.</p>
+      </div>
+    </div>
 
-    <section class="wrap">
-      <h2>Atlas Pro.</h2>
-      <div class="cards">
-        <div class="card wide">
-          <span class="tag">One-time purchase</span>
-          <p>No subscription. Unlocks achievements and records, day stories, share cards, the satellite map, fog colours and darkness, accent colours and app icons. Exploring, importing your past and iCloud backup stay free.</p>
-        </div>
+    <div class="closing">
+      <h2 class="display">Free to use. Pro once, if you like it.</h2>
+      <p>Exploring, importing your past and iCloud backup are free. Atlas Pro is a single purchase, no subscription, and adds achievements, records, day stories, share cards, the satellite map, and more colours for the fog, the accent and the app icon.</p>
+      <div class="get">
+        <a class="store" href="https://apps.apple.com/app/id6843924387">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.78c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.77-2.23.87-1.28 1.23-2.51 1.25-2.58-.03-.01-2.39-.92-2.41-3.68ZM14.1 6.03c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.05-.51 2.68-1.28Z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
       </div>
-    </section>
-
-    <section class="wrap" id="support">
-      <h2>Support.</h2>
-      <div class="cards">
-        <div class="card wide">
-          <p>A question, a bug or an idea? Write from Support in Atlas, or email us and we'll reply.</p>
-          <a class="more" href="mailto:support@irakliseleftheriadis.com">support@irakliseleftheriadis.com</a>
-        </div>
-      </div>
-    </section>
+    </div>
   </main>
 
   <footer>
