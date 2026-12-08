@@ -101,9 +101,15 @@ for listing in (result for result in lookup["results"] if result["wrapperType"] 
     store_id = str(listing["trackId"])
     app = known.get(store_id) or re.sub(r"[^a-z0-9]+", "-", listing["trackName"].lower()).strip("-")
     if store_id not in known:
-        open(f"{root}/_data/apps/{app}.yml", "w").write(f'# Anything set here wins over the App Store listing.\napp_store_id: "{store_id}"\n')
+        # An app set up by hand before release (for its legal pages) keeps its yml and page, and gains its store id.
+        yml = f"{root}/_data/apps/{app}.yml"
+        if os.path.exists(yml):
+            open(yml, "a").write(f'app_store_id: "{store_id}"\n')
+        else:
+            open(yml, "w").write(f'# Anything set here wins over the App Store listing.\napp_store_id: "{store_id}"\n')
         os.makedirs(f"{root}/{app}", exist_ok=True)
-        open(f"{root}/{app}/index.md", "w").write(f"---\nlayout: app\napp: {app}\n---\n")
+        if not os.path.exists(f"{root}/{app}/index.md"):
+            open(f"{root}/{app}/index.md", "w").write(f"---\nlayout: app\napp: {app}\n---\n")
         print(f"{app}: new on the site")
 
     images = f"{root}/{app}/images/store"
