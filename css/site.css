@@ -98,19 +98,17 @@ a:hover { text-decoration: underline; }
 /* Gallery: screenshots centred in a row of four, two on narrow screens. */
 .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 220px)); justify-content: center; gap: 36px 28px; padding-top: 40px; padding-bottom: 24px; }
 .gallery figure { margin: 0; text-align: center; }
-.gallery a { display: block; cursor: zoom-in; transition: transform .25s ease; }
+.gallery a { display: block; transition: transform .25s ease; }
 .gallery a:hover { transform: translateY(-8px); }
 .gallery img { display: block; width: 100%; height: auto; }
 .gallery figcaption { margin-top: 12px; font-size: 15px; color: var(--muted); }
-.viewer { padding: 0; border: 0; background: none; max-width: none; max-height: none; overflow: visible; cursor: zoom-out; }
+.viewer { padding: 0; border: 0; background: none; max-width: none; max-height: none; overflow: visible; }
+.viewer[open] { display: flex; align-items: center; gap: 16px; }
 .viewer::backdrop { background: rgba(0, 0, 0, .82); }
-.viewer img { display: block; width: auto; height: auto; max-width: calc(100vw - 32px); max-height: 90vh; }
-.viewer button { position: fixed; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .16); color: #fff; font-size: 20px; cursor: pointer; }
+.viewer img { display: block; width: auto; height: auto; max-width: calc(100vw - 152px); max-height: 90vh; }
+.viewer button { flex: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .16); color: #fff; font-size: 20px; cursor: pointer; }
 .viewer button:hover { background: rgba(255, 255, 255, .28); }
-.viewer .close { top: 16px; right: 16px; }
-.viewer .prev, .viewer .next { top: 50%; transform: translateY(-50%); }
-.viewer .prev { left: 16px; }
-.viewer .next { right: 16px; }
+.viewer .close { position: fixed; top: 16px; right: 16px; }
 
 /* Page head: the heading every non-landing page opens with, inside the band. */
 .page-head { padding-top: 24px; padding-bottom: 56px; }
