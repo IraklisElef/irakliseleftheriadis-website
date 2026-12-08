@@ -41,6 +41,17 @@
     {%- endfor %}
   </main>
 
+  {%- if app.gallery %}
+  <section class="wrap gallery" aria-label="Screenshots">
+    {%- for shot in app.gallery %}
+    <figure>
+      <img src="{{ base }}{{ shot.image }}" alt="{{ shot.caption }}" loading="lazy">
+      <figcaption>{{ shot.caption }}</figcaption>
+    </figure>
+    {%- endfor %}
+  </section>
+  {%- endif %}
+
   {% include footer.html %}
 </body>
 </html>
