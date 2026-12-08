@@ -90,8 +90,10 @@
     {%- comment %} The page ends where it began, so the download is at hand after reading. {% endcomment %}
     <section class="listing-section closing">
       <img src="{{ base }}{{ app_icon }}" alt="">
-      <h2>{{ app_name }}</h2>
-      {% include stores.html app=app %}
+      <div>
+        <h2>{{ app_name }}</h2>
+        {% include stores.html app=app %}
+      </div>
     </section>
   </main>
 
