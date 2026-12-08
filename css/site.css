@@ -106,8 +106,9 @@ a:hover { text-decoration: underline; }
 /* Features */
 .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 40px; padding-bottom: 40px; }
 .feature { display: flex; gap: 16px; align-items: flex-start; }
-.feature i { flex: none; width: 30px; margin-top: 4px; font-size: 22px; text-align: center; color: var(--tint); }
-.feature h3 { font-size: 17px; margin: 2px 0 2px; }
+/* The icon sits centred on the title's line. */
+.feature i { flex: none; width: 30px; margin-top: 2px; font-size: 22px; line-height: 26px; text-align: center; color: var(--tint); }
+.feature h3 { font-size: 17px; line-height: 26px; margin: 2px 0 2px; }
 .feature p { font-size: 15px; color: var(--muted); margin: 0; }
 
 /* The screenshot viewer, open over the page. */
