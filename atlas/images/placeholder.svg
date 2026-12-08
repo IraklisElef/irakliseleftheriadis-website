@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 393 852">
+  <rect width="393" height="852" fill="#d9d3c6"/>
+  <g stroke="#c6bead" stroke-width="10">
+    <path d="M0 140H393M0 330H393M0 520H393M0 710H393M70 0V852M210 0V852M330 0V852"/>
+  </g>
+  <g fill="none" stroke="#34c759" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-10 520H70V330H210V140H330M210 330V520H330V710"/>
+  </g>
+  <circle cx="330" cy="710" r="16" fill="#34c759"/>
+  <text x="196" y="800" font-family="-apple-system, sans-serif" font-size="22" fill="#8c8576" text-anchor="middle">Screenshot coming soon</text>
+</svg>
