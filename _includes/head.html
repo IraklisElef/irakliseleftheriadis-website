@@ -14,8 +14,6 @@
   <link rel="apple-touch-icon" href="/{{ page.app }}/{{ app.icon }}">
   {%- endif %}
   <link rel="stylesheet" href="/css/app-page.css">
-  {%- if app.font_awesome %}
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  {%- endif %}
   <style>:root { --accent: {{ app.accent | default: "#1f9e4a" }}; --accent-dark: {{ app.accent_dark | default: app.accent | default: "#34c759" }}; }</style>
 </head>

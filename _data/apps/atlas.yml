@@ -9,32 +9,31 @@ icon: images/icon.png
 screenshot: images/placeholder.svg
 cover: images/cover-light.svg
 cover_dark: images/cover-dark.svg
-icons8: true
 features:
   - title: "Explores on its own"
     text: "Streets clear as you pass them, walking, riding or on a bus. Nothing to start or stop."
-    image: images/features/walking.png
+    fa: person-walking
   - title: "Your past, included"
     text: "Your photos and Health workouts uncover the streets you walked years ago."
-    image: images/features/photos.png
+    fa: images
   - title: "How much of your city"
     text: "The share of each city, country and continent you've explored."
-    image: images/features/stats.png
+    fa: chart-pie
   - title: "Your days"
     text: "Where you went on any day, which streets were new, played back as a story."
-    image: images/features/calendar.png
+    fa: calendar
   - title: "Places"
     text: "Every city and country you've set foot in, with the streets you walked in each."
-    image: images/features/places.png
+    fa: earth-europe
   - title: "Your map, your way"
     text: "Choose the map style and the fog's colour. Search places and get walking directions."
-    image: images/features/map.png
+    fa: map
   - title: "Achievements"
     text: "Badges and records for the ground you cover, with Atlas Pro."
-    image: images/features/achievements.png
+    fa: trophy
   - title: "Private"
     text: "No account. Your data stays on your iPhone, with a backup to your own iCloud."
-    image: images/features/icloud.png
+    fa: lock
   - title: "Yours to keep"
     text: "Export your streets as GeoJSON, any day as GPX, or everything at once."
-    image: images/features/export.png
+    fa: file-export

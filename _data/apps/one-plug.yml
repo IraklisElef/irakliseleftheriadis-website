@@ -6,10 +6,9 @@ play_store: com.iraklis.Chargit
 accent: "#00A0EA"
 accent_dark: "#33B6F0"
 icon: images/icon.png
-screenshot: images/screenshot.jpg
+screenshot: images/screenshot.png
 cover: images/cover.jpg
 cover_scrim: true
-font_awesome: true
 features:
   - title: "Global Data"
     text: "Find EV Chargers from all around the world."

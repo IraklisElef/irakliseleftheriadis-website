@@ -46,11 +46,7 @@
   <main class="wrap features">
     {%- for feature in app.features %}
     <div class="feature">
-      {%- if feature.image %}
-      <img src="{{ base }}{{ feature.image }}" alt="">
-      {%- else %}
       <i class="fa-solid fa-{{ feature.fa }}" aria-hidden="true"></i>
-      {%- endif %}
       <div>
         <h3>{{ feature.title }}</h3>
         <p>{{ feature.text }}</p>

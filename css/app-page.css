@@ -60,12 +60,8 @@ a:hover { text-decoration: underline; }
 /* A photo cover sits under a veil of the band colour so the text stays readable. */
 .cover.scrim::after { content: ""; position: absolute; inset: 0; background: var(--band); opacity: .78; }
 .hero { display: grid; grid-template-columns: 300px 1fr; gap: 72px; align-items: center; padding-top: 32px; }
-.phone {
-  width: 300px; aspect-ratio: 1179 / 2556; margin-bottom: -120px;
-  border: 9px solid #161615; border-radius: 50px; overflow: hidden; background: #161615;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, .08), 0 24px 48px rgba(0, 0, 0, .18);
-}
-.phone img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 41px; }
+.phone { width: 300px; margin-bottom: -120px; }
+.phone img { display: block; width: 100%; height: auto; }
 .app { display: flex; align-items: center; gap: 18px; }
 .app img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 6px 18px rgba(0, 0, 0, .10); }
 .app h1 { font-size: 30px; line-height: 1.15; margin: 0; letter-spacing: -.01em; }
@@ -86,14 +82,13 @@ a:hover { text-decoration: underline; }
 /* Features */
 .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px 40px; padding-top: 200px; padding-bottom: 40px; }
 .feature { display: flex; gap: 16px; align-items: flex-start; }
-.feature img { flex: none; width: 30px; height: 30px; margin-top: 2px; }
 .feature i { flex: none; width: 30px; margin-top: 4px; font-size: 22px; text-align: center; color: var(--tint); }
 .feature h3 { font-size: 17px; margin: 2px 0 2px; }
 .feature p { font-size: 15px; color: var(--muted); margin: 0; }
 
 /* Contact */
 .contact { text-align: center; padding-top: 48px; padding-bottom: 72px; max-width: 560px; }
-.contact .mail { width: 56px; height: 56px; }
+.contact .mail { font-size: 44px; color: var(--tint); }
 .contact h1 { font-size: clamp(30px, 5vw, 40px); letter-spacing: -.02em; line-height: 1.15; margin: 18px 0 10px; }
 .contact p { color: var(--muted); margin: 0 0 28px; }
 .button { display: inline-block; background: var(--tint); color: #fff; font-weight: 600; padding: 13px 24px; border-radius: 999px; overflow-wrap: anywhere; }
