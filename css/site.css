@@ -156,13 +156,6 @@ a:hover { text-decoration: underline; }
 
 /* Legal */
 .legal { padding-top: 48px; }
-/* Contents: beside the text on a wide screen, following it down the page. */
-.legal:has(.contents:not([hidden])) { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 40px; align-items: start; }
-.contents { position: sticky; top: 96px; max-height: calc(100vh - 120px); overflow-y: auto; display: flex; flex-direction: column; font-size: 13px; line-height: 1.4; }
-.contents h2 { font-size: 15px; font-weight: 600; margin: 0 0 10px; }
-.contents a { color: var(--muted); padding: 6px 0 6px 12px; border-left: 2px solid var(--line); }
-.contents a:hover { color: var(--ink); text-decoration: none; }
-.contents a[aria-current] { color: var(--tint); border-left-color: var(--tint); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: clamp(20px, 4vw, 48px); }
 .legal h1, .legal h2 { font-size: 20px; margin: 34px 0 10px; }
 .legal h1:first-child, .legal h2:first-child { margin-top: 0; }
@@ -186,8 +179,6 @@ footer a:hover { color: var(--ink); text-decoration: none; }
 @media (max-width: 860px) {
   .intro { grid-template-columns: 1fr; gap: 32px; }
   .features { grid-template-columns: 1fr 1fr; }
-  .legal:has(.contents:not([hidden])) { display: block; }
-  .contents:not([hidden]) { display: none; }
 }
 
 @media (max-width: 560px) {
