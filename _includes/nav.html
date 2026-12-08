@@ -1,6 +1,8 @@
 <nav>
   {%- if app %}
+  {%- unless page.layout == "app" %}
   <a href="/contact/">Contact</a>
+  {%- endunless %}
   <a href="/{{ page.app }}/privacy/">Privacy Policy</a>
   <a href="/{{ page.app }}/terms/">Terms of Use</a>
   {%- for extra in app.extra_pages %}
