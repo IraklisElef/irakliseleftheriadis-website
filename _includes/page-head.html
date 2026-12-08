@@ -1,4 +1,4 @@
-<div class="wrap page-head">
+<div class="wrap page-head{% if page.skills %} intro{% endif %}">
   <div>
   {%- if page.avatar %}
   <img class="avatar" src="{{ page.avatar }}" alt="">
@@ -14,4 +14,12 @@
   <a class="button" href="{{ page.action.href }}">{{ page.action.label }}</a>
   {%- endif %}
   </div>
+  {%- if page.skills %}
+  <dl class="skills">
+    {%- for group in page.skills %}
+    <dt>{{ group.title }}</dt>
+    <dd>{{ group.items }}</dd>
+    {%- endfor %}
+  </dl>
+  {%- endif %}
 </div>

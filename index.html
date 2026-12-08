@@ -3,14 +3,21 @@ layout: site
 avatar: /images/me.png
 heading: I'm Iraklis.
 lede: App designer and developer from Alexandroupoli, Greece. Programming is my passion, app development most of all; I find it a form of art.
-skills: [Swift, SwiftUI, Kotlin, Jetpack Compose, Java, REST, SQL, Database Management, App Development, Web Development, Photo Editing, Video Editing]
+action:
+  label: Get in touch
+  href: /contact/
+skills:
+  - title: iOS
+    items: Swift, SwiftUI
+  - title: Android
+    items: Kotlin, Jetpack Compose, Java
+  - title: Backend
+    items: REST, SQL, Database Management
+  - title: Also
+    items: Web Development, Photo Editing, Video Editing
 ---
     <section class="section">
       <h2>Apps</h2>
       {% include apps.html %}
     </section>
 
-    <section class="section">
-      <h2>Skills</h2>
-      <p class="skills">{{ page.skills | join: " · " }}</p>
-    </section>
