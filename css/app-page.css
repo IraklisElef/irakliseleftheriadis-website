@@ -80,7 +80,7 @@ a:hover { text-decoration: underline; }
 /* Features */
 .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px 40px; padding-top: 200px; padding-bottom: 40px; }
 .feature { display: flex; gap: 16px; align-items: flex-start; }
-.feature img { flex: none; width: 48px; height: 48px; padding: 10px; border-radius: 50%; background: var(--band); }
+.feature img { flex: none; width: 30px; height: 30px; margin-top: 2px; }
 .feature h3 { font-size: 17px; margin: 2px 0 2px; }
 .feature p { font-size: 15px; color: var(--muted); margin: 0; }
 
