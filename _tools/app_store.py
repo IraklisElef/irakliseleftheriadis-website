@@ -4,8 +4,6 @@
 import json, os, re, sys, urllib.request
 
 COUNTRY = "gr"
-LANGUAGES = {"EN": "English", "EL": "Greek", "FI": "Finnish", "TR": "Turkish", "DE": "German", "FR": "French",
-             "ES": "Spanish", "IT": "Italian", "NL": "Dutch", "PT": "Portuguese", "RU": "Russian", "SV": "Swedish"}
 root = os.path.join(os.path.dirname(__file__), "..")
 
 def fetch(url, tries=3):
@@ -40,19 +38,10 @@ for app in apps:
 
     store = {
         "url": listing["trackViewUrl"].split("?")[0],
-        "rating": f'{listing.get("averageUserRating", 0):.1f}',
-        "rating_count": listing.get("userRatingCount", 0),
         "version": listing["version"],
         "updated": listing["currentVersionReleaseDate"],
         "release_notes": listing.get("releaseNotes", "").strip(),
         "description": listing["description"].strip(),
-        "category": listing["primaryGenreName"],
-        "age": listing["contentAdvisoryRating"],
-        "size": f'{int(listing["fileSizeBytes"]) / 1e6:.1f} MB',
-        "requires": f'iOS {listing["minimumOsVersion"]} or later',
-        "languages": [LANGUAGES.get(code, code) for code in listing.get("languageCodesISO2A", [])],
-        "price": listing["formattedPrice"],
-        "seller": listing["sellerName"],
         "screenshots": screenshots,
     }
     os.makedirs(f"{root}/_data/store", exist_ok=True)

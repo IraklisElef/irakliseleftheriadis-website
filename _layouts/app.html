@@ -17,33 +17,9 @@
       <div>
         <h1>{{ app.name }}</h1>
         <p class="tagline">{{ app.tagline }}</p>
-        <p class="listing-meta">{{ app.price }}</p>
         {% include stores.html app=app %}
       </div>
     </div>
-
-    {%- if store %}
-    <div class="wrap facts">
-      {%- if store.rating_count > 0 %}
-      {%- assign rating = store.rating | plus: 0 %}
-      <div>
-        <span>{{ store.rating_count }} rating{% if store.rating_count != 1 %}s{% endif %}</span>
-        <b>{{ store.rating }}</b>
-        <span class="stars" aria-label="{{ store.rating }} out of 5">
-          {%- for star in (1..5) %}
-          {%- assign half = star | minus: 0.5 %}
-          {%- if rating >= star %}<i class="fa-solid fa-star"></i>{% elsif rating >= half %}<i class="fa-solid fa-star-half-stroke"></i>{% else %}<i class="fa-regular fa-star"></i>{% endif %}
-          {%- endfor %}
-        </span>
-      </div>
-      {%- endif %}
-      <div><span>Age</span><b>{{ store.age }}</b><span>Years old</span></div>
-      <div><span>Category</span><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span>{{ store.category }}</span></div>
-      <div><span>Developer</span><i class="fa-solid fa-user" aria-hidden="true"></i><span>{{ store.seller }}</span></div>
-      <div><span>Language</span><b>{{ store.languages | first | slice: 0, 2 | upcase }}</b><span>{% if store.languages.size > 1 %}+ {{ store.languages.size | minus: 1 }} more{% else %}{{ store.languages | first }}{% endif %}</span></div>
-      <div><span>Size</span><b>{{ store.size | split: " " | first }}</b><span>MB</span></div>
-    </div>
-    {%- endif %}
   </div>
 
   <main class="wrap">
@@ -96,18 +72,6 @@
       <p class="description">{{ store.release_notes | escape | newline_to_br }}</p>
     </section>
 
-    <section class="listing-section">
-      <h2>Information</h2>
-      <dl class="info-list">
-        <div><dt>Developer</dt><dd>{{ store.seller }}</dd></div>
-        <div><dt>Size</dt><dd>{{ store.size }}</dd></div>
-        <div><dt>Category</dt><dd>{{ store.category }}</dd></div>
-        <div><dt>Compatibility</dt><dd>{{ store.requires }}</dd></div>
-        <div><dt>Languages</dt><dd>{{ store.languages | join: ", " }}</dd></div>
-        <div><dt>Age rating</dt><dd>{{ store.age }}</dd></div>
-        <div><dt>Price</dt><dd>{{ store.price }}</dd></div>
-      </dl>
-    </section>
     {%- endif %}
   </main>
 
@@ -149,11 +113,11 @@
 
   {%- if store %}
   <script>
-    // The description opens in full from "more", which only shows when there is more to read.
+    // "more" opens the description in full and "less" folds it back; the button only shows when there is more to read.
     const description = document.querySelector(".description.clamped");
     const more = document.querySelector(".more");
     if (description.scrollHeight <= description.clientHeight) more.remove();
-    more.addEventListener("click", () => { description.classList.remove("clamped"); more.remove(); });
+    more.addEventListener("click", () => more.textContent = description.classList.toggle("clamped") ? "more" : "less");
   </script>
   {%- endif %}
 
