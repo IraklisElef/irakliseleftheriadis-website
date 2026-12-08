@@ -15,11 +15,14 @@
   {%- endif %}
   </div>
   {%- if page.skills %}
-  <dl class="skills">
+  <div class="skills">
+    <h2>What I work with</h2>
     {%- for group in page.skills %}
-    <dt>{{ group.title }}</dt>
-    <dd>{{ group.items }}</dd>
+    <div class="skill">
+      <i class="{{ group.icon }}" aria-hidden="true"></i>
+      <span><b>{{ group.title }}</b>{{ group.items }}</span>
+    </div>
     {%- endfor %}
-  </dl>
+  </div>
   {%- endif %}
 </div>

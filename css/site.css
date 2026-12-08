@@ -108,9 +108,13 @@ a:hover { text-decoration: underline; }
 .section h2 { font-size: 28px; font-weight: 600; margin: 0 0 20px; }
 /* Home intro: who I am on the left, what I work with on the right. */
 .intro { display: grid; grid-template-columns: 1fr 400px; gap: 56px; align-items: end; }
-.skills { display: grid; grid-template-columns: auto 1fr; gap: 14px 20px; margin: 0; padding: 26px 28px; background: var(--card); border: 1px solid var(--line); border-radius: 22px; }
-.skills dt { font-weight: 600; }
-.skills dd { margin: 0; color: var(--muted); }
+.skills { padding: 24px; background: var(--card); border: 1px solid var(--line); border-radius: 22px; }
+.skills h2 { font-size: 17px; font-weight: 600; margin: 0 0 18px; }
+.skill { display: flex; align-items: center; gap: 14px; }
+.skill + .skill { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.skill i { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; font-size: 18px; color: var(--tint); background: color-mix(in srgb, var(--tint) 14%, transparent); }
+.skill b { display: block; font-size: 16px; color: var(--ink); }
+.skill span { color: var(--muted); font-size: 15px; line-height: 1.4; }
 
 /* Home: a card per app, on its cover, its screenshot rising from the bottom edge. */
 .apps { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
