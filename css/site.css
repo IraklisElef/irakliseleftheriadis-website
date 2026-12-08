@@ -68,40 +68,65 @@ a:hover { text-decoration: underline; }
 .bar nav a { color: var(--muted); }
 .bar nav a:hover, .bar nav a[aria-current] { color: var(--ink); text-decoration: none; }
 
-/* Hero: a flat band the phone hangs over. */
+/* The band: a flat panel at the top of every page, on the app's cover when it has one. */
 .band { position: relative; background: var(--band); border-radius: 0 0 36px 36px; }
 .band > * { position: relative; }
 .band > .cover { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; }
 .cover img { width: 100%; height: 100%; object-fit: cover; }
 /* A photo cover sits under a veil of the band colour so the text stays readable. */
 .cover.scrim::after { content: ""; position: absolute; inset: 0; background: var(--band); opacity: .78; }
-.hero { display: grid; grid-template-columns: 300px 1fr; gap: 72px; align-items: center; padding-top: 32px; }
-.phone { width: 300px; margin-bottom: -120px; }
-.phone img { display: block; width: 100%; height: auto; }
 .app { display: flex; align-items: center; gap: 18px; }
 .app img { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 6px 18px rgba(0, 0, 0, .10); }
 .app h1, .app h3 { font-size: 30px; line-height: 1.15; margin: 0; letter-spacing: -.01em; }
 .app span { color: var(--muted); font-size: 16px; }
-.tagline { font-size: clamp(24px, 3.2vw, 32px); line-height: 1.25; letter-spacing: -.015em; font-weight: 600; margin: 28px 0 10px; max-width: 16em; }
 .lede { color: var(--muted); margin: 0 0 28px; max-width: 30em; }
 .stores { display: flex; flex-wrap: wrap; gap: 10px; }
 .store:hover { opacity: .85; }
 .store img { display: block; height: 48px; width: auto; }
 
+/* App landing: laid out like an App Store listing. The head and the row of facts sit in the band. */
+.listing { display: flex; align-items: center; gap: 32px; padding-top: 24px; padding-bottom: 32px; }
+.listing-icon { flex: none; width: 148px; height: 148px; border-radius: 33px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .06), 0 8px 24px rgba(0, 0, 0, .14); }
+.listing h1 { font-size: clamp(30px, 4vw, 40px); line-height: 1.1; letter-spacing: -.02em; margin: 0; }
+.tagline { font-size: 19px; color: var(--muted); margin: 4px 0 2px; }
+.listing-meta { font-size: 15px; color: var(--muted); margin: 0 0 18px; }
+.facts { display: flex; overflow-x: auto; padding-bottom: 28px; text-align: center; }
+.facts > div { flex: 1 0 auto; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 4px 20px; }
+.facts > div + div { border-left: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); }
+.facts span { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
+.facts span:last-child { text-transform: none; letter-spacing: 0; font-size: 13px; }
+.facts b { font-size: 22px; line-height: 30px; }
+.facts i { font-size: 20px; line-height: 30px; color: var(--muted); }
+.facts .stars { display: flex; gap: 1px; }
+.facts .stars i { font-size: 11px; line-height: 1; color: var(--muted); }
+
+.listing-section { padding-top: 40px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.listing-section:last-child { border-bottom: 0; }
+.listing-section h2 { font-size: 24px; font-weight: 600; margin: 0 0 16px; }
+.listing-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.scroll-buttons { display: flex; gap: 8px; margin-bottom: 16px; }
+.scroll-buttons button { width: 36px; height: 36px; border: 0; border-radius: 50%; background: var(--card); box-shadow: 0 0 0 1px var(--line); color: var(--ink); cursor: pointer; }
+.scroll-buttons button:hover { color: var(--tint); }
+/* Screenshots scroll sideways, a few at a time, as on the store. */
+.shots { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 32px; scrollbar-width: thin; }
+.shots a { flex: none; width: 230px; scroll-snap-align: start; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 22px; border: 1px solid var(--line); }
+.description { margin: 0 0 32px; max-width: 46em; }
+.description.clamped { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 4px; }
+.more { display: block; margin: 0 0 32px; padding: 0; border: 0; background: none; color: var(--tint); font: inherit; cursor: pointer; }
+.info-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 40px; margin: 0 0 32px; }
+.info-list div { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.info-list dt { font-size: 14px; color: var(--muted); }
+.info-list dd { margin: 0; }
+
 /* Features */
-.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px 40px; padding-top: 200px; padding-bottom: 40px; }
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 40px; padding-bottom: 40px; }
 .feature { display: flex; gap: 16px; align-items: flex-start; }
 .feature i { flex: none; width: 30px; margin-top: 4px; font-size: 22px; text-align: center; color: var(--tint); }
 .feature h3 { font-size: 17px; margin: 2px 0 2px; }
 .feature p { font-size: 15px; color: var(--muted); margin: 0; }
 
-/* Gallery: screenshots centred in a row of four, two on narrow screens. */
-.gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 220px)); justify-content: center; gap: 36px 28px; padding-top: 40px; padding-bottom: 24px; }
-.gallery figure { margin: 0; text-align: center; }
-.gallery a { display: block; transition: transform .25s ease; }
-.gallery a:hover { transform: translateY(-8px); }
-.gallery img { display: block; width: 100%; height: auto; }
-.gallery figcaption { margin-top: 12px; font-size: 15px; color: var(--muted); }
+/* The screenshot viewer, open over the page. */
 .viewer { padding: 0; border: 0; background: none; max-width: none; max-height: none; overflow: visible; }
 .viewer[open] { display: flex; align-items: center; gap: 16px; }
 .viewer::backdrop { background: rgba(0, 0, 0, .82); }
@@ -167,15 +192,17 @@ footer a:hover { color: var(--ink); text-decoration: none; }
 
 @media (max-width: 860px) {
   .intro { grid-template-columns: 1fr; gap: 32px; }
-  .hero { grid-template-columns: 1fr; gap: 48px; padding-top: 16px; }
-  .hero .info { order: -1; }
-  .phone { width: 260px; margin: 0 auto -100px; }
-  .features { grid-template-columns: 1fr 1fr; padding-top: 150px; }
-  .gallery { grid-template-columns: repeat(2, minmax(0, 220px)); gap: 28px 20px; }
+  .features { grid-template-columns: 1fr 1fr; }
+  .info-list { grid-template-columns: 1fr 1fr; }
 }
 
 @media (max-width: 560px) {
   .bar nav { gap: 12px; font-size: 14px; }
   .features { grid-template-columns: 1fr; gap: 28px; }
   .apps { grid-template-columns: 1fr; }
+  .listing { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .listing-icon { width: 112px; height: 112px; border-radius: 25px; }
+  .facts > div { padding: 4px 14px; }
+  .shots a { width: 200px; }
+  .info-list { grid-template-columns: 1fr; }
 }

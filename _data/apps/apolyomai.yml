@@ -37,12 +37,3 @@ features:
   - title: "Military Slang"
     text: "Explore and learn military slang to stay connected with the unique culture of military life."
     fa: font
-gallery:
-  - image: images/gallery/calendar.png
-    caption: "Your service on a calendar"
-  - image: images/gallery/statistics.png
-    caption: "Statistics by month"
-  - image: images/gallery/game.png
-    caption: "Clicker game"
-  - image: images/gallery/quizzes.png
-    caption: "Military quizzes"

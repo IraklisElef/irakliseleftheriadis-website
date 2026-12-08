@@ -37,12 +37,3 @@ features:
   - title: "Light Mode"
     text: "Enjoy our app in light mode."
     fa: sun
-gallery:
-  - image: images/gallery/search.png
-    caption: "Search any place"
-  - image: images/gallery/filters.png
-    caption: "Filter by plug and power"
-  - image: images/gallery/favourites.png
-    caption: "Favourite chargers"
-  - image: images/gallery/leaderboard.png
-    caption: "Leaderboard"

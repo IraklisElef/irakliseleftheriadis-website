@@ -1,5 +1,7 @@
 {%- include head.html -%}
 {%- assign base = "/" | append: page.app | append: "/" -%}
+{%- comment %} The App Store listing, copied in by _tools/app_store.py; apps not on the store yet have none. {% endcomment %}
+{%- assign store = site.data.store[page.app] -%}
 <body>
   <div class="band">
     <picture class="cover{% if app.cover_scrim %} scrim{% endif %}" aria-hidden="true">
@@ -10,46 +12,106 @@
     </picture>
     {% include bar.html %}
 
-    <div class="wrap hero">
-      <div class="phone"><img src="{{ base }}{{ app.screenshot }}" alt="{{ app.name }} on iPhone"></div>
-      <div class="info">
-        <div class="app">
-          <img src="{{ base }}{{ app.icon }}" alt="">
-          <div>
-            <h1>{{ app.name }}</h1>
-            <span>{{ app.price }}</span>
-          </div>
-        </div>
+    <div class="wrap listing">
+      <img class="listing-icon" src="{{ base }}{{ app.icon }}" alt="">
+      <div>
+        <h1>{{ app.name }}</h1>
         <p class="tagline">{{ app.tagline }}</p>
-        {%- if app.lede %}
-        <p class="lede">{{ app.lede }}</p>
-        {%- endif %}
+        <p class="listing-meta">{{ app.price }}</p>
         {% include stores.html app=app %}
       </div>
     </div>
+
+    {%- if store %}
+    <div class="wrap facts">
+      {%- if store.rating_count > 0 %}
+      {%- assign rating = store.rating | plus: 0 %}
+      <div>
+        <span>{{ store.rating_count }} rating{% if store.rating_count != 1 %}s{% endif %}</span>
+        <b>{{ store.rating }}</b>
+        <span class="stars" aria-label="{{ store.rating }} out of 5">
+          {%- for star in (1..5) %}
+          {%- assign half = star | minus: 0.5 %}
+          {%- if rating >= star %}<i class="fa-solid fa-star"></i>{% elsif rating >= half %}<i class="fa-solid fa-star-half-stroke"></i>{% else %}<i class="fa-regular fa-star"></i>{% endif %}
+          {%- endfor %}
+        </span>
+      </div>
+      {%- endif %}
+      <div><span>Age</span><b>{{ store.age }}</b><span>Years old</span></div>
+      <div><span>Category</span><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span>{{ store.category }}</span></div>
+      <div><span>Developer</span><i class="fa-solid fa-user" aria-hidden="true"></i><span>{{ store.seller }}</span></div>
+      <div><span>Language</span><b>{{ store.languages | first | slice: 0, 2 | upcase }}</b><span>{% if store.languages.size > 1 %}+ {{ store.languages.size | minus: 1 }} more{% else %}{{ store.languages | first }}{% endif %}</span></div>
+      <div><span>Size</span><b>{{ store.size | split: " " | first }}</b><span>MB</span></div>
+    </div>
+    {%- endif %}
   </div>
 
-  <main class="wrap features">
-    {%- for feature in app.features %}
-    <div class="feature">
-      <i class="fa-solid fa-{{ feature.fa }}" aria-hidden="true"></i>
-      <div>
-        <h3>{{ feature.title }}</h3>
-        <p>{{ feature.text }}</p>
+  <main class="wrap">
+    {%- if store.screenshots %}
+    <section class="listing-section">
+      <div class="listing-heading">
+        <h2>Screenshots</h2>
+        <div class="scroll-buttons">
+          <button class="scroll-prev" aria-label="Scroll back"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+          <button class="scroll-next" aria-label="Scroll on"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+        </div>
       </div>
-    </div>
-    {%- endfor %}
+      <div class="shots">
+        {%- for shot in store.screenshots %}
+        <a href="{{ base }}{{ shot }}"><img src="{{ base }}{{ shot }}" alt="{{ app.name }} screenshot {{ forloop.index }}" loading="lazy"></a>
+        {%- endfor %}
+      </div>
+    </section>
+    {%- endif %}
+
+    <section class="listing-section">
+      {%- if store %}
+      <h2>About</h2>
+      <p class="description clamped">{{ store.description | escape | newline_to_br }}</p>
+      <button class="more">more</button>
+      {%- elsif app.lede %}
+      <p class="description">{{ app.lede }}</p>
+      {%- endif %}
+    </section>
+
+    <section class="listing-section">
+      <h2>Features</h2>
+      <div class="features">
+        {%- for feature in app.features %}
+        <div class="feature">
+          <i class="fa-solid fa-{{ feature.fa }}" aria-hidden="true"></i>
+          <div>
+            <h3>{{ feature.title }}</h3>
+            <p>{{ feature.text }}</p>
+          </div>
+        </div>
+        {%- endfor %}
+      </div>
+    </section>
+
+    {%- if store %}
+    <section class="listing-section">
+      <h2>What's New</h2>
+      <p class="listing-meta">Version {{ store.version }} · {{ store.updated | date: "%-d %b %Y" }}</p>
+      <p class="description">{{ store.release_notes | escape | newline_to_br }}</p>
+    </section>
+
+    <section class="listing-section">
+      <h2>Information</h2>
+      <dl class="info-list">
+        <div><dt>Developer</dt><dd>{{ store.seller }}</dd></div>
+        <div><dt>Size</dt><dd>{{ store.size }}</dd></div>
+        <div><dt>Category</dt><dd>{{ store.category }}</dd></div>
+        <div><dt>Compatibility</dt><dd>{{ store.requires }}</dd></div>
+        <div><dt>Languages</dt><dd>{{ store.languages | join: ", " }}</dd></div>
+        <div><dt>Age rating</dt><dd>{{ store.age }}</dd></div>
+        <div><dt>Price</dt><dd>{{ store.price }}</dd></div>
+      </dl>
+    </section>
+    {%- endif %}
   </main>
 
-  {%- if app.gallery %}
-  <section class="wrap gallery" aria-label="Screenshots">
-    {%- for shot in app.gallery %}
-    <figure>
-      <a href="{{ base }}{{ shot.image }}"><img src="{{ base }}{{ shot.image }}" alt="{{ shot.caption }}" loading="lazy"></a>
-      <figcaption>{{ shot.caption }}</figcaption>
-    </figure>
-    {%- endfor %}
-  </section>
+  {%- if store.screenshots %}
   {%- comment %} A screenshot opens full size over the page. The arrows, or the arrow keys, step through the others; a click anywhere else or Esc closes it. {% endcomment %}
   <dialog class="viewer" aria-label="Screenshot">
     <button class="close" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
@@ -59,7 +121,8 @@
   </dialog>
   <script>
     const viewer = document.querySelector(".viewer");
-    const shots = [...document.querySelectorAll(".gallery a")];
+    const strip = document.querySelector(".shots");
+    const shots = [...strip.querySelectorAll("a")];
     let current = 0;
     const show = index => {
       current = (index + shots.length) % shots.length;
@@ -78,6 +141,19 @@
       if (event.key === "ArrowRight") show(current + 1);
     });
     viewer.addEventListener("click", () => viewer.close());
+    // The buttons beside the heading scroll the strip by what fits on screen.
+    document.querySelector(".scroll-prev").addEventListener("click", () => strip.scrollBy({ left: -strip.clientWidth, behavior: "smooth" }));
+    document.querySelector(".scroll-next").addEventListener("click", () => strip.scrollBy({ left: strip.clientWidth, behavior: "smooth" }));
+  </script>
+  {%- endif %}
+
+  {%- if store %}
+  <script>
+    // The description opens in full from "more", which only shows when there is more to read.
+    const description = document.querySelector(".description.clamped");
+    const more = document.querySelector(".more");
+    if (description.scrollHeight <= description.clientHeight) more.remove();
+    more.addEventListener("click", () => { description.classList.remove("clamped"); more.remove(); });
   </script>
   {%- endif %}
 
