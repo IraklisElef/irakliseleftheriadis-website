@@ -167,7 +167,8 @@ a:hover { text-decoration: underline; }
 
 /* Footer */
 footer { padding-top: 40px; padding-bottom: 56px; color: var(--muted); font-size: 14px; }
-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding-top: 24px; }
+/* Its line spans the content width, as the section dividers above do, not the wrap's side padding. */
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); padding-top: 24px; width: calc(100% - 32px); max-width: 1048px; padding-left: 0; padding-right: 0; }
 footer nav { display: flex; flex-wrap: wrap; gap: 18px; }
 footer a { color: var(--muted); }
 footer a:hover { color: var(--ink); text-decoration: none; }
