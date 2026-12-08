@@ -1,0 +1,64 @@
+{%- include head.html -%}
+{%- assign base = "/" | append: page.app | append: "/" -%}
+<body>
+  <div class="band">
+    <picture class="cover{% if app.cover_scrim %} scrim{% endif %}" aria-hidden="true">
+      {%- if app.cover_dark %}
+      <source srcset="{{ base }}{{ app.cover_dark }}" media="(prefers-color-scheme: dark)">
+      {%- endif %}
+      <img src="{{ base }}{{ app.cover }}" alt="">
+    </picture>
+    <header class="wrap bar">
+      <span></span>
+      {% include nav.html %}
+    </header>
+
+    <div class="wrap hero">
+      <div class="phone"><img src="{{ base }}{{ app.screenshot }}" alt="{{ app.name }} on iPhone"></div>
+      <div class="info">
+        <div class="app">
+          <img src="{{ base }}{{ app.icon }}" alt="">
+          <div>
+            <h1>{{ app.name }}</h1>
+            <span>{{ app.price }}</span>
+          </div>
+        </div>
+        <p class="tagline">{{ app.tagline }}</p>
+        {%- if app.lede %}
+        <p class="lede">{{ app.lede }}</p>
+        {%- endif %}
+        <div class="stores">
+          <a class="store" href="https://apps.apple.com/app/id{{ app.app_store_id }}">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.78c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.27-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.77-2.23.87-1.28 1.23-2.51 1.25-2.58-.03-.01-2.39-.92-2.41-3.68ZM14.1 6.03c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.05-.51 2.68-1.28Z"/></svg>
+            <span><small>Download on the</small><b>App Store</b></span>
+          </a>
+          {%- if app.play_store %}
+          <a class="store" href="https://play.google.com/store/apps/details?id={{ app.play_store }}">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l.1.1 9.7-9.7v-.2L4.3 2.2l-.1.1Zm13 13-3.2-3.2v-.2l3.2-3.2.1.1 3.8 2.2c1.1.6 1.1 1.6 0 2.2l-3.8 2.2-.1-.1Zm-.1.1L13.8 12l-9.6 9.7c.4.4.9.4 1.6.1l11.3-6.4m0-6.8L5.8 2.2c-.7-.4-1.2-.3-1.6.1l9.6 9.7 3.3-3.4Z"/></svg>
+            <span><small>Get it on</small><b>Google Play</b></span>
+          </a>
+          {%- endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="wrap features">
+    {%- for feature in app.features %}
+    <div class="feature">
+      {%- if feature.image %}
+      <img src="{{ base }}{{ feature.image }}" alt="">
+      {%- else %}
+      <i class="fa-solid fa-{{ feature.fa }}" aria-hidden="true"></i>
+      {%- endif %}
+      <div>
+        <h3>{{ feature.title }}</h3>
+        <p>{{ feature.text }}</p>
+      </div>
+    </div>
+    {%- endfor %}
+  </main>
+
+  {% include footer.html %}
+</body>
+</html>

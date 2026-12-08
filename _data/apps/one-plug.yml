@@ -1,0 +1,40 @@
+name: One Plug
+tagline: "Discover EV Chargers."
+price: Free · iPhone and Android
+app_store_id: "6448866508"
+play_store: com.iraklis.Chargit
+accent: "#00A0EA"
+accent_dark: "#33B6F0"
+icon: images/icon.png
+screenshot: images/screenshot.jpg
+cover: images/cover.jpg
+cover_scrim: true
+font_awesome: true
+features:
+  - title: "Global Data"
+    text: "Find EV Chargers from all around the world."
+    fa: globe
+  - title: "Add Locations"
+    text: "Add any EV Charging station on the map."
+    fa: plus
+  - title: "Search"
+    text: "Search for any location in the world."
+    fa: search
+  - title: "Filters"
+    text: "Apply filters to show results based on your needs."
+    fa: filter
+  - title: "Directions"
+    text: "Get directions to any EV Charger."
+    fa: road
+  - title: "Favourites"
+    text: "Add any EV Charger to your favourites list for quick access."
+    fa: star
+  - title: "Leaderboard"
+    text: "Contribute to our community and earn points."
+    fa: trophy
+  - title: "Dark Mode"
+    text: "Enjoy our app in dark mode."
+    fa: moon
+  - title: "Light Mode"
+    text: "Enjoy our app in light mode."
+    fa: sun

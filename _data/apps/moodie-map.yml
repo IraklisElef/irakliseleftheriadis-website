@@ -1,0 +1,43 @@
+name: Moodie Map
+tagline: "Track Emotions Worldwide."
+price: Free · iPhone and Android
+app_store_id: "6747637105"
+play_store: com.iraklis.moodiemap
+accent: "#A259FF"
+accent_dark: "#B57FFF"
+icon: images/icon.png
+screenshot: images/screenshot.jpg
+cover: images/cover.jpg
+cover_scrim: true
+font_awesome: true
+extra_pages:
+  - title: Safety
+    path: safety
+features:
+  - title: "Feelings Map"
+    text: "See how the world feels in real time."
+    fa: map
+  - title: "Add Friends"
+    text: "See your friends moods' and react."
+    fa: user-plus
+  - title: "Calendar"
+    text: "Track your feelings day by day."
+    fa: calendar
+  - title: "Personal Map"
+    text: "Visualize your emotional journey."
+    fa: map-pin
+  - title: "Monthly Statistics"
+    text: "See monthly trends in your mood patterns."
+    fa: chart-bar
+  - title: "Overall Statistics"
+    text: "Gain insight from your long-term emotional stats."
+    fa: chart-pie
+  - title: "Filters"
+    text: "Apply different filters on the map."
+    fa: bars
+  - title: "Search"
+    text: "Search any place in the world."
+    fa: search
+  - title: "Dark and Light Mode"
+    text: "Enjoy our app in both dark and light mode."
+    fa: pen

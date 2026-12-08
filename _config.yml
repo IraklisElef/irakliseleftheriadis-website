@@ -1,0 +1,8 @@
+# GitHub Pages builds the site with Jekyll. Each app is one data file
+# (_data/apps/<id>.yml) plus a folder with index.md, privacy.md and terms.md.
+title: Iraklis Eleftheriadis
+url: https://www.irakliseleftheriadis.com
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude: [_tools, scss, prepros-6.config, README.md]

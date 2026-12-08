@@ -1,0 +1,8 @@
+<nav>
+  <a href="/contact/">Contact</a>
+  <a href="/{{ page.app }}/privacy/">Privacy Policy</a>
+  <a href="/{{ page.app }}/terms/">Terms of Use</a>
+  {%- for extra in app.extra_pages %}
+  <a href="/{{ page.app }}/{{ extra.path }}/">{{ extra.title }}</a>
+  {%- endfor %}
+</nav>

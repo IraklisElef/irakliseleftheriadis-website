@@ -1,20 +1,12 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact – Iraklis Eleftheriadis</title>
-  <meta name="description" content="Questions, problems or ideas about Atlas or any of Iraklis Eleftheriadis's apps.">
-  <link rel="stylesheet" href="/css/app-page.css">
-  <style>:root { --accent: #1f9e4a; --accent-dark: #34c759; }</style>
-</head>
+---
+title: Contact
+description: Questions, problems or ideas about any of Iraklis Eleftheriadis's apps.
+---
+{%- include head.html -%}
 <body>
   <div class="band">
     <header class="wrap bar">
       <a class="brand" href="/">Iraklis Eleftheriadis</a>
-      <nav>
-        <a href="/atlas/">Atlas</a>
-      </nav>
     </header>
 
     <main class="wrap contact">
@@ -28,16 +20,16 @@
 
   <section class="wrap apps">
     <h2>Apps</h2>
-    <a class="app-link" href="/atlas/">
-      <img src="/atlas/images/icon.png" alt="">
-      <span><b>Atlas</b>Map every street you walk</span>
+    {%- for entry in site.data.apps %}
+    {%- assign id = entry[0] %}
+    {%- assign item = entry[1] %}
+    <a class="app-link" href="/{{ id }}/">
+      <img src="/{{ id }}/{{ item.icon }}" alt="">
+      <span><b>{{ item.name }}</b>{{ item.tagline }}</span>
     </a>
+    {%- endfor %}
   </section>
 
-  <footer>
-    <div class="wrap">
-      <span>© 2026 <a href="/">Iraklis Eleftheriadis</a> · Icons by <a href="https://icons8.com">Icons8</a></span>
-    </div>
-  </footer>
+  {% include footer.html %}
 </body>
 </html>
