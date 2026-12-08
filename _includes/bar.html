@@ -1,14 +1,14 @@
-{%- comment %} Back links step back through history when you came from this site, so the page returns where you left it. {% endcomment %}
-<script>function goBack() { if (!document.referrer.startsWith(location.origin)) return true; history.back(); return false; }</script>
+{%- comment %} Back links step back through history when the previous page is where they lead, so it returns where you left it; otherwise they follow the link. {% endcomment %}
+<script>function goBack(link) { if (document.referrer.split("#")[0] !== link.href) return true; history.back(); return false; }</script>
 <header class="wrap bar">
   {%- if app and page.layout == "app" %}
-  <a class="brand back" onclick="return goBack()" href="/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i>All apps</a>
+  <a class="brand back" onclick="return goBack(this)" href="/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i>All apps</a>
   {%- elsif app %}
-  <a class="brand back" onclick="return goBack()" href="/{{ page.app }}/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i><img src="/{{ page.app }}/{{ app.icon }}" alt="">{{ app.name }}</a>
+  <a class="brand back" onclick="return goBack(this)" href="/{{ page.app }}/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i><img src="/{{ page.app }}/{{ app.icon }}" alt="">{{ app.name }}</a>
   {%- elsif page.url == "/" %}
   <a class="brand" href="/">Iraklis Eleftheriadis</a>
   {%- else %}
-  <a class="brand back" onclick="return goBack()" href="/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i>Back</a>
+  <a class="brand back" onclick="return goBack(this)" href="/"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i>Back</a>
   {%- endif %}
   {% include nav.html %}
 </header>
