@@ -30,9 +30,11 @@
   --band: color-mix(in srgb, var(--tint) 14%, var(--paper));
   --card: color-mix(in srgb, var(--tint) 6%, var(--paper));
   --line: color-mix(in srgb, var(--tint) 18%, var(--paper));
+  /* Secondary text: a light cool grey that sits with the blue, not the warm grey of the app pages. */
+  --muted: #7f8a99;
 }
 @media (prefers-color-scheme: dark) {
-  :root.site { --paper: #0a0c0f; }
+  :root.site { --paper: #0a0c0f; --muted: #a9b3c1; }
 }
 /* The home band glows faintly behind the photo and name. */
 .site body > .band { background: radial-gradient(700px 420px at 18% 35%, color-mix(in srgb, var(--tint) 30%, transparent), transparent 70%), radial-gradient(600px 400px at 85% 20%, color-mix(in srgb, var(--tint) 16%, transparent), transparent 70%), var(--band); }
@@ -148,7 +150,7 @@ a:hover { text-decoration: underline; }
 .page-head .lede { margin-bottom: 0; }
 .page-head .button { margin-top: 28px; }
 .site .page-head h1 { font-size: clamp(44px, 8vw, 80px); font-weight: 700; letter-spacing: -.03em; line-height: 1.05; margin-bottom: 16px; }
-.site .page-head .lede { font-size: 19px; color: color-mix(in srgb, var(--muted) 75%, var(--paper)); }
+.site .page-head .lede { font-size: 19px; }
 .avatar { display: block; width: 128px; height: 128px; margin-bottom: 20px; border-radius: 50%; object-fit: cover; }
 .button { display: inline-block; background: var(--tint); color: #fff; font-weight: 600; padding: 13px 24px; border-radius: 999px; overflow-wrap: anywhere; }
 .button:hover { text-decoration: none; opacity: .88; }
@@ -221,7 +223,7 @@ footer a:hover { color: var(--ink); text-decoration: none; }
   .closing { flex-direction: column; gap: 20px; text-align: center; }
   .apps { grid-template-columns: 1fr; }
   /* Home: the photo, name, lede and button stand centred on a phone. */
-  .intro > div { text-align: center; }
+  .intro > div:first-child { text-align: center; }
   .intro .avatar, .intro .lede { margin-left: auto; margin-right: auto; }
   /* App landing: the hero stands centred, icon over name, summary and badges. */
   .listing { flex-direction: column; gap: 20px; text-align: center; }
