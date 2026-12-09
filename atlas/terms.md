@@ -1,7 +1,8 @@
 ---
 layout: legal
 app: atlas
-title: Atlas Terms of Use
+title: Terms of Use
+heading: Atlas Terms of Use
 updated: December 7, 2026
 permalink: /atlas/terms/
 ---

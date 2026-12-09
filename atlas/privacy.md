@@ -1,7 +1,8 @@
 ---
 layout: legal
 app: atlas
-title: Atlas Privacy Policy
+title: Privacy Policy
+heading: Atlas Privacy Policy
 updated: December 9, 2026
 permalink: /atlas/privacy/
 ---
