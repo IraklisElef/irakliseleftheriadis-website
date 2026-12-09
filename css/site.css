@@ -217,13 +217,15 @@ footer a:hover { color: var(--ink); text-decoration: none; }
   .bar nav { flex-wrap: wrap; gap: 6px 14px; font-size: 14px; }
   .features { grid-template-columns: 1fr; gap: 28px; }
   .features.info { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
-  /* Like the hero on a phone: the icon above, the badges in one row under the name. */
-  .closing { flex-direction: column; align-items: flex-start; gap: 20px; }
+  /* Like the hero on a phone: the icon above, centred, the badges in one row under the name. */
+  .closing { flex-direction: column; gap: 20px; text-align: center; }
   .apps { grid-template-columns: 1fr; }
   /* Home: the photo, name, lede and button stand centred on a phone. */
   .intro > div { text-align: center; }
   .intro .avatar, .intro .lede { margin-left: auto; margin-right: auto; }
-  .listing { flex-direction: column; align-items: flex-start; gap: 20px; }
+  /* App landing: the hero stands centred, icon over name, summary and badges. */
+  .listing { flex-direction: column; gap: 20px; text-align: center; }
+  .listing .stores, .closing .stores { justify-content: center; }
   .listing-icon { --size: 112px; }
   .summary { height: auto; display: block; }
   .shots a { width: 200px; }
