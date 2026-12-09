@@ -2,14 +2,14 @@
 layout: legal
 app: atlas
 title: Atlas Privacy Policy
-updated: December 8, 2026
+updated: December 9, 2026
 permalink: /atlas/privacy/
 ---
 
 
 Atlas is an iPhone app that uncovers the map as you explore. It is made by Iraklis Eleftheriadis ("we", "us", "our"), registered in Greece at Solonos 14, Alexandroupoli, Evros 68100 (VAT EL168204784). This policy explains what Atlas does with your information.
 
-**The short version:** your location history, photos data, workouts and statistics stay on your iPhone. We have no accounts, no servers that store your data and no advertising. We never see where you go. Atlas sends only anonymous app-usage and crash reports, which you can turn off.
+**The short version:** your location history, photos data, workouts and statistics stay on your iPhone. We have no accounts, no servers that store your data and no advertising. We never see where you go. Atlas sends only anonymous app-usage and crash reports, and survey answers you choose to send.
 
 ## 1. What Atlas uses, and where it stays
 
@@ -32,10 +32,11 @@ Atlas works offline for most things. A few features need the network:
 
 - **Street data.** Atlas downloads street maps for the regions you visit from static files hosted on Cloudflare R2. The request contains no identifiers about you. Like any web server, Cloudflare may see your IP address and the region file requested. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 - **Apple Maps.** Map tiles, place search, directions and names for dropped pins are provided by Apple. Apple receives the searched text or the map area involved. See [Apple's privacy policy](https://www.apple.com/legal/privacy/).
-- **Usage and crash reports.** Atlas uses Google Firebase Analytics to count which screens are opened, and Firebase Crashlytics to receive crash reports. These contain the app version, device model, iOS version, country, a random installation ID and, for crashes, the technical state of the app. They never contain your location, routes, streets, place names, photos or health data, and advertising features are turned off. You can stop both in Settings › Privacy & Data › Share Usage and Crash Reports. See [Google's privacy policy](https://policies.google.com/privacy) and [Firebase's privacy information](https://firebase.google.com/support/privacy).
+- **Usage and crash reports.** Atlas uses Google Firebase Analytics to count which screens are opened, and Firebase Crashlytics to receive crash reports. These contain the app version, device model, iOS version, country, a random installation ID and, for crashes, the technical state of the app. They never contain your location, routes, streets, place names, photos or health data, and advertising features are turned off. See [Google's privacy policy](https://policies.google.com/privacy) and [Firebase's privacy information](https://firebase.google.com/support/privacy).
 - **Atlas Pro purchase.** Apple handles the payment through the App Store; we never receive payment details. To check whether you own Atlas Pro, Atlas uses RevenueCat, which receives a random anonymous ID created by the app, your App Store purchase records and basic device information (such as the iOS version and country of your store). It is not linked to your name, email or location history. If you ask Apple for a refund, RevenueCat tells Apple, at Apple's request, when you bought Atlas Pro and roughly how much you have used the app since, so Apple can decide on the refund. See [RevenueCat's privacy policy](https://www.revenuecat.com/privacy).
 - **iCloud backup.** If iCloud Drive is on, Atlas backs up its data to *your own* iCloud account so you can restore it on a new iPhone. It is stored by Apple under your Apple Account; we have no access to it.
-- **Email you send us.** If you contact support or answer the in-app survey, it is sent as an email from your own mail app. We receive what you choose to send, including your email address, and use it only to reply and improve Atlas.
+- **Survey answers.** If you answer Help Us Improve, your answers, the app version and your app language are stored in Google Firebase Realtime Database, without any ID, name or email. We use them only to improve Atlas.
+- **Email you send us.** If you contact support, it is sent as an email from your own mail app. We receive what you choose to send, including your email address, and use it only to reply.
 
 ## 3. What we do not do
 
