@@ -6,3 +6,5 @@ markdown: kramdown
 kramdown:
   input: GFM
 exclude: [_tools, README.md]
+# Jekyll skips dot folders; Apple and Google read app verification files from here.
+include: [.well-known]
