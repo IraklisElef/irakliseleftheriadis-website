@@ -214,9 +214,9 @@ footer a:hover { color: var(--ink); text-decoration: none; }
 }
 
 @media (max-width: 560px) {
-  /* The links drop below the back link when they don't fit beside it. */
-  .bar { flex-wrap: wrap; row-gap: 10px; }
-  .bar nav { flex-wrap: wrap; gap: 6px 14px; font-size: 14px; }
+  /* The bar stays one line: the back link keeps its icon but not the app's name, and the links their first word. */
+  .back span, .bar nav span { display: none; }
+  .bar nav { gap: 14px; font-size: 14px; }
   .features { grid-template-columns: 1fr; gap: 28px; }
   .features.info { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
   /* Like the hero on a phone: the icon above, centred, the badges in one row under the name. */

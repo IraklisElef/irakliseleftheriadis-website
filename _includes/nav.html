@@ -3,10 +3,10 @@
   {%- comment %} A new app has no legal pages until _tools/app-legal.sh brings them in. {% endcomment %}
   {%- assign legal = site.pages | where: "app", page.app | where: "layout", "legal" | map: "url" | join: " " %}
   {%- if legal contains "/privacy/" %}
-  <a href="/{{ page.app }}/privacy/">Privacy Policy</a>
+  <a href="/{{ page.app }}/privacy/">Privacy<span> Policy</span></a>
   {%- endif %}
   {%- if legal contains "/terms/" %}
-  <a href="/{{ page.app }}/terms/">Terms of Use</a>
+  <a href="/{{ page.app }}/terms/">Terms<span> of Use</span></a>
   {%- endif %}
   {%- for extra in app.extra_pages %}
   <a href="/{{ page.app }}/{{ extra.path }}/">{{ extra.title }}</a>
