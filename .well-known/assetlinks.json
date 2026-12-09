@@ -1,0 +1,38 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.iraklis.Apolyomai",
+      "sha256_cert_fingerprints": [
+        "B8:C9:DF:D4:7A:BF:8E:22:13:C6:2A:3E:EC:AA:8A:99:F4:12:94:F6:79:AD:4C:AC:01:E0:67:63:38:CD:83:9B"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.iraklis.moodiemap",
+      "sha256_cert_fingerprints": [
+        "5E:4E:E2:B6:22:DE:71:29:DF:6E:8F:06:16:E1:95:F8:85:7F:34:CA:1A:5C:35:E5:EB:B3:5C:3B:E5:69:EC:0D"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.iraklis.Chargit",
+      "sha256_cert_fingerprints": [
+        "48:3E:D0:FC:80:42:80:17:DB:69:5E:C5:C3:A8:2D:05:62:7A:91:AF:CE:49:30:2D:DF:BC:A0:97:4C:ED:8C:26"
+      ]
+    }
+  }
+]
