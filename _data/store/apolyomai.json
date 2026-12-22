@@ -3,58 +3,43 @@
   "url": "https://apps.apple.com/gr/app/apolyomai/id6504982905",
   "icon": "images/store/icon.png",
   "accent": "#567937",
-  "source": "3a12a04884a5a81f4dd802b11b86519e2f7223030c7ce1a8c4f29937b5d8319f",
-  "summary": "Apolyomai is a digital tool for Greek military conscripts to track their service days and manage daily life efficiently.",
+  "source": "6217dce3766c24045eef9437b3c8f51556727a7c4d2c5832a18406f10d5c308b",
+  "summary": "Apolyomai is a digital tool for soldiers to track their service duration, log daily activities, and share with others.",
   "features": [
     {
-      "title": "Army Service Countdown",
-      "text": "Monitor your remaining days until your discharge with ease",
+      "title": "Service Duration Tracking",
+      "text": "Monitor your remaining days with custom countdowns and home widgets",
       "fa": "hourglass-half"
     },
     {
-      "title": "Military Life Tracker",
-      "text": "Manage your services, leave days, and detention logs",
-      "fa": "calendar-days"
-    },
-    {
-      "title": "Financial Expense Management",
-      "text": "Track your personal income and spending habits during service",
-      "fa": "wallet"
-    },
-    {
-      "title": "Community and Social",
-      "text": "Share updates and interact with others in the military",
-      "fa": "users"
-    },
-    {
-      "title": "Military Knowledge Base",
-      "text": "Access manuals, hierarchy charts, and essential vocabulary",
-      "fa": "book"
-    },
-    {
-      "title": "Interactive Military Games",
-      "text": "Pass time and unwind with specialized mini-games",
-      "fa": "gamepad"
-    },
-    {
-      "title": "Detailed Service Statistics",
-      "text": "Gain insights into your obligations and progress",
+      "title": "Logs and Statistics",
+      "text": "Organize your service activities and review detailed performance charts",
       "fa": "chart-line"
     },
     {
-      "title": "Equipment and Contacts",
-      "text": "Store gear details and access important phone numbers",
-      "fa": "toolbox"
+      "title": "Community and Social",
+      "text": "Share updates, create memes, and join squads with fellow conscripts",
+      "fa": "user-group"
     },
     {
-      "title": "Achievements and Notes",
-      "text": "Unlock milestones and organize personal military records",
-      "fa": "star"
+      "title": "Games and Achievements",
+      "text": "Pass the time with mini-games, quizzes, and earned service badges",
+      "fa": "trophy"
+    },
+    {
+      "title": "Military Reference Guides",
+      "text": "Access rank structures, manuals, and essential service terminology",
+      "fa": "book"
+    },
+    {
+      "title": "Essential Daily Tools",
+      "text": "Track finances, save notes, store equipment data, and sync via iCloud",
+      "fa": "toolbox"
     }
   ],
   "category": "Utilities",
   "age": "12+",
-  "size": "83.2 MB",
+  "size": "83.6 MB",
   "requires": "iOS 15.0 or later",
   "languages": [
     "English",
