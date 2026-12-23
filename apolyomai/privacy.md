@@ -3,465 +3,284 @@ layout: legal
 app: apolyomai
 title: Privacy Policy
 permalink: /apolyomai/privacy/
-updated: May 15, 2026
+updated: December 23, 2026
 ---
 
-This privacy notice for Iraklis Eleftheriadis ('we', 'us', or 'our'), describes how and why we might collect, store, use, and/or share ('process') your information when you use our services ('Services'), such as when you:
+This policy explains what data the Apolyomai app for iPhone and Android uses, why, who receives it and how you can delete it.
 
-Download and use our mobile application (Apolyomai), or any other application of ours that links to this privacy notice
-Engage with us in other related ways, including any sales, marketing, or events
-Questions or concerns? Reading this privacy notice will help you understand your privacy rights and choices. If you do not agree with our policies and practices, please do not use our Services. If you still have any questions or concerns, please contact us at contact@irakliseleftheriadis.com.
+## 1. Who is responsible
 
-# SUMMARY OF KEY POINTS
-<br>
-This summary provides key points from our privacy notice, but you can find out more details about any of these topics by clicking the link following each key point or by using our table of contents below to find the section you are looking for.
+Iraklis Eleftheriadis, Solonos 14, Alexandroupoli, Evros 68100, Greece<br>
+VAT number: 168204784<br>
+Email: [contact@irakliseleftheriadis.com](mailto:contact@irakliseleftheriadis.com)<br>
+Phone: +30 697 192 6556
 
-What personal information do we process? When you visit, use, or navigate our Services, we may process personal information depending on how you interact with us and the Services, the choices you make, and the products and features you use. Learn more about personal information you disclose to us.
+## 2. In short
 
-Do we process any sensitive personal information? We do not process sensitive personal information.
+- You do not create an account with an email address or password. The app creates a random device identifier and uses an anonymous sign-in.
+- Your duties, leave, outings, penalties, notes and finances stay on your phone, unless you make a backup or share some of them through "My people".
+- A basic service profile, such as your force, rank and dates, is stored on our servers.
+- What you post in the community can be seen by other users.
+- The app shows ads from several ad networks. In the European Economic Area, the United Kingdom and Switzerland, personalised ads need your consent.
+- Data on our servers is not deleted when you delete the app. Email us and we will delete it.
 
-Do we collect any information from third parties? We do not collect any information from third parties.
+## 3. What stays on your phone
 
-How do we process your information? We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent. We process your information only when we have a valid legal reason to do so. Learn more about how we process your information.
+We do not receive the following:
 
-In what situations and with which parties do we share personal information? We may share information in specific situations and with specific third parties. Learn more about when and with whom we share your personal information.
+- your name, military number (ASM), training camp, unit, speciality and weapon numbers
+- your duties, leave, outings, penalties and activities
+- your notes and their photos
+- your finances, saved phone numbers and game progress
 
-How do we keep your information safe? We have organisational and technical processes and procedures in place to protect your personal information. However, no electronic transmission over the internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorised third parties will not be able to defeat our security and improperly collect, access, steal, or modify your information. Learn more about how we keep your information safe.
+There are two exceptions. "My people" sends us the parts you choose to share (section 5). It uses the name you entered in the app if you have not set a nickname.
 
-What are your rights? Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Learn more about your privacy rights.
+**Backups on iPhone.** If you make a backup, the app saves this data in your own iCloud account, together with your device identifier. Photos in notes are not included. You can delete the backup in the app's settings. We cannot open your iCloud account.
 
-How do you exercise your rights? The easiest way to exercise your rights is by submitting a data subject access request, or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.
+**Backups on Android.** If you make a backup, the app creates an encrypted file and you choose where to save it. Separately, if device backup is on in your phone's settings, Google may include the app's data in your Google backup. Photos in notes are not included.
 
-Want to learn more about what we do with any information we collect? Review the privacy notice in full.
+## 4. What we store on our servers
 
-# TABLE OF CONTENTS
-<br>
-1. WHAT INFORMATION DO WE COLLECT?
-2. HOW DO WE PROCESS YOUR INFORMATION?
-3. WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR PERSONAL INFORMATION?
-4. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?
-5. WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?
-6. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?
-7. HOW LONG DO WE KEEP YOUR INFORMATION?
-8. HOW DO WE KEEP YOUR INFORMATION SAFE?
-9. DO WE COLLECT INFORMATION FROM MINORS?
-10. WHAT ARE YOUR PRIVACY RIGHTS?
-11. CONTROLS FOR DO-NOT-TRACK FEATURES
-12. DO UNITED STATES RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?
-13. DO OTHER REGIONS HAVE SPECIFIC PRIVACY RIGHTS?
-14. DO WE MAKE UPDATES TO THIS NOTICE?
-15. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
-16. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?
+### Your profile
 
-## 1. WHAT INFORMATION DO WE COLLECT?
-<br>
-Personal information you disclose to us
+When you use the app as a soldier, we store the following with your device identifier:
 
-In Short: We collect personal information that you provide to us.
+- country, armed force, arm or corps, rank, ESSO, type and length of service
+- report date and discharge date
+- nickname, if you set one
+- phone system (iOS or Android), app language and the time of the last update
+- whether you have Pro and whether you earned it through referrals
+- whether you allow notifications, and the token needed to send them to your phone
+- on iPhone, whether you gave the iOS permission for personalised ads
+- your area, if you allow location
 
-We collect certain data to provide a better and more personalized experience for our users. The following types of data are collected:
+If you use the app only to follow a soldier, your profile holds only your role, phone system, language, the time of the last update, whether you allow notifications, and the notification token.
 
-When using the app, you may provide certain information, including:
+### Your area
 
-Your email (if applicable)
+If you allow location, the app sends your phone's coordinates to OpenStreetMap when it opens and at some other times, such as when you change your personal information or join a squad. OpenStreetMap answers with the name of the area. We store only the city, municipality, postcode and country. We do not store the coordinates.
 
-Your army arm or corps
+OpenStreetMap also receives your internet (IP) address. The app may contact OpenStreetMap even without your permission. In that case it does not send your real position.
 
-Your armed force
+The compass uses your location and the phone's sensors on the phone itself.
 
-Your city of service
+You can turn location off at any time in your phone's settings. An area we have already stored stays until you ask us to delete it.
 
-Your municipality of service
+### Community
 
-Your country of service
+When you post, comment, vote or react, we store:
 
-Your report date
+- the text, meme, poll, mood, vote or reaction, and the time
+- your device identifier, nickname, rank, force, arm or corps, country, ESSO, the days you have left and whether you have Pro. You can hide your rank, ESSO and remaining days in posts
+- for comments: your nickname, rank, force and whether you have Pro
+- reports you make and their reason, and the users you block
 
-Your discharge date
+Posts are shown to users of the same country. Greece and Cyprus share one feed. A copy of each post is kept with your profile. We also keep a list of recent activity on your posts and comments, with the nickname of the person and a short preview.
 
-Your ESSO
+You can delete your own posts and comments. If a comment has replies, an empty placeholder remains. Comments that others wrote under your post may remain in our database after you delete the post. The author of a post can also remove comments under it.
 
-Your rank (whether you are a Private or an OCR)
+If a post, comment or squad message is reported by several users (currently five), the app hides it automatically. No person decides this. If you think it was a mistake, email us and a person will look at it.
 
-Your service type (whether you are serving a term or your are an executive)
+### Squads
 
-Your operating system
+If you join a squad, its members can see your nickname, rank, force, arm or corps, ESSO, report and discharge dates, country, whether you have Pro, and when you were last active in the squad. They also see your messages, pokes and poll votes.
 
-Platoon and Group Features 
-When you use the Platoon feature, we collect and process the following additional information:
+Messages, activity and polls are deleted after 24 hours. The deletion runs once a day, so they may stay for up to about 48 hours. When you leave, your entry in the squad is deleted. When the last member leaves, the squad is deleted.
 
-Your chosen nickname, which is visible to other platoon members
+### Referrals
 
-Your platoon membership status and the group you belong to
+If you use the referral programme, we store your code, who invited you, who used your code, and the days on which you used the app. We need the days because a referral counts after 7 days of use.
 
-Messages and pokes you send to other platoon members, including the message type, your nickname, the recipient's nickname, and a timestamp. These are visible to all members of your platoon and are automatically deleted after 24 hours
+### Feedback and survey
 
-Poll votes you cast within your platoon, including which option you selected. Your vote is visible to other platoon members who have also voted
+If you send feedback, we store your text, device identifier, app and system version, phone model, language and region, Pro status, country, force and type of service. On iPhone we also store the name of the device.
 
-Your last active timestamp within the platoon, visible to other members as a relative time indicator (e.g., "active 2 hours ago")
+If you answer the survey, we store your answers, the date and your email address, if you give it. The email address is optional.
 
-Group chat messages you send within your platoon, including the text content of the message, your nickname, and a timestamp. Chat messages are visible to all members of your platoon and are automatically deleted after 24 hours by our server-side cleanup process
+### Notifications
 
-This data is stored in Firebase Realtime Database and is associated with your device identifier, not your personal identity. Activity messages, chat messages, and polls are ephemeral and are automatically removed after 24 hours by our server-side cleanup process.
+Notifications are sent through Firebase Cloud Messaging and, on iPhone, through Apple. Our server log keeps the recipient's device identifier and the text of some notifications, which can include a preview of a comment. You can turn notifications off in your phone's settings.
 
-This data is collected anonymously and is used to enhance your experience within the app, including providing personalized features and exclusive offers.
+## 5. Sharing your service with people you choose ("My people")
 
-We collect personal information that you voluntarily provide to us when you express an interest in obtaining information about us or our products and Services, when you participate in activities on the Services, or otherwise when you contact us.
+This feature is optional and off until you create a code. At the moment it is available only in the iPhone app. It lets people you accept, such as family, a partner or a fellow soldier, see the parts of your service that you choose.
 
-Sensitive Information. We do not process sensitive information.
+**If you share your service**
 
-Payment Data. We may collect data necessary to process your payment if you choose to make purchases, such as your payment instrument number, and the security code associated with your payment instrument. All payment data is handled and stored by Apple, Google and RevenueCat. You may find their privacy notice link(s) here: https://www.apple.com/legal/privacy/en-ww/, https://policies.google.com/privacy?hl=en-US and https://www.revenuecat.com/privacy/#:~:text=Data%20processed%20on%20behalf%20of,whose%20personal%20information%20it%20processes.
+We store a copy of the following in our database:
 
-Application Data. If you use our application(s), we also may collect the following information if you choose to provide us with access or permission:
+- your nickname or, if you have not set one, the name you entered in the app, and whether you use iOS or Android
+- your report date, discharge date and ESSO
+- your rank, your armed force and arm or corps with your country, and the days of your leave. These are on when you start, and you can turn them off
+- the days of your duties, outings, activities and penalties. These are off until you turn them on
 
-Mobile Device Data. We automatically collect device information (such as your mobile device ID, model, and manufacturer), operating system, version information and system configuration information, device and application identification numbers, browser type and version, hardware model Internet service provider and/or mobile carrier, and Internet Protocol (IP) address (or proxy server). If you are using our application(s), we may also collect information about the phone network associated with your mobile device, your mobile device’s operating system or platform, the type of mobile device you use, your mobile device’s unique device ID, and information about the features of our application(s) you accessed.
+For leave, outings, activities and penalties we may also store the standard type and its colour.
 
-This information is primarily needed to maintain the security and operation of our application(s), for troubleshooting, and for our internal analytics and reporting purposes.
+Your report date, discharge date and ESSO are stored even if you hide them from everyone, because we use the discharge date to delete your data on time. The people who follow you cannot read what you hide from them.
 
-All personal information that you provide to us must be true, complete, and accurate, and you must notify us of any changes to such personal information.
+For duties we store only the day. This copy never includes the guard post, the hours or names you typed yourself. Your location, notes and photos are not part of it.
 
-Information automatically collected
+**Who can see it**
 
-In Short: Some information — such as your Internet Protocol (IP) address and/or browser and device characteristics — is collected automatically when you visit our Services.
+Only people you have accepted, up to 10. A code or link only lets someone send you a request. They see nothing until you accept it. You choose what each person sees, and you can change it or remove them at any time. The app reminds you every month who follows you.
 
-We automatically collect certain information when you visit, use, or navigate the Services. This information does not reveal your specific identity (like your name or contact information) but may include device and usage information, such as your IP address, browser and device characteristics, operating system, language preferences, referring URLs, device name, country, location, information about how and when you use our Services, and other technical information. This information is primarily needed to maintain the security and operation of our Services, and for our internal analytics and reporting purposes.
+People who follow you can see your information on their phone, and may take a screenshot or tell others. Accept only people you trust.
 
-The information we collect includes:
+**If you follow someone**
 
-Log and Usage Data. Log and usage data is service-related, diagnostic, usage, and performance information our servers automatically collect when you access or use our Services and which we record in log files. Depending on how you interact with us, this log data may include your IP address, device information, browser type, and settings and information about your activity in the Services (such as the date/time stamps associated with your usage, pages and files viewed, searches, and other actions you take such as which features you use), device event information (such as system activity, error reports (sometimes called 'crash dumps'), and hardware settings).
+We store the name you enter and the date of your request, and show them to the person you want to follow. We also store whether you turned off notifications about them. A copy of what they share with you is kept on your phone so that the app and its widget can show it.
 
-Device Data. We collect device data such as information about your computer, phone, tablet, or other device you use to access the Services. Depending on the device used, this device data may include information such as your IP address (or proxy server), device and application identification numbers, location, browser type, hardware model, Internet service provider and/or mobile carrier, operating system, and system configuration information.
+**Notifications and misuse**
 
-## 2. HOW DO WE PROCESS YOUR INFORMATION?
-<br>
-In Short: We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent.
+To notify you about requests, acceptances and new leave, we store a link between your anonymous app account and your device identifier, and use your notification token. We also keep a short-lived count of your attempts to enter or create codes, to prevent misuse. The link to your device identifier is not deleted when you stop sharing. Email us if you want it deleted.
 
-To facilitate social features within the app. We process your information to enable the Platoon feature, including creating and joining groups, sending predefined messages and pokes to other members, sending and receiving group chat messages, creating and voting on polls, and delivering push notifications when another member sends you a message or chat message. Push notifications are sent using Firebase Cloud Messaging and require the recipient's FCM token, which is stored in our database. Notifications are only sent to members of your platoon and only in response to in-app actions by other members.
+**When it is deleted**
 
-We process your personal information for a variety of reasons, depending on how you interact with our Services, including:
+- When you stop sharing, your copy and the list of your followers are deleted from our database at once. If your phone is offline, this happens the next time the app connects.
+- When you remove someone, or they stop following you, their access ends and their entry is deleted immediately.
+- The follower's app deletes its copy the next time it connects to the internet.
+- A request you do not answer is deleted after 7 days.
+- Everything you share is deleted automatically 30 days after your discharge date, or after 180 days without an update from your app.
 
-To save or protect an individual's vital interest. We may process your information when necessary to save or protect an individual’s vital interest, such as to prevent harm.
+Automatic deletion runs once a day. Deleting the app does not stop sharing by itself: choose "Stop sharing" first, or email us.
 
-## 3. WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR INFORMATION?
-<br>
-In Short: We only process your personal information when we believe it is necessary and we have a valid legal reason (i.e. legal basis) to do so under applicable law, like with your consent, to comply with laws, to provide you with services to enter into or fulfil our contractual obligations, to protect your rights, or to fulfil our legitimate business interests.
+We do not use this data for advertising.
 
-If you are located in the EU or UK, this section applies to you.
+## 6. Ads
 
-The General Data Protection Regulation (GDPR) and UK GDPR require us to explain the valid legal bases we rely on in order to process your personal information. As such, we may rely on the following legal bases to process your personal information:
+The app shows ads through Google AdMob. Ads may also come from AppLovin, InMobi, Liftoff (Vungle) and Unity. These companies may receive your advertising identifier, IP address, approximate location based on it, information about your phone, and which ads you saw or tapped. They use it to show, limit and measure ads and to detect fraud. If you have allowed it, they also use it to personalise ads. Their own privacy policies apply to that use.
 
-Consent. We may process your information if you have given us permission (i.e. consent) to use your personal information for a specific purpose. You can withdraw your consent at any time. Learn more about withdrawing your consent.
+We do not send them your name, nickname, service profile, posts or notes.
 
-Legal Obligations. We may process your information where we believe it is necessary for compliance with our legal obligations, such as to cooperate with a law enforcement body or regulatory agency, exercise or defend our legal rights, or disclose your information as evidence in litigation in which we are involved.
+**Your choice.** In the European Economic Area, the United Kingdom and Switzerland, a form asks for your consent. You can change your answer in the app under Settings → Ad Privacy Settings. On iPhone, the system also asks for your permission before an app may use your advertising identifier. In other countries, where the form does not appear, ads may be personalised without it. You can limit this in your phone's settings.
 
-Vital Interests. We may process your information where we believe it is necessary to protect your vital interests or the vital interests of a third party, such as situations involving potential threats to the safety of any person.
+If you refuse, you may still see ads, but they are not personalised.
 
-If you are located in Canada, this section applies to you.
+**Test.** To see how ads affect the use of the app, some new users see no full-screen ads for their first 7 days. The group is chosen at random and is recorded in Google Analytics and RevenueCat.
 
-We may process your information if you have given us specific permission (i.e. express consent) to use your personal information for a specific purpose, or in situations where your permission can be inferred (i.e. implied consent). You can withdraw your consent at any time.
+Pro users and people who only follow a soldier do not see ads.
 
-In some exceptional cases, we may be legally permitted under applicable law to process your information without your consent, including, for example:
+## 7. Usage statistics and crash reports
 
-If collection is clearly in the interests of an individual and consent cannot be obtained in a timely way
+**Google Analytics for Firebase** tells us which screens and features are used. It receives an app identifier, information about your phone, the general region, app events and whether you use the app as a soldier or follow one. It is off until the consent step at the start and then follows your answer. If you refuse, Google may still receive limited signals without a stored identifier. For "My people" we count how often it is used, without names, codes or dates of service.
 
-For investigations and fraud detection and prevention
+**Firebase Crashlytics** sends us a technical report when the app crashes. The report contains the phone model, system version, an installation identifier and the point in the code that failed. This does not depend on your answer about ads.
 
-For business transactions provided certain conditions are met
+## 8. Purchases
 
-If it is contained in a witness statement and the collection is necessary to assess, process, or settle an insurance claim
+Apple or Google takes the payment. We never see your card number. **RevenueCat** handles your purchases for us. It receives a random customer number, your purchase history, app version, phone model, system version, language and store country, and the group of the ad test. This lets the app know what you have bought and restore it.
 
-For identifying injured, ill, or deceased persons and communicating with next of kin
+If you ask Apple for a refund, we may, through RevenueCat, send Apple information about how you used the purchase, so that Apple can decide on your request.
 
-If we have reasonable grounds to believe an individual has been, is, or may be victim of financial abuse
+## 9. Phone permissions
 
-If it is reasonable to expect collection and use with consent would compromise the availability or the accuracy of the information and the collection is reasonable for purposes related to investigating a breach of an agreement or a contravention of the laws of Canada or a province
+<div class="table" markdown="1">
 
-If disclosure is required to comply with a subpoena, warrant, court order, or rules of the court relating to the production of records
+| Permission | Why |
+|---|---|
+| Location | Your area and the compass |
+| Notifications | Reminders, community, squads and "My people" |
+| Camera (iPhone) | Photos in notes and scanning a "My people" code |
+| Photos | Adding photos to notes and saving memes |
+| Face ID (iPhone) | Locking the page that shows who follows you. The app never receives your face data |
+| Advertising identifier | Personalised ads |
 
-If it was produced by an individual in the course of their employment, business, or profession and the collection is consistent with the purposes for which the information was produced
+</div>
 
-If the collection is solely for journalistic, artistic, or literary purposes
+All of them are optional. If you refuse one, only that function does not work. You can change them in your phone's settings.
 
-If the information is publicly available and is specified by the regulations
+## 10. Who receives data
 
-## 4. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?
-<br>
-In Short: We may share information in specific situations described in this section and/or with the following third parties.
+We do not sell your data for money. These companies receive it so that the app can work:
 
-We may need to share your personal information in the following situations:
+<div class="table" markdown="1">
 
-Business Transfers. We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.
+| Company | What for |
+|---|---|
+| Google (Firebase) | Database, sign-in, notifications, server functions, statistics, crash reports |
+| Google AdMob, AppLovin, InMobi, Liftoff (Vungle), Unity | Ads |
+| RevenueCat | Purchases |
+| OpenStreetMap Foundation | Finding your area from your coordinates |
+| Apple and Google | Payments, app stores, notifications, your own backups |
 
-Offer Wall. Our application(s) may display a third-party hosted 'offer wall'. Such an offer wall allows third-party advertisers to offer virtual currency, gifts, or other items to users in return for the acceptance and completion of an advertisement offer. Such an offer wall may appear in our application(s) and be displayed to you based on certain data, such as your geographic area or demographic information. When you click on an offer wall, you will be brought to an external website belonging to other persons and will leave our application(s). A unique identifier, such as your user ID, will be shared with the offer wall provider in order to prevent fraud and properly credit your account with the relevant reward.
+</div>
 
-Platoon Members. When you join a platoon, certain information is shared with other members of that platoon, including your nickname, armed force, branch, rank, discharge date, report date, service progress, ESSO, pro subscription status, and last active timestamp. When you send a message or poke, your nickname and the message type are visible to all platoon members through the shared activity feed. When you send a group chat message, the text content and your nickname are visible to all platoon members. When you vote on a poll, your nickname and vote selection are visible to other members who have voted. This sharing is necessary to provide the group functionality of the Platoon feature. When you leave a platoon, your member data is removed from the group. Activity messages, chat messages, and poll votes you made prior to leaving remain visible (with your stored nickname) until they expire after 24 hours.
+Other users see what sections 4 and 5 describe. We may also give data to authorities if the law obliges us to. Links in the app to other websites lead to services with their own policies.
 
-## 5. WHAT IS OUR STANCE ON THIRD-PARTY WEBSITES?
-<br>
-In Short: We are not responsible for the safety of any information that you share with third parties that we may link to or who advertise on our Services, but are not affiliated with, our Services.
+## 11. Why we may use your data
 
-The Services, including our offer wall, may link to third-party websites, online services, or mobile applications and/or contain advertisements from third parties that are not affiliated with us and which may link to other websites, services, or applications. Accordingly, we do not make any guarantee regarding any such third parties, and we will not be liable for any loss or damage caused by the use of such third-party websites, services, or applications. The inclusion of a link towards a third-party website, service, or application does not imply an endorsement by us. We cannot guarantee the safety and privacy of data you provide to any third parties. Any data collected by third parties is not covered by this privacy notice. We are not responsible for the content or privacy and security practices and policies of any third parties, including other websites, services, or applications that may be linked to or from the Services. You should review the policies of such third parties and contact them directly to respond to your questions.
+<div class="table" markdown="1">
 
-Your data is not shared with third parties for marketing purposes. However, we may use third-party services to store, process, or analyze data to improve app functionality. These include:
+| Use | Legal basis (GDPR) |
+|---|---|
+| Profile, community, squads, referrals, "My people", purchases, notifications about them | Providing the service you asked for: Article 6(1)(b) |
+| Location | Your consent, through the phone's permission: Article 6(1)(a) |
+| Personalised ads and statistics | Your consent, where the form asks for it: Article 6(1)(a) |
+| Survey | Your consent, by choosing to answer: Article 6(1)(a) |
+| Crash reports, reports and blocking, preventing misuse, feedback, non-personalised ads | Our legitimate interest in a safe and working app that can be funded: Article 6(1)(f) |
+| Requests from authorities, tax and accounting | Legal obligation: Article 6(1)(c) |
 
-Firebase (Google LLC) – Used for database storage and analytics. https://policies.google.com/privacy
-Google AdMob (if applicable) – Displays ads in the app. https://policies.google.com/technologies/ads
+</div>
 
-These services comply with GDPR and CCPA requirements, and we ensure that your data remains secure and anonymous.
+You can withdraw consent at any time. This does not affect what happened before.
 
-## 6. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?
-<br>
-In Short: We may use cookies and other tracking technologies to collect and store your information.
+## 12. Where data is stored
 
-We may use cookies and similar tracking technologies (like web beacons and pixels) to gather information when you interact with our Services. Some online tracking technologies help us maintain the security of our Services, prevent crashes, fix bugs, save your preferences, and assist with basic site functions.
+Our database is in Belgium, in the European Union. Some of our server functions run on Google servers in the United States: those that send some notifications, delete old squad messages, and check referral and "My people" codes. OpenStreetMap is run from the United Kingdom. Google, RevenueCat and the ad networks may process data in the United States and other countries.
 
-We also permit third parties and service providers to use online tracking technologies on our Services for analytics and advertising, including to help manage and display advertisements, to tailor advertisements to your interests, or to send abandoned shopping cart reminders (depending on your communication preferences). The third parties and service providers use their technology to provide advertising about products and services tailored to your interests which may appear either on our Services or on other websites.
+For transfers outside the European Economic Area, these companies rely on a European Commission adequacy decision or on standard contractual clauses. Email us if you want more information.
 
-To the extent these online tracking technologies are deemed to be a 'sale'/'sharing' (which includes targeted advertising, as defined under the applicable laws) under applicable US state laws, you can opt out of these online tracking technologies by submitting a request as described below under section 'DO UNITED STATES RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?
+## 13. How long we keep data and how to delete it
 
-'Specific information about how we use such technologies and how you can refuse certain cookies is set out in our Cookie Notice.
+<div class="table" markdown="1">
 
-Google Analytics
+| Data | How long |
+|---|---|
+| Profile, posts, comments, reactions, reports, referrals | Until you delete them in the app, where possible, or ask us to |
+| Feedback and survey answers | Until you ask us to delete them |
+| Recent activity on your posts | Entries older than 30 days are deleted when new activity arrives |
+| Squad messages, activity and polls | 24 hours, up to about 48 |
+| "My people" | See section 5 |
+| Data on your phone | Until you delete it or the app |
 
-We may share your information with Google Analytics to track and analyse the use of the Services. The Google Analytics Advertising Features that we may use include: Google Analytics Demographics and Interests Reporting. To opt out of being tracked by Google Analytics across the Services, visit https://tools.google.com/dlpage/gaoptout. You can opt out of Google Analytics Advertising Features through Ads Settings and Ad Settings for mobile apps. Other opt out means include http://optout.networkadvertising.org/ and http://www.networkadvertising.org/mobile-choice. For more information on the privacy practices of Google, please visit the Google Privacy & Terms page.
+</div>
 
-## 7. HOW LONG DO WE KEEP YOUR INFORMATION?
-<br>
-In Short: We keep your information for as long as necessary to fulfil the purposes outlined in this privacy notice unless otherwise required by law.
+We do not delete old profiles automatically.
 
-Platoon Data Retention. Activity messages (pokes and predefined messages), group chat messages, and polls within platoons are automatically deleted after 24 hours. This cleanup is performed by a scheduled server-side process (Firebase Cloud Function) that runs periodically. Your platoon membership data is removed immediately when you leave or are removed from a platoon. If a platoon is dissolved (last member leaves), all associated data including the platoon metadata, invite code, activity history, chat history, and polls are permanently deleted.
+**Important:** "Reset User" in the settings and deleting the app clear the data on your phone. They do not delete the data on our servers.
 
-We will only keep your personal information for as long as it is necessary for the purposes set out in this privacy notice, unless a longer retention period is required or permitted by law (such as tax, accounting, or other legal requirements). When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymise such information, or, if this is not possible (for example, because your personal information has been stored in backup archives), then we will securely store your personal information and isolate it from any further processing until deletion is possible.
+**To delete your server data**, email [contact@irakliseleftheriadis.com](mailto:contact@irakliseleftheriadis.com). We do not know your name, so tell us your nickname, report and discharge dates and, if you have posted, the date and text of a post. Write to us before you delete the app, because the app creates a new identifier when you install it again. Survey answers are not linked to your profile. To find them we need the email address or date you gave.
 
-## 8. HOW DO WE KEEP YOUR INFORMATION SAFE?
-<br>
-In Short: We aim to protect your personal information through a system of organisational and technical security measures.
+## 14. Security
 
-We have implemented appropriate and reasonable technical and organisational security measures designed to protect the security of any personal information we process. However, despite our safeguards and efforts to secure your information, no electronic transmission over the Internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorised third parties will not be able to defeat our security and improperly collect, access, steal, or modify your information. Although we will do our best to protect your personal information, transmission of personal information to and from our Services is at your own risk. You should only access the Services within a secure environment.
+Data travels over encrypted connections, and the app needs an anonymous sign-in to reach the database. Your profile is not protected by a personal password. A person with technical knowledge could therefore gain access to data on our servers. For this reason, do not write anything in the community or a squad that you want to keep secret, and never share military information.
 
-## 9. DO WE COLLECT INFORMATION FROM MINORS?
-<br>
-In Short: We do not knowingly collect data from or market to children under 18 years of age.
+## 15. Your rights
 
-We do not knowingly collect, solicit data from, or market to children under 18 years of age, nor do we knowingly sell such personal information. By using the Services, you represent that you are at least 18 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the Services. If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at contact@irakliseleftheriadis.com.
+You can ask us to:
 
-## 10. WHAT ARE YOUR PRIVACY RIGHTS?
-<br>
-In Short: Depending on your state of residence in the US or in some regions, such as the European Economic Area (EEA), United Kingdom (UK), Switzerland, and Canada, you have rights that allow you greater access to and control over your personal information. You may review, change, or terminate your account at any time, depending on your country, province, or state of residence.
+- give you a copy of your data, also in a form you can take elsewhere
+- correct or delete it
+- limit its use
+- stop a use based on our legitimate interest
 
-In some regions (like the EEA, UK, Switzerland, and Canada), you have certain rights under applicable data protection laws. These may include the right (i) to request access and obtain a copy of your personal information, (ii) to request rectification or erasure; (iii) to restrict the processing of your personal information; (iv) if applicable, to data portability; and (v) not to be subject to automated decision-making. In certain circumstances, you may also have the right to object to the processing of your personal information. You can make such a request by contacting us by using the contact details provided in the section 'HOW CAN YOU CONTACT US ABOUT THIS NOTICE?' below.
+Email us. We reply within one month. We may ask for details to make sure that the data is yours.
 
-We will consider and act upon any request in accordance with applicable data protection laws. If you are located in the EEA or UK and you believe we are unlawfully processing your personal information, you also have the right to complain to your Member State data protection authority or UK data protection authority.
+You can also complain to the Hellenic Data Protection Authority ([www.dpa.gr](https://www.dpa.gr/)) or to the authority of the country where you live.
 
-If you are located in Switzerland, you may contact the Federal Data Protection and Information Commissioner.
+## 16. Age
 
-Withdrawing your consent: If we are relying on your consent to process your personal information, which may be express and/or implied consent depending on the applicable law, you have the right to withdraw your consent at any time. You can withdraw your consent at any time by contacting us by using the contact details provided in the section 'HOW CAN YOU CONTACT US ABOUT THIS NOTICE?' below.
+The app is for people aged 18 or over, including people who follow a soldier. If you learn that someone younger uses it, email us and we will delete their data.
 
-However, please note that this will not affect the lawfulness of the processing before its withdrawal nor, when applicable law allows, will it affect the processing of your personal information conducted in reliance on lawful processing grounds other than consent.
+## 17. If you live in the United States
 
-If you have questions or comments about your privacy rights, you may email us at contact@irakliseleftheriadis.com.
+We do not sell your data for money. Some state laws treat personalised ads as "sharing" or "selling" data, or as "targeted advertising". To stop this, refuse the permission on iPhone, or delete the advertising ID in the Android settings. The app has no separate switch for this. You can email us to see, correct or delete your data. We will not treat you differently for using your rights.
 
-## 11. CONTROLS FOR DO-NOT-TRACK FEATURES
-<br>
-Most web browsers and some mobile operating systems and mobile applications include a Do-Not-Track ('DNT') feature or setting you can activate to signal your privacy preference not to have data about your online browsing activities monitored and collected. At this stage, no uniform technology standard for recognising and implementing DNT signals has been finalised. As such, we do not currently respond to DNT browser signals or any other mechanism that automatically communicates your choice not to be tracked online. If a standard for online tracking is adopted that we must follow in the future, we will inform you about that practice in a revised version of this privacy notice.
+## 18. Changes
 
-California law requires us to let you know how we respond to web browser DNT signals. Because there currently is not an industry or legal standard for recognising or honouring DNT signals, we do not respond to them at this time.
+If we change this policy in an important way, the app will show you a message. The date at the top shows the latest version.
 
-## 12. DO UNITED STATES RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?
-<br>
-In Short: If you are a resident of California, Colorado, Connecticut, Delaware, Florida, Indiana, Iowa, Kentucky, Montana, New Hampshire, New Jersey, Oregon, Tennessee, Texas, Utah, or Virginia, you may have the right to request access to and receive details about the personal information we maintain about you and how we have processed it, correct inaccuracies, get a copy of, or delete your personal information. You may also have the right to withdraw your consent to our processing of your personal information. These rights may be limited in some circumstances by applicable law. More information is provided below.
+## 19. Contact
 
-Categories of Personal Information We Collect
-
-We have collected the following categories of personal information in the past twelve (12) months:
-
-Category
-
-Examples
-
-Collected
-
-A. Identifiers
-
-Contact details, such as real name, alias, postal address, telephone or mobile contact number, unique personal identifier, online identifier, Internet Protocol address, email address, and account name
-
-NO
-
-B. Personal information as defined in the California Customer Records statute
-
-Name, contact information, education, employment, employment history, and financial information
-
-NO
-
-C. Protected classification characteristics under state or federal law
-
-Gender, age, date of birth, race and ethnicity, national origin, marital status, and other demographic data
-
-NO
-
-D. Commercial information
-
-Transaction information, purchase history, financial details, and payment information
-
-NO
-
-E. Biometric information
-
-Fingerprints and voiceprints
-
-NO
-
-F. Internet or other similar network activity
-
-Browsing history, search history, online behaviour, interest data, and interactions with our and other websites, applications, systems, and advertisements
-
-NO
-
-G. Geolocation data
-
-Device location
-
-YES
-
-H. Audio, electronic, sensory, or similar information
-
-Images and audio, video or call recordings created in connection with our business activities
-
-NO
-
-I. Professional or employment-related information
-
-Business contact details in order to provide you our Services at a business level or job title, work history, and professional qualifications if you apply for a job with us
-
-NO
-
-J. Education Information
-
-Student records and directory information
-
-NO
-
-K. Inferences drawn from collected personal information
-
-Inferences drawn from any of the collected personal information listed above to create a profile or summary about, for example, an individual’s preferences and characteristics
-
-NO
-
-L. Sensitive personal 
-
-Information
-
-NO
-
-We may also collect other personal information outside of these categories through instances where you interact with us in person, online, or by phone or mail in the context of:
-
-Receiving help through our customer support channels;
-
-Participation in customer surveys or contests; and
-
-Facilitation in the delivery of our Services and to respond to your inquiries.
-
-Sources of Personal Information
-
-Learn more about the sources of personal information we collect in 'WHAT INFORMATION DO WE COLLECT?'
-
-How We Use and Share Personal Information
-
-Learn about how we use your personal information in the section, 'HOW DO WE PROCESS YOUR INFORMATION?'
-
-Will your information be shared with anyone else?
-
-We may disclose your personal information with our service providers pursuant to a written contract between us and each service provider. Learn more about how we disclose personal information to in the section, 'WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?'
-
-We may use your personal information for our own business purposes, such as for undertaking internal research for technological development and demonstration. This is not considered to be 'selling' of your personal information.
-
-We have not disclosed, sold, or shared any personal information to third parties for a business or commercial purpose in the preceding twelve (12) months. We will not sell or share personal information in the future belonging to website visitors, users, and other consumers.
-
-Your Rights
-
-You have rights under certain US state data protection laws. However, these rights are not absolute, and in certain cases, we may decline your request as permitted by law. These rights include:
-
-Right to know whether or not we are processing your personal data
-
-Right to access your personal data
-
-Right to correct inaccuracies in your personal data
-
-Right to request the deletion of your personal data
-
-Right to obtain a copy of the personal data you previously shared with us
-
-Right to non-discrimination for exercising your rights
-
-Right to opt out of the processing of your personal data if it is used for targeted advertising (or sharing as defined under California’s privacy law), the sale of personal data, or profiling in furtherance of decisions that produce legal or similarly significant effects ('profiling')Depending upon the state where you live, you may also have the following rights:
-
-Right to obtain a list of the categories of third parties to which we have disclosed personal data (as permitted by applicable law, including California's and Delaware's privacy law)Right to obtain a list of specific third parties to which we have disclosed personal data (as permitted by applicable law, including Oregon’s privacy law)Right to limit use and disclosure of sensitive personal data (as permitted by applicable law, including California’s privacy law)Right to opt out of the collection of sensitive data and personal data collected through the operation of a voice or facial recognition feature (as permitted by applicable law, including Florida’s privacy law)How to Exercise Your Rights
-To exercise these rights, you can contact us by submitting a data subject access request, by emailing us at contact@irakliseleftheriadis.com, or by referring to the contact details at the bottom of this document.
-
-Under certain US state data protection laws, you can designate an authorised agent to make a request on your behalf. We may deny a request from an authorised agent that does not submit proof that they have been validly authorised to act on your behalf in accordance with applicable laws.
-
-Request Verification
-
-Upon receiving your request, we will need to verify your identity to determine you are the same person about whom we have the information in our system. We will only use personal information provided in your request to verify your identity or authority to make the request. However, if we cannot verify your identity from the information already maintained by us, we may request that you provide additional information for the purposes of verifying your identity and for security or fraud-prevention purposes.
-
-If you submit the request through an authorised agent, we may need to collect additional information to verify your identity before processing your request and the agent will need to provide a written and signed permission from you to submit such request on your behalf.
-
-Appeals
-
-Under certain US state data protection laws, if we decline to take action regarding your request, you may appeal our decision by emailing us at contact@irakliseleftheriadis.com. We will inform you in writing of any action taken or not taken in response to the appeal, including a written explanation of the reasons for the decisions. If your appeal is denied, you may submit a complaint to your state attorney general.
-
-California 'Shine The Light' Law
-
-California Civil Code Section 1798.83, also known as the 'Shine The Light' law, permits our users who are California residents to request and obtain from us, once a year and free of charge, information about categories of personal information (if any) we disclosed to third parties for direct marketing purposes and the names and addresses of all third parties with which we shared personal information in the immediately preceding calendar year. If you are a California resident and would like to make such a request, please submit your request in writing to us by using the contact details provided in the section 'HOW CAN YOU CONTACT US ABOUT THIS NOTICE?'
-
-## 13. DO OTHER REGIONS HAVE SPECIFIC PRIVACY RIGHTS?
-<br>
-In Short: You may have additional rights based on the country you reside in.
-
-Australia and New Zealand
-
-We collect and process your personal information under the obligations and conditions set by Australia's Privacy Act 1988 and New Zealand's Privacy Act 2020 (Privacy Act).This privacy notice satisfies the notice requirements defined in both Privacy Acts, in particular: what personal information we collect from you, from which sources, for which purposes, and other recipients of your personal information.
-
-If you do not wish to provide the personal information necessary to fulfil their applicable purpose, it may affect our ability to provide our services, in particular:
-
-offer you the products or services that you want
-
-respond to or help with your requests
-
-At any time, you have the right to request access to or correction of your personal information. You can make such a request by contacting us by using the contact details provided in the section 'HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?'
-
-If you believe we are unlawfully processing your personal information, you have the right to submit a complaint about a breach of the Australian Privacy Principles to the Office of the Australian Information Commissioner and a breach of New Zealand's Privacy Principles to the Office of New Zealand Privacy Commissioner.
-
-Republic of South Africa
-
-At any time, you have the right to request access to or correction of your personal information. You can make such a request by contacting us by using the contact details provided in the section 'HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?'
-
-If you are unsatisfied with the manner in which we address any complaint with regard to our processing of personal information, you can contact the office of the regulator, the details of which are:
-
-The Information Regulator (South Africa)
-
-General enquiries: enquiries@inforegulator.org.za
-
-Complaints (complete POPIA/PAIA form5): PAIAComplaints@inforegulator.org.za & POPIAComplaints@inforegulator.org.za
-
-## 14. DO WE MAKE UPDATES TO THIS NOTICE?
-<br>
-In Short: Yes, we will update this notice as necessary to stay compliant with relevant laws.
-
-We may update this privacy notice from time to time. The updated version will be indicated by an updated 'Revised' date at the top of this privacy notice. If we make material changes to this privacy notice, we may notify you either by prominently posting a notice of such changes or by directly sending you a notification. We encourage you to review this privacy notice frequently to be informed of how we are protecting your information.
-
-## 15. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
-<br>
-If you have questions or comments about this notice, you may email us at contact@irakliseleftheriadis.com or contact us by post at:
-
-Iraklis Eleftheriadis
-Solonos 14
-Alexandroupoli 
-Evros 68100
-Greece
-
-## 16. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?
-<br>
-You have the right to request access to the personal information we collect from you, details about how we have processed it, correct inaccuracies, or delete your personal information. You may also have the right to withdraw your consent to our processing of your personal information. These rights may be limited in some circumstances by applicable law. To request to review, update, or delete your personal information, please fill out and submit a data subject access request at contact@irakliseleftheriadis.com.
-<br>
-<br>
+Iraklis Eleftheriadis, [contact@irakliseleftheriadis.com](mailto:contact@irakliseleftheriadis.com), +30 697 192 6556<br>
+Solonos 14, Alexandroupoli, Evros 68100, Greece
