@@ -3,7 +3,7 @@ layout: legal
 app: apolyomai
 title: Privacy Policy
 permalink: /apolyomai/privacy/
-updated: December 23, 2026
+updated: December 24, 2026
 ---
 
 This policy explains what data the Apolyomai app for iPhone and Android uses, why, who receives it and how you can delete it.
@@ -164,11 +164,22 @@ Pro users and people who only follow a soldier do not see ads.
 
 **Google Analytics for Firebase** tells us which screens and features are used. It receives an app identifier, information about your phone, the general region, app events and whether you use the app as a soldier or follow one. It is off until the consent step at the start and then follows your answer. If you refuse, Google may still receive limited signals without a stored identifier. For "My people" we count how often it is used, without names, codes or dates of service.
 
+On iPhone, Google Analytics also receives:
+
+- your country, armed force and roughly how far into your service you are, such as "last quarter"
+- whether you have Pro, notifications on, a widget or a squad, and how many friends you have invited
+- what you did during a visit, such as the screens you opened, the type of entry you saved and how long you stayed
+- the ads you saw or tapped and their estimated value
+- what led you to the Pro screen and whether you made a purchase
+- errors, loading times and settings you turned off
+
+We do not send it the text of your notes, your unit, your rank or your exact dates of service.
+
 **Firebase Crashlytics** sends us a technical report when the app crashes. The report contains the phone model, system version, an installation identifier and the point in the code that failed. This does not depend on your answer about ads.
 
 ## 8. Purchases
 
-Apple or Google takes the payment. We never see your card number. **RevenueCat** handles your purchases for us. It receives a random customer number, your purchase history, app version, phone model, system version, language and store country, and the group of the ad test. This lets the app know what you have bought and restore it.
+Apple or Google takes the payment. We never see your card number. **RevenueCat** handles your purchases for us. It receives a random customer number, your purchase history, app version, phone model, system version, language and store country, and the group of the ad test. This lets the app know what you have bought and restore it. On iPhone it also receives which part of the app led you to the purchase.
 
 If you ask Apple for a refund, we may, through RevenueCat, send Apple information about how you used the purchase, so that Apple can decide on your request.
 
