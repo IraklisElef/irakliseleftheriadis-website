@@ -3,7 +3,7 @@ layout: legal
 app: apolyomai
 title: Privacy Policy
 permalink: /apolyomai/privacy/
-updated: December 24, 2026
+updated: December 25, 2026
 ---
 
 This policy explains what data the Apolyomai app for iPhone and Android uses, why, who receives it and how you can delete it.
@@ -103,7 +103,7 @@ Notifications are sent through Firebase Cloud Messaging and, on iPhone, through 
 
 ## 5. Sharing your service with people you choose ("My people")
 
-This feature is optional and off until you create a code. At the moment it is available only in the iPhone app. It lets people you accept, such as family, a partner or a fellow soldier, see the parts of your service that you choose.
+This feature is optional and off until you create a code. It lets people you accept, such as family, a partner or a fellow soldier, see the parts of your service that you choose.
 
 **If you share your service**
 
@@ -164,7 +164,7 @@ Pro users and people who only follow a soldier do not see ads.
 
 **Google Analytics for Firebase** tells us which screens and features are used. It receives an app identifier, information about your phone, the general region, app events and whether you use the app as a soldier or follow one. It is off until the consent step at the start and then follows your answer. If you refuse, Google may still receive limited signals without a stored identifier. For "My people" we count how often it is used, without names, codes or dates of service.
 
-On iPhone, Google Analytics also receives:
+Google Analytics also receives:
 
 - your country, armed force and roughly how far into your service you are, such as "last quarter"
 - whether you have Pro, notifications on, a widget or a squad, and how many friends you have invited
@@ -179,7 +179,7 @@ We do not send it the text of your notes, your unit, your rank or your exact dat
 
 ## 8. Purchases
 
-Apple or Google takes the payment. We never see your card number. **RevenueCat** handles your purchases for us. It receives a random customer number, your purchase history, app version, phone model, system version, language and store country, and the group of the ad test. This lets the app know what you have bought and restore it. On iPhone it also receives which part of the app led you to the purchase.
+Apple or Google takes the payment. We never see your card number. **RevenueCat** handles your purchases for us. It receives a random customer number, your purchase history, app version, phone model, system version, language and store country, and the group of the ad test. This lets the app know what you have bought and restore it. It also receives which part of the app led you to the purchase.
 
 If you ask Apple for a refund, we may, through RevenueCat, send Apple information about how you used the purchase, so that Apple can decide on your request.
 
@@ -191,9 +191,9 @@ If you ask Apple for a refund, we may, through RevenueCat, send Apple informatio
 |---|---|
 | Location | Your area and the compass |
 | Notifications | Reminders, community, squads and "My people" |
-| Camera (iPhone) | Photos in notes and scanning a "My people" code |
+| Camera | Photos in notes and scanning a "My people" code |
 | Photos | Adding photos to notes and saving memes |
-| Face ID (iPhone) | Locking the page that shows who follows you. The app never receives your face data |
+| Face ID, fingerprint or screen lock | Locking the page that shows who follows you. The app never receives your face, your fingerprint or your code |
 | Advertising identifier | Personalised ads |
 
 </div>

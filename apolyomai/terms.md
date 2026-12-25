@@ -3,7 +3,7 @@ layout: legal
 app: apolyomai
 title: Terms of Use
 permalink: /apolyomai/terms/
-updated: December 23, 2026
+updated: December 25, 2026
 ---
 
 These terms apply when you use the Apolyomai app for iPhone or Android. By using the app you accept them. If you do not agree, do not use the app.
@@ -91,7 +91,7 @@ You can let up to 10 people see parts of your service. You decide who and what. 
 
 If you follow a soldier, use what you see with respect. Do not publish it or pass it on without their permission.
 
-At the moment this feature is available only in the iPhone app. The privacy policy explains what is stored and when it is deleted.
+The privacy policy explains what is stored and when it is deleted.
 
 ## 9. Purchases
 
