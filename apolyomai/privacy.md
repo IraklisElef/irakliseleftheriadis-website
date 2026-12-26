@@ -3,7 +3,7 @@ layout: legal
 app: apolyomai
 title: Privacy Policy
 permalink: /apolyomai/privacy/
-updated: December 25, 2026
+updated: December 26, 2026
 ---
 
 This policy explains what data the Apolyomai app for iPhone and Android uses, why, who receives it and how you can delete it.
@@ -33,7 +33,7 @@ We do not receive the following:
 - your notes and their photos
 - your finances, saved phone numbers and game progress
 
-There are two exceptions. "My people" sends us the parts you choose to share (section 5). It uses the name you entered in the app if you have not set a nickname.
+There are three exceptions. "My people" sends us the parts you choose to share (section 5). It uses the name you entered in the app if you have not set a nickname. The usage statistics (section 7) include the type of the entries you save, single game results and the achievements you unlock, but not the entries themselves.
 
 **Backups on iPhone.** If you make a backup, the app saves this data in your own iCloud account, together with your device identifier. Photos in notes are not included. You can delete the backup in the app's settings. We cannot open your iCloud account.
 
@@ -162,16 +162,20 @@ Pro users and people who only follow a soldier do not see ads.
 
 ## 7. Usage statistics and crash reports
 
-**Google Analytics for Firebase** tells us which screens and features are used. It receives an app identifier, information about your phone, the general region, app events and whether you use the app as a soldier or follow one. It is off until the consent step at the start and then follows your answer. If you refuse, Google may still receive limited signals without a stored identifier. For "My people" we count how often it is used, without names, codes or dates of service.
+**Google Analytics for Firebase** tells us which screens and features are used. It receives an app identifier, information about your phone, the general region, app events and whether you use the app as a soldier or follow one. It is off until the consent step at the start and then follows your answer. The app keeps a few facts about the first steps, such as that you started, on your phone until you answer. It sends them only if you agree, and deletes them if you refuse. If you only follow a soldier, the question comes before you type the code. You see no ads, so your answer decides only about these statistics. If you refuse, Google may still receive limited signals without a stored identifier. For "My people" we count how often it is used, for example how many times people connect, share an invitation or answer a request. We do not send names, codes, dates of service, who connected with whom or which information is shared.
 
 Google Analytics also receives:
 
 - your country, armed force and roughly how far into your service you are, such as "last quarter"
 - whether you have Pro, notifications on, a widget or a squad, and how many friends you have invited
+- whether you share your service with someone and whether you follow someone, only as a yes or no
+- roughly how many members your squad has, such as "4 to 9", and the size of your widget
+- which game you played, for how long, the result and your score, and which achievements you unlocked
+- what you shared from the app, such as a meme or a card, and whether you completed it. On iPhone, also which app you chose for it. We do not send the content or who you sent it to
 - what you did during a visit, such as the screens you opened, the type of entry you saved and how long you stayed
 - the ads you saw or tapped and their estimated value
 - what led you to the Pro screen and whether you made a purchase
-- errors, loading times and settings you turned off
+- errors, loading times and the settings you changed
 
 We do not send it the text of your notes, your unit, your rank or your exact dates of service.
 
