@@ -3,43 +3,43 @@
   "url": "https://apps.apple.com/gr/app/apolyomai/id6504982905",
   "icon": "images/store/icon.png",
   "accent": "#567937",
-  "source": "6217dce3766c24045eef9437b3c8f51556727a7c4d2c5832a18406f10d5c308b",
-  "summary": "Apolyomai is a digital tool for soldiers to track their service duration, log daily activities, and share with others.",
+  "source": "c4ca7b62b82e99741205346f602de3fcb0afbaadaac9eb0f922168729c0aa4c9",
+  "summary": "Apolyomai is a digital tool for conscripts to track their military service and connect with others serving in their unit.",
   "features": [
     {
-      "title": "Service Duration Tracking",
-      "text": "Monitor your remaining days with custom countdowns and home widgets",
-      "fa": "hourglass-half"
+      "title": "Track your service",
+      "text": "Count down days and log daily activities with detailed statistics",
+      "fa": "calendar-days"
     },
     {
-      "title": "Logs and Statistics",
-      "text": "Organize your service activities and review detailed performance charts",
-      "fa": "chart-line"
-    },
-    {
-      "title": "Community and Social",
-      "text": "Share updates, create memes, and join squads with fellow conscripts",
+      "title": "Share with family",
+      "text": "Keep your loved ones updated with your leave and countdown status",
       "fa": "user-group"
     },
     {
-      "title": "Games and Achievements",
-      "text": "Pass the time with mini-games, quizzes, and earned service badges",
+      "title": "Engage with community",
+      "text": "Discuss topics with fellow soldiers and share posts and memes",
+      "fa": "comments"
+    },
+    {
+      "title": "Games and achievements",
+      "text": "Pass the time with quizzes and unlock badges during your service",
       "fa": "trophy"
     },
     {
-      "title": "Military Reference Guides",
-      "text": "Access rank structures, manuals, and essential service terminology",
-      "fa": "book"
+      "title": "Access military knowledge",
+      "text": "Review rank structures and manuals for your specific armed force",
+      "fa": "book-open"
     },
     {
-      "title": "Essential Daily Tools",
-      "text": "Track finances, save notes, store equipment data, and sync via iCloud",
+      "title": "Utility and tools",
+      "text": "Manage expenses and save essential notes securely via iCloud sync",
       "fa": "toolbox"
     }
   ],
   "category": "Utilities",
   "age": "12+",
-  "size": "83.6 MB",
+  "size": "85.1 MB",
   "requires": "iOS 15.0 or later",
   "languages": [
     "English",
