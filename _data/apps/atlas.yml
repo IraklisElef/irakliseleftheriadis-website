@@ -2,6 +2,13 @@ name: Atlas
 tagline: Map every street you walk.
 lede: Streets clear from the fog as you go, on their own.
 app_store_id: "6843924387"
+play_store: com.iraklis.atlas
+# Under the name in the Apolyomai app, see apps.json.
+in_app_tagline:
+  en: "Map every street you walk"
+  el: "Κάθε δρόμος που περπατάς"
+  fi: "Kartoita jokainen kävelemäsi katu"
+  tr: "Yürüdüğün her sokağı haritala"
 accent: "#1f9e4a"
 accent_dark: "#34c759"
 icon: images/icon.png

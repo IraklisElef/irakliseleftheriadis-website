@@ -2,6 +2,12 @@
 tagline: "Track Emotions Worldwide."
 app_store_id: "6747637105"
 play_store: com.iraklis.moodiemap
+# Under the name in the Apolyomai app, see apps.json.
+in_app_tagline:
+  en: "See how the world feels"
+  el: "Δες πώς νιώθει ο κόσμος"
+  fi: "Katso, miltä maailmasta tuntuu"
+  tr: "Dünyanın nasıl hissettiğini gör"
 accent: "#A259FF"
 accent_dark: "#B57FFF"
 cover: images/cover.jpg

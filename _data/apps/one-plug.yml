@@ -2,6 +2,12 @@
 tagline: "Discover EV Chargers."
 app_store_id: "6448866508"
 play_store: com.iraklis.Chargit
+# Under the name in the Apolyomai app, see apps.json.
+in_app_tagline:
+  en: "Find chargers for electric cars"
+  el: "Φορτιστές ηλεκτρικών αυτοκινήτων"
+  fi: "Löydä latauspisteitä sähköautoille"
+  tr: "Elektrikli araçlar için şarj noktaları bul"
 accent: "#00A0EA"
 accent_dark: "#33B6F0"
 cover: images/cover.jpg
