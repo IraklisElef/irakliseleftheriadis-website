@@ -3,6 +3,7 @@
 # Every app in _data/apps is listed by itself, except Apolyomai. An App Store link appears once the app is
 # live there (_data/store/<id>.json has its url), a Google Play link once `play_store` is set.
 # The line under the name is `in_app_tagline`, by language, or else `tagline`.
+# `accent` is the colour of the card, `phone` (cut out of a store screenshot) the picture on it.
 # Released versions of the app read these names: don't rename or remove any.
 ---
 {%- assign separator = "" -%}
@@ -22,7 +23,9 @@
     "tagline": {% if item.in_app_tagline %}{{ item.in_app_tagline | jsonify }}{% elsif item.tagline %}{ "en": {{ item.tagline | jsonify }} }{% else %}{}{% endif %},
     "icon": {{ site.url | append: "/" | append: id | append: "/" | append: icon | jsonify }},
     "app_store": {% if store.url and item.app_store_id %}{{ "https://apps.apple.com/app/id" | append: item.app_store_id | jsonify }}{% else %}null{% endif %},
-    "google_play": {% if item.play_store %}{{ "https://play.google.com/store/apps/details?id=" | append: item.play_store | jsonify }}{% else %}null{% endif %}
+    "google_play": {% if item.play_store %}{{ "https://play.google.com/store/apps/details?id=" | append: item.play_store | jsonify }}{% else %}null{% endif %},
+    "accent": {{ item.accent | default: store.accent | jsonify }},
+    "phone": {% if store.phones %}{{ site.url | append: "/" | append: id | append: "/" | append: store.phones[0] | jsonify }}{% else %}null{% endif %}
   }
 {%- assign separator = "," -%}
 {%- endfor %}
