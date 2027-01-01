@@ -173,6 +173,7 @@ Google Analytics also receives:
 - whether you share your service with someone and whether you follow someone, only as a yes or no
 - roughly how many members your squad has, such as "4 to 9", and the size of your widget
 - which game you played, for how long, the result and your score, and which achievements you unlocked
+- how you earned and spent coins in the games, and roughly how many you have, such as "10 to 49"
 - what you shared from the app, such as a meme or a card, and whether you completed it. On iPhone, also which app you chose for it. We do not send the content or who you sent it to
 - what you did during a visit, such as the screens you opened, the type of entry you saved and how long you stayed
 - the ads you saw or tapped and their estimated value
