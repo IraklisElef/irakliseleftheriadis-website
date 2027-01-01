@@ -3,7 +3,7 @@ layout: legal
 app: apolyomai
 title: Privacy Policy
 permalink: /apolyomai/privacy/
-updated: December 26, 2026
+updated: January 1, 2027
 ---
 
 This policy explains what data the Apolyomai app for iPhone and Android uses, why, who receives it and how you can delete it.
@@ -95,7 +95,9 @@ If you use the referral programme, we store your code, who invited you, who used
 
 If you send feedback, we store your text, device identifier, app and system version, phone model, language and region, Pro status, country, force and type of service. On iPhone we also store the name of the device.
 
-If you answer the survey, we store your answers, the date and your email address, if you give it. The email address is optional.
+If you answer the survey, we store your answers, the date, the app version, whether you use iPhone or Android, and your email address, if you give it. The email address is optional.
+
+If you write to us from the Support page, your own mail app sends the message. The app adds its version, your phone model, the system version and whether you have Pro. You can see and delete this before you send it.
 
 ### Notifications
 
