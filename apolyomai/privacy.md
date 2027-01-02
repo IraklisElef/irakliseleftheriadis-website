@@ -3,7 +3,7 @@ layout: legal
 app: apolyomai
 title: Privacy Policy
 permalink: /apolyomai/privacy/
-updated: January 1, 2027
+updated: January 2, 2027
 ---
 
 This policy explains what data the Apolyomai app for iPhone and Android uses, why, who receives it and how you can delete it.
@@ -173,7 +173,7 @@ Google Analytics also receives:
 - whether you share your service with someone and whether you follow someone, only as a yes or no
 - roughly how many members your squad has, such as "4 to 9", and the size of your widget
 - which game you played, for how long, the result and your score, and which achievements you unlocked
-- how you earned and spent coins in the games, and roughly how many you have, such as "10 to 49"
+- how you earned and spent coins in the games and on your soldier, which of his clothes you tried on, and roughly how many coins you have, such as "10 to 49"
 - what you shared from the app, such as a meme or a card, and whether you completed it. On iPhone, also which app you chose for it. We do not send the content or who you sent it to
 - what you did during a visit, such as the screens you opened, the type of entry you saved and how long you stayed
 - the ads you saw or tapped and their estimated value
